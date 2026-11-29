@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-28T21:58:12Z",
+ "generated_at": "2026-11-29T01:28:33Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 756,
-  "accuracy": 0.5,
-  "always_home_accuracy": 0.437
+  "matches": 757,
+  "accuracy": 0.499,
+  "always_home_accuracy": 0.436
  },
  "competitions": [
   {
@@ -1743,7 +1743,7 @@
       "name": "Alavés",
       "tla": "ALA",
       "crest": "https://crests.football-data.org/263.png",
-      "elo": 1518
+      "elo": 1536
      },
      "away": {
       "name": "Deportivo",
@@ -1827,7 +1827,7 @@
       "name": "Real Madrid",
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png",
-      "elo": 1868
+      "elo": 1850
      },
      "away": {
       "name": "Celta",
@@ -2100,20 +2100,20 @@
     {
      "id": 564762,
      "kickoff": "2026-11-28T20:00:00Z",
-     "status": "LIVE",
+     "status": "FINISHED",
      "matchday": 14,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Real Madrid",
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png",
-      "elo": 1868
+      "elo": 1850
      },
      "away": {
       "name": "Alavés",
       "tla": "ALA",
       "crest": "https://crests.football-data.org/263.png",
-      "elo": 1518
+      "elo": 1536
      },
      "score": {
       "home": 1,
@@ -2266,13 +2266,13 @@
       "name": "Real Madrid",
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png",
-      "elo": 1868
+      "elo": 1850
      },
      "score": null,
      "prob": {
-      "home": 12,
+      "home": 14,
       "draw": 18,
-      "away": 70
+      "away": 68
      }
     },
     {
@@ -2310,7 +2310,7 @@
       "name": "Alavés",
       "tla": "ALA",
       "crest": "https://crests.football-data.org/263.png",
-      "elo": 1518
+      "elo": 1536
      },
      "away": {
       "name": "Espanyol",
@@ -2320,9 +2320,9 @@
      },
      "score": null,
      "prob": {
-      "home": 47,
-      "draw": 26,
-      "away": 27
+      "home": 50,
+      "draw": 25,
+      "away": 25
      }
     },
     {
@@ -2466,13 +2466,13 @@
       "name": "Real Madrid",
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png",
-      "elo": 1868
+      "elo": 1850
      },
      "score": null,
      "prob": {
-      "home": 12,
+      "home": 14,
       "draw": 18,
-      "away": 70
+      "away": 68
      }
     },
     {
@@ -2616,13 +2616,13 @@
       "name": "Alavés",
       "tla": "ALA",
       "crest": "https://crests.football-data.org/263.png",
-      "elo": 1518
+      "elo": 1536
      },
      "score": null,
      "prob": {
-      "home": 43,
-      "draw": 26,
-      "away": 31
+      "home": 40,
+      "draw": 27,
+      "away": 33
      }
     },
     {
@@ -2785,7 +2785,7 @@
       "name": "Real Madrid",
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png",
-      "elo": 1868
+      "elo": 1850
      },
      "away": {
       "name": "Osasuna",
@@ -2795,9 +2795,9 @@
      },
      "score": null,
      "prob": {
-      "home": 89,
-      "draw": 7,
-      "away": 4
+      "home": 87,
+      "draw": 8,
+      "away": 5
      }
     },
     {
@@ -2873,22 +2873,22 @@
      "team": "Real Madrid",
      "tla": "RMA",
      "crest": "https://crests.football-data.org/86.png",
-     "p": 13,
+     "p": 14,
      "w": 11,
      "d": 0,
-     "l": 2,
-     "gf": 33,
-     "ga": 11,
+     "l": 3,
+     "gf": 34,
+     "ga": 13,
      "pts": 33,
      "form": [
       "W",
       "W",
       "W",
       "W",
-      "W"
+      "L"
      ],
      "pos": 3,
-     "gd": 22
+     "gd": 21
     },
     {
      "team": "Real Betis",
@@ -2975,6 +2975,27 @@
      "gd": 4
     },
     {
+     "team": "Alavés",
+     "tla": "ALA",
+     "crest": "https://crests.football-data.org/263.png",
+     "p": 14,
+     "w": 5,
+     "d": 4,
+     "l": 5,
+     "gf": 20,
+     "ga": 19,
+     "pts": 19,
+     "form": [
+      "D",
+      "L",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 8,
+     "gd": 1
+    },
+    {
      "team": "Sevilla FC",
      "tla": "SEV",
      "crest": "https://crests.football-data.org/559.png",
@@ -2992,29 +3013,8 @@
       "D",
       "D"
      ],
-     "pos": 8,
-     "gd": -2
-    },
-    {
-     "team": "Alavés",
-     "tla": "ALA",
-     "crest": "https://crests.football-data.org/263.png",
-     "p": 13,
-     "w": 4,
-     "d": 4,
-     "l": 5,
-     "gf": 18,
-     "ga": 18,
-     "pts": 16,
-     "form": [
-      "L",
-      "D",
-      "L",
-      "D",
-      "W"
-     ],
      "pos": 9,
-     "gd": 0
+     "gd": -2
     },
     {
      "team": "Villarreal",
@@ -3319,7 +3319,7 @@
       "name": "Real Madrid",
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png",
-      "elo": 1868
+      "elo": 1850
      },
      "away": {
       "name": "PSV",
@@ -4048,13 +4048,13 @@
       "name": "Real Madrid",
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png",
-      "elo": 1868
+      "elo": 1850
      },
      "score": null,
      "prob": {
-      "home": 42,
-      "draw": 27,
-      "away": 31
+      "home": 45,
+      "draw": 26,
+      "away": 29
      }
     },
     {
