@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-30T10:38:49Z",
+ "generated_at": "2026-11-30T13:37:51Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 758,
-  "accuracy": 0.496,
-  "always_home_accuracy": 0.429
+  "matches": 749,
+  "accuracy": 0.497,
+  "always_home_accuracy": 0.433
  },
  "competitions": [
   {
@@ -1555,34 +1555,6 @@
    "code": "PD",
    "name": "La Liga",
    "matches": [
-    {
-     "id": 564749,
-     "kickoff": "2026-11-22T13:00:00Z",
-     "status": "FINISHED",
-     "matchday": 13,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Barça",
-      "tla": "FCB",
-      "crest": "https://crests.football-data.org/81.png",
-      "elo": 1907
-     },
-     "away": {
-      "name": "Villarreal",
-      "tla": "VIL",
-      "crest": "https://crests.football-data.org/94.png",
-      "elo": 1646
-     },
-     "score": {
-      "home": 3,
-      "away": 2
-     },
-     "prob": {
-      "home": 79,
-      "draw": 13,
-      "away": 8
-     }
-    },
     {
      "id": 564750,
      "kickoff": "2026-11-22T15:15:00Z",
