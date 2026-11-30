@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T01:36:51Z",
+ "generated_at": "2026-11-30T10:38:49Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -3075,7 +3075,7 @@
       "name": "Napoli",
       "tla": "NAP",
       "crest": "https://crests.football-data.org/113.png",
-      "elo": 1645
+      "elo": 1641
      },
      "score": {
       "home": 2,
@@ -3103,7 +3103,7 @@
       "name": "Dortmund",
       "tla": "BVB",
       "crest": "https://crests.football-data.org/4.png",
-      "elo": 1764
+      "elo": 1750
      },
      "score": {
       "home": 1,
@@ -3187,7 +3187,7 @@
       "name": "RC Lens",
       "tla": "RCL",
       "crest": "https://crests.football-data.org/546.png",
-      "elo": 1566
+      "elo": 1578
      },
      "score": {
       "home": 3,
@@ -3209,7 +3209,7 @@
       "name": "Como 1907",
       "tla": "COM",
       "crest": "https://crests.football-data.org/7397.png",
-      "elo": 1738
+      "elo": 1749
      },
      "away": {
       "name": "PAE AEK",
@@ -3293,13 +3293,13 @@
       "name": "Inter",
       "tla": "INT",
       "crest": "https://crests.football-data.org/108.png",
-      "elo": 1826
+      "elo": 1830
      },
      "away": {
       "name": "Stuttgart",
       "tla": "VFB",
       "crest": "https://crests.football-data.org/10.png",
-      "elo": 1638
+      "elo": 1634
      },
      "score": {
       "home": 2,
@@ -3349,13 +3349,13 @@
       "name": "PSG",
       "tla": "PSG",
       "crest": "https://crests.football-data.org/524.png",
-      "elo": 1802
+      "elo": 1791
      },
      "away": {
       "name": "Roma",
       "tla": "ROM",
       "crest": "https://crests.football-data.org/100.png",
-      "elo": 1753
+      "elo": 1756
      },
      "score": {
       "home": 2,
@@ -3405,13 +3405,13 @@
       "name": "Lille",
       "tla": "LIL",
       "crest": "https://crests.football-data.org/521.png",
-      "elo": 1622
+      "elo": 1610
      },
      "away": {
       "name": "Bayern",
       "tla": "FCB",
       "crest": "https://crests.football-data.org/5.png",
-      "elo": 1869
+      "elo": 1862
      },
      "score": {
       "home": 2,
@@ -3570,13 +3570,13 @@
       "name": "PSG",
       "tla": "PSG",
       "crest": "https://crests.football-data.org/524.png",
-      "elo": 1802
+      "elo": 1791
      },
      "score": null,
      "prob": {
-      "home": 23,
+      "home": 25,
       "draw": 25,
-      "away": 52
+      "away": 50
      }
     },
     {
@@ -3589,7 +3589,7 @@
       "name": "Bayern",
       "tla": "FCB",
       "crest": "https://crests.football-data.org/5.png",
-      "elo": 1869
+      "elo": 1862
      },
      "away": {
       "name": "Slavia Praha",
@@ -3599,9 +3599,9 @@
      },
      "score": null,
      "prob": {
-      "home": 91,
+      "home": 90,
       "draw": 6,
-      "away": 3
+      "away": 4
      }
     },
     {
@@ -3614,7 +3614,7 @@
       "name": "Napoli",
       "tla": "NAP",
       "crest": "https://crests.football-data.org/113.png",
-      "elo": 1645
+      "elo": 1641
      },
      "away": {
       "name": "Club Brugge",
@@ -3624,8 +3624,8 @@
      },
      "score": null,
      "prob": {
-      "home": 66,
-      "draw": 19,
+      "home": 65,
+      "draw": 20,
       "away": 15
      }
     },
@@ -3639,7 +3639,7 @@
       "name": "Roma",
       "tla": "ROM",
       "crest": "https://crests.football-data.org/100.png",
-      "elo": 1753
+      "elo": 1756
      },
      "away": {
       "name": "Sporting CP",
@@ -3720,13 +3720,13 @@
       "name": "Como 1907",
       "tla": "COM",
       "crest": "https://crests.football-data.org/7397.png",
-      "elo": 1738
+      "elo": 1749
      },
      "score": null,
      "prob": {
-      "home": 36,
+      "home": 34,
       "draw": 27,
-      "away": 37
+      "away": 39
      }
     },
     {
@@ -3789,19 +3789,19 @@
       "name": "Dortmund",
       "tla": "BVB",
       "crest": "https://crests.football-data.org/4.png",
-      "elo": 1764
+      "elo": 1750
      },
      "away": {
       "name": "Inter",
       "tla": "INT",
       "crest": "https://crests.football-data.org/108.png",
-      "elo": 1826
+      "elo": 1830
      },
      "score": null,
      "prob": {
-      "home": 37,
+      "home": 34,
       "draw": 27,
-      "away": 36
+      "away": 39
      }
     },
     {
@@ -3864,7 +3864,7 @@
       "name": "RC Lens",
       "tla": "RCL",
       "crest": "https://crests.football-data.org/546.png",
-      "elo": 1566
+      "elo": 1578
      },
      "away": {
       "name": "Bodø/Glimt",
@@ -3874,9 +3874,9 @@
      },
      "score": null,
      "prob": {
-      "home": 57,
-      "draw": 23,
-      "away": 20
+      "home": 59,
+      "draw": 22,
+      "away": 19
      }
     },
     {
@@ -3914,19 +3914,19 @@
       "name": "Stuttgart",
       "tla": "VFB",
       "crest": "https://crests.football-data.org/10.png",
-      "elo": 1638
+      "elo": 1634
      },
      "away": {
       "name": "Lille",
       "tla": "LIL",
       "crest": "https://crests.football-data.org/521.png",
-      "elo": 1622
+      "elo": 1610
      },
      "score": null,
      "prob": {
-      "home": 48,
+      "home": 49,
       "draw": 25,
-      "away": 27
+      "away": 26
      }
     }
    ],
