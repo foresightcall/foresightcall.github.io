@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-30T19:21:46Z",
+ "generated_at": "2026-11-30T22:16:13Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 749,
-  "accuracy": 0.497,
-  "always_home_accuracy": 0.433
+  "matches": 750,
+  "accuracy": 0.496,
+  "always_home_accuracy": 0.432
  },
  "competitions": [
   {
@@ -1500,34 +1500,6 @@
    "name": "La Liga",
    "matches": [
     {
-     "id": 564753,
-     "kickoff": "2026-11-22T20:00:00Z",
-     "status": "FINISHED",
-     "matchday": 13,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Getafe",
-      "tla": "GET",
-      "crest": "https://crests.football-data.org/82.png",
-      "elo": 1492
-     },
-     "away": {
-      "name": "Atleti",
-      "tla": "ATL",
-      "crest": "https://crests.football-data.org/78.png",
-      "elo": 1735
-     },
-     "score": {
-      "home": 0,
-      "away": 3
-     },
-     "prob": {
-      "home": 20,
-      "draw": 23,
-      "away": 57
-     }
-    },
-    {
      "id": 564757,
      "kickoff": "2026-11-23T20:00:00Z",
      "status": "FINISHED",
@@ -1810,22 +1782,25 @@
     {
      "id": 564763,
      "kickoff": "2026-11-30T20:00:00Z",
-     "status": "UPCOMING",
+     "status": "FINISHED",
      "matchday": 14,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Espanyol",
       "tla": "ESP",
       "crest": "https://crests.football-data.org/80.png",
-      "elo": 1506
+      "elo": 1504
      },
      "away": {
       "name": "Getafe",
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png",
-      "elo": 1492
+      "elo": 1494
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "prob": {
       "home": 48,
       "draw": 25,
@@ -1898,7 +1873,7 @@
       "name": "Espanyol",
       "tla": "ESP",
       "crest": "https://crests.football-data.org/80.png",
-      "elo": 1506
+      "elo": 1504
      },
      "score": null,
      "prob": {
@@ -2067,7 +2042,7 @@
       "name": "Getafe",
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png",
-      "elo": 1492
+      "elo": 1494
      },
      "away": {
       "name": "Valencia",
@@ -2348,12 +2323,12 @@
       "name": "Getafe",
       "tla": "GET",
       "crest": "https://crests.football-data.org/82.png",
-      "elo": 1492
+      "elo": 1494
      },
      "score": null,
      "prob": {
-      "home": 53,
-      "draw": 24,
+      "home": 52,
+      "draw": 25,
       "away": 23
      }
     },
@@ -2392,7 +2367,7 @@
       "name": "Espanyol",
       "tla": "ESP",
       "crest": "https://crests.football-data.org/80.png",
-      "elo": 1506
+      "elo": 1504
      },
      "away": {
       "name": "Celta",
@@ -2620,6 +2595,27 @@
      "gd": 2
     },
     {
+     "team": "Espanyol",
+     "tla": "ESP",
+     "crest": "https://crests.football-data.org/80.png",
+     "p": 14,
+     "w": 4,
+     "d": 4,
+     "l": 6,
+     "gf": 14,
+     "ga": 14,
+     "pts": 16,
+     "form": [
+      "L",
+      "W",
+      "D",
+      "W",
+      "D"
+     ],
+     "pos": 11,
+     "gd": 0
+    },
+    {
      "team": "Osasuna",
      "tla": "OSA",
      "crest": "https://crests.football-data.org/79.png",
@@ -2637,29 +2633,8 @@
       "W",
       "D"
      ],
-     "pos": 11,
-     "gd": -10
-    },
-    {
-     "team": "Espanyol",
-     "tla": "ESP",
-     "crest": "https://crests.football-data.org/80.png",
-     "p": 13,
-     "w": 4,
-     "d": 3,
-     "l": 6,
-     "gf": 14,
-     "ga": 14,
-     "pts": 15,
-     "form": [
-      "L",
-      "L",
-      "W",
-      "D",
-      "W"
-     ],
      "pos": 12,
-     "gd": 0
+     "gd": -10
     },
     {
      "team": "Deportivo",
@@ -2746,6 +2721,27 @@
      "gd": -11
     },
     {
+     "team": "Getafe",
+     "tla": "GET",
+     "crest": "https://crests.football-data.org/82.png",
+     "p": 14,
+     "w": 3,
+     "d": 4,
+     "l": 7,
+     "gf": 8,
+     "ga": 21,
+     "pts": 13,
+     "form": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 17,
+     "gd": -13
+    },
+    {
      "team": "Levante",
      "tla": "LEV",
      "crest": "https://crests.football-data.org/88.png",
@@ -2763,29 +2759,8 @@
       "D",
       "L"
      ],
-     "pos": 17,
-     "gd": -7
-    },
-    {
-     "team": "Getafe",
-     "tla": "GET",
-     "crest": "https://crests.football-data.org/82.png",
-     "p": 13,
-     "w": 3,
-     "d": 3,
-     "l": 7,
-     "gf": 8,
-     "ga": 21,
-     "pts": 12,
-     "form": [
-      "D",
-      "L",
-      "W",
-      "L",
-      "L"
-     ],
      "pos": 18,
-     "gd": -13
+     "gd": -7
     },
     {
      "team": "Elche",
