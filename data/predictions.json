@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-01T20:19:16Z",
+ "generated_at": "2026-12-01T22:54:32Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 749,
+  "matches": 750,
   "accuracy": 0.497,
   "always_home_accuracy": 0.433
  },
@@ -57,7 +57,7 @@
       "name": "Coventry City",
       "tla": "COV",
       "crest": "https://crests.football-data.org/1076.png",
-      "elo": 1507
+      "elo": 1515
      },
      "score": {
       "home": 3,
@@ -107,7 +107,7 @@
       "name": "Ipswich Town",
       "tla": "IPS",
       "crest": "https://crests.football-data.org/349.png",
-      "elo": 1397
+      "elo": 1389
      },
      "away": {
       "name": "Aston Villa",
@@ -296,23 +296,23 @@
     {
      "id": 560668,
      "kickoff": "2026-12-01T20:00:00Z",
-     "status": "LIVE",
+     "status": "FINISHED",
      "matchday": 13,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Coventry City",
       "tla": "COV",
       "crest": "https://crests.football-data.org/1076.png",
-      "elo": 1507
+      "elo": 1515
      },
      "away": {
       "name": "Ipswich Town",
       "tla": "IPS",
       "crest": "https://crests.football-data.org/349.png",
-      "elo": 1397
+      "elo": 1389
      },
      "score": {
-      "home": 0,
+      "home": 2,
       "away": 0
      },
      "prob": {
@@ -587,13 +587,13 @@
       "name": "Coventry City",
       "tla": "COV",
       "crest": "https://crests.football-data.org/1076.png",
-      "elo": 1507
+      "elo": 1515
      },
      "score": null,
      "prob": {
-      "home": 55,
+      "home": 54,
       "draw": 24,
-      "away": 21
+      "away": 22
      }
     },
     {
@@ -612,7 +612,7 @@
       "name": "Ipswich Town",
       "tla": "IPS",
       "crest": "https://crests.football-data.org/349.png",
-      "elo": 1397
+      "elo": 1389
      },
      "score": null,
      "prob": {
@@ -806,7 +806,7 @@
       "name": "Ipswich Town",
       "tla": "IPS",
       "crest": "https://crests.football-data.org/349.png",
-      "elo": 1397
+      "elo": 1389
      },
      "away": {
       "name": "Newcastle",
@@ -816,9 +816,9 @@
      },
      "score": null,
      "prob": {
-      "home": 22,
+      "home": 21,
       "draw": 24,
-      "away": 54
+      "away": 55
      }
     },
     {
@@ -981,7 +981,7 @@
       "name": "Coventry City",
       "tla": "COV",
       "crest": "https://crests.football-data.org/1076.png",
-      "elo": 1507
+      "elo": 1515
      },
      "away": {
       "name": "Aston Villa",
@@ -991,9 +991,9 @@
      },
      "score": null,
      "prob": {
-      "home": 30,
+      "home": 31,
       "draw": 26,
-      "away": 44
+      "away": 43
      }
     },
     {
@@ -1322,6 +1322,27 @@
      "gd": -3
     },
     {
+     "team": "Coventry City",
+     "tla": "COV",
+     "crest": "https://crests.football-data.org/1076.png",
+     "p": 13,
+     "w": 5,
+     "d": 0,
+     "l": 8,
+     "gf": 15,
+     "ga": 24,
+     "pts": 15,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 14,
+     "gd": -9
+    },
+    {
      "team": "Nottingham",
      "tla": "NOT",
      "crest": "https://crests.football-data.org/351.png",
@@ -1339,50 +1360,29 @@
       "L",
       "W"
      ],
-     "pos": 14,
+     "pos": 15,
      "gd": -5
     },
     {
      "team": "Ipswich Town",
      "tla": "IPS",
      "crest": "https://crests.football-data.org/349.png",
-     "p": 12,
+     "p": 13,
      "w": 3,
      "d": 3,
-     "l": 6,
+     "l": 7,
      "gf": 17,
-     "ga": 24,
+     "ga": 26,
      "pts": 12,
      "form": [
       "D",
+      "L",
+      "L",
       "D",
-      "L",
-      "L",
-      "D"
-     ],
-     "pos": 15,
-     "gd": -7
-    },
-    {
-     "team": "Coventry City",
-     "tla": "COV",
-     "crest": "https://crests.football-data.org/1076.png",
-     "p": 12,
-     "w": 4,
-     "d": 0,
-     "l": 8,
-     "gf": 13,
-     "ga": 24,
-     "pts": 12,
-     "form": [
-      "L",
-      "W",
-      "L",
-      "W",
       "L"
      ],
      "pos": 16,
-     "gd": -11
+     "gd": -9
     },
     {
      "team": "Fulham",
