@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:17:14Z",
+ "generated_at": "2026-12-03T20:11:59Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -548,7 +548,7 @@
     {
      "id": 560662,
      "kickoff": "2026-12-03T20:00:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 13,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -563,7 +563,10 @@
       "crest": "https://crests.football-data.org/63.png",
       "elo": 1549
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "prob": {
       "home": 44,
       "draw": 26,
@@ -1168,6 +1171,31 @@
       "home": 67,
       "draw": 19,
       "away": 14
+     }
+    },
+    {
+     "id": 560700,
+     "kickoff": "2026-12-19T17:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 16,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Liverpool",
+      "tla": "LIV",
+      "crest": "https://crests.football-data.org/64.png",
+      "elo": 1727
+     },
+     "away": {
+      "name": "Tottenham",
+      "tla": "TOT",
+      "crest": "https://crests.football-data.org/73.png",
+      "elo": 1539
+     },
+     "score": null,
+     "prob": {
+      "home": 71,
+      "draw": 17,
+      "away": 12
      }
     }
    ],
@@ -2508,6 +2536,56 @@
       "draw": 25,
       "away": 25
      }
+    },
+    {
+     "id": 564792,
+     "kickoff": "2026-12-19T17:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 17,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Osasuna",
+      "tla": "OSA",
+      "crest": "https://crests.football-data.org/79.png",
+      "elo": 1486
+     },
+     "away": {
+      "name": "Villarreal",
+      "tla": "VIL",
+      "crest": "https://crests.football-data.org/94.png",
+      "elo": 1646
+     },
+     "score": null,
+     "prob": {
+      "home": 25,
+      "draw": 25,
+      "away": 50
+     }
+    },
+    {
+     "id": 564793,
+     "kickoff": "2026-12-19T20:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 17,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Barça",
+      "tla": "FCB",
+      "crest": "https://crests.football-data.org/81.png",
+      "elo": 1911
+     },
+     "away": {
+      "name": "Real Sociedad",
+      "tla": "RSO",
+      "crest": "https://crests.football-data.org/92.png",
+      "elo": 1531
+     },
+     "score": null,
+     "prob": {
+      "home": 88,
+      "draw": 8,
+      "away": 4
+     }
     }
    ],
    "table": [
@@ -2937,258 +3015,6 @@
    "code": "CL",
    "name": "Champions League",
    "matches": [
-    {
-     "id": 575404,
-     "kickoff": "2026-11-25T17:45:00Z",
-     "status": "FINISHED",
-     "matchday": 5,
-     "stage": "LEAGUE_STAGE",
-     "home": {
-      "name": "Sabah FK",
-      "tla": "SAB",
-      "crest": "https://crests.football-data.org/10233.png",
-      "elo": 1451
-     },
-     "away": {
-      "name": "Barça",
-      "tla": "FCB",
-      "crest": "https://crests.football-data.org/81.png",
-      "elo": 1911
-     },
-     "score": {
-      "home": 1,
-      "away": 4
-     },
-     "prob": {
-      "home": 6,
-      "draw": 10,
-      "away": 84
-     }
-    },
-    {
-     "id": 575405,
-     "kickoff": "2026-11-25T17:45:00Z",
-     "status": "FINISHED",
-     "matchday": 5,
-     "stage": "LEAGUE_STAGE",
-     "home": {
-      "name": "Slavia Praha",
-      "tla": "SLP",
-      "crest": "https://crests.football-data.org/930.png",
-      "elo": 1442
-     },
-     "away": {
-      "name": "Villarreal",
-      "tla": "VIL",
-      "crest": "https://crests.football-data.org/94.png",
-      "elo": 1646
-     },
-     "score": {
-      "home": 0,
-      "away": 1
-     },
-     "prob": {
-      "home": 23,
-      "draw": 24,
-      "away": 53
-     }
-    },
-    {
-     "id": 575406,
-     "kickoff": "2026-11-25T20:00:00Z",
-     "status": "FINISHED",
-     "matchday": 5,
-     "stage": "LEAGUE_STAGE",
-     "home": {
-      "name": "Inter",
-      "tla": "INT",
-      "crest": "https://crests.football-data.org/108.png",
-      "elo": 1830
-     },
-     "away": {
-      "name": "Stuttgart",
-      "tla": "VFB",
-      "crest": "https://crests.football-data.org/10.png",
-      "elo": 1634
-     },
-     "score": {
-      "home": 2,
-      "away": 0
-     },
-     "prob": {
-      "home": 70,
-      "draw": 18,
-      "away": 12
-     }
-    },
-    {
-     "id": 575407,
-     "kickoff": "2026-11-25T20:00:00Z",
-     "status": "FINISHED",
-     "matchday": 5,
-     "stage": "LEAGUE_STAGE",
-     "home": {
-      "name": "Atleti",
-      "tla": "ATL",
-      "crest": "https://crests.football-data.org/78.png",
-      "elo": 1731
-     },
-     "away": {
-      "name": "Viking",
-      "tla": "VIK",
-      "crest": "https://crests.football-data.org/5720.png",
-      "elo": 1475
-     },
-     "score": {
-      "home": 2,
-      "away": 0
-     },
-     "prob": {
-      "home": 77,
-      "draw": 14,
-      "away": 9
-     }
-    },
-    {
-     "id": 575408,
-     "kickoff": "2026-11-25T20:00:00Z",
-     "status": "FINISHED",
-     "matchday": 5,
-     "stage": "LEAGUE_STAGE",
-     "home": {
-      "name": "PSG",
-      "tla": "PSG",
-      "crest": "https://crests.football-data.org/524.png",
-      "elo": 1791
-     },
-     "away": {
-      "name": "Roma",
-      "tla": "ROM",
-      "crest": "https://crests.football-data.org/100.png",
-      "elo": 1756
-     },
-     "score": {
-      "home": 2,
-      "away": 2
-     },
-     "prob": {
-      "home": 54,
-      "draw": 24,
-      "away": 22
-     }
-    },
-    {
-     "id": 575409,
-     "kickoff": "2026-11-25T20:00:00Z",
-     "status": "FINISHED",
-     "matchday": 5,
-     "stage": "LEAGUE_STAGE",
-     "home": {
-      "name": "Club Brugge",
-      "tla": "BRU",
-      "crest": "https://crests.football-data.org/851.png",
-      "elo": 1501
-     },
-     "away": {
-      "name": "Liverpool",
-      "tla": "LIV",
-      "crest": "https://crests.football-data.org/64.png",
-      "elo": 1727
-     },
-     "score": {
-      "home": 0,
-      "away": 3
-     },
-     "prob": {
-      "home": 21,
-      "draw": 23,
-      "away": 56
-     }
-    },
-    {
-     "id": 575410,
-     "kickoff": "2026-11-25T20:00:00Z",
-     "status": "FINISHED",
-     "matchday": 5,
-     "stage": "LEAGUE_STAGE",
-     "home": {
-      "name": "Lille",
-      "tla": "LIL",
-      "crest": "https://crests.football-data.org/521.png",
-      "elo": 1610
-     },
-     "away": {
-      "name": "Bayern",
-      "tla": "FCB",
-      "crest": "https://crests.football-data.org/5.png",
-      "elo": 1862
-     },
-     "score": {
-      "home": 2,
-      "away": 1
-     },
-     "prob": {
-      "home": 15,
-      "draw": 19,
-      "away": 66
-     }
-    },
-    {
-     "id": 575411,
-     "kickoff": "2026-11-25T20:00:00Z",
-     "status": "FINISHED",
-     "matchday": 5,
-     "stage": "LEAGUE_STAGE",
-     "home": {
-      "name": "Sporting CP",
-      "tla": "SPO",
-      "crest": "https://crests.football-data.org/498.png",
-      "elo": 1505
-     },
-     "away": {
-      "name": "Man United",
-      "tla": "MUN",
-      "crest": "https://crests.football-data.org/66.png",
-      "elo": 1566
-     },
-     "score": {
-      "home": 2,
-      "away": 2
-     },
-     "prob": {
-      "home": 33,
-      "draw": 27,
-      "away": 40
-     }
-    },
-    {
-     "id": 575412,
-     "kickoff": "2026-11-25T20:00:00Z",
-     "status": "FINISHED",
-     "matchday": 5,
-     "stage": "LEAGUE_STAGE",
-     "home": {
-      "name": "Shaktar",
-      "tla": "SHD",
-      "crest": "https://crests.football-data.org/1887.png",
-      "elo": 1459
-     },
-     "away": {
-      "name": "Fenerbahçe",
-      "tla": "FEN",
-      "crest": "https://crests.football-data.org/613.png",
-      "elo": 1488
-     },
-     "score": {
-      "home": 0,
-      "away": 1
-     },
-     "prob": {
-      "home": 45,
-      "draw": 26,
-      "away": 29
-     }
-    },
     {
      "id": 575413,
      "kickoff": "2026-12-08T17:45:00Z",
