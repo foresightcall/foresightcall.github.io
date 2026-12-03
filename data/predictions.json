@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T20:11:59Z",
+ "generated_at": "2026-12-03T22:53:35Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 749,
+  "matches": 750,
   "accuracy": 0.499,
-  "always_home_accuracy": 0.438
+  "always_home_accuracy": 0.437
  },
  "competitions": [
   {
@@ -163,7 +163,7 @@
       "name": "Fulham",
       "tla": "FUL",
       "crest": "https://crests.football-data.org/63.png",
-      "elo": 1549
+      "elo": 1550
      },
      "away": {
       "name": "Bournemouth",
@@ -225,7 +225,7 @@
       "name": "Tottenham",
       "tla": "TOT",
       "crest": "https://crests.football-data.org/73.png",
-      "elo": 1539
+      "elo": 1538
      },
      "score": {
       "home": 0,
@@ -548,24 +548,24 @@
     {
      "id": 560662,
      "kickoff": "2026-12-03T20:00:00Z",
-     "status": "LIVE",
+     "status": "FINISHED",
      "matchday": 13,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Tottenham",
       "tla": "TOT",
       "crest": "https://crests.football-data.org/73.png",
-      "elo": 1539
+      "elo": 1538
      },
      "away": {
       "name": "Fulham",
       "tla": "FUL",
       "crest": "https://crests.football-data.org/63.png",
-      "elo": 1549
+      "elo": 1550
      },
      "score": {
-      "home": 0,
-      "away": 0
+      "home": 1,
+      "away": 1
      },
      "prob": {
       "home": 44,
@@ -789,7 +789,7 @@
       "name": "Fulham",
       "tla": "FUL",
       "crest": "https://crests.football-data.org/63.png",
-      "elo": 1549
+      "elo": 1550
      },
      "score": null,
      "prob": {
@@ -808,7 +808,7 @@
       "name": "Tottenham",
       "tla": "TOT",
       "crest": "https://crests.football-data.org/73.png",
-      "elo": 1539
+      "elo": 1538
      },
      "away": {
       "name": "Arsenal",
@@ -883,7 +883,7 @@
       "name": "Fulham",
       "tla": "FUL",
       "crest": "https://crests.football-data.org/63.png",
-      "elo": 1549
+      "elo": 1550
      },
      "away": {
       "name": "Brentford",
@@ -893,8 +893,8 @@
      },
      "score": null,
      "prob": {
-      "home": 32,
-      "draw": 27,
+      "home": 33,
+      "draw": 26,
       "away": 41
      }
     },
@@ -1064,7 +1064,7 @@
       "name": "Tottenham",
       "tla": "TOT",
       "crest": "https://crests.football-data.org/73.png",
-      "elo": 1539
+      "elo": 1538
      },
      "score": null,
      "prob": {
@@ -1114,7 +1114,7 @@
       "name": "Fulham",
       "tla": "FUL",
       "crest": "https://crests.football-data.org/63.png",
-      "elo": 1549
+      "elo": 1550
      },
      "score": null,
      "prob": {
@@ -1189,7 +1189,7 @@
       "name": "Tottenham",
       "tla": "TOT",
       "crest": "https://crests.football-data.org/73.png",
-      "elo": 1539
+      "elo": 1538
      },
      "score": null,
      "prob": {
@@ -1348,6 +1348,27 @@
      "gd": 6
     },
     {
+     "team": "Tottenham",
+     "tla": "TOT",
+     "crest": "https://crests.football-data.org/73.png",
+     "p": 13,
+     "w": 5,
+     "d": 4,
+     "l": 4,
+     "gf": 15,
+     "ga": 12,
+     "pts": 19,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 8,
+     "gd": 3
+    },
+    {
      "team": "Chelsea",
      "tla": "CHE",
      "crest": "https://crests.football-data.org/61.png",
@@ -1365,7 +1386,7 @@
       "L",
       "W"
      ],
-     "pos": 8,
+     "pos": 9,
      "gd": 0
     },
     {
@@ -1386,7 +1407,7 @@
       "W",
       "W"
      ],
-     "pos": 9,
+     "pos": 10,
      "gd": -1
     },
     {
@@ -1406,27 +1427,6 @@
       "W",
       "W",
       "D"
-     ],
-     "pos": 10,
-     "gd": 3
-    },
-    {
-     "team": "Tottenham",
-     "tla": "TOT",
-     "crest": "https://crests.football-data.org/73.png",
-     "p": 12,
-     "w": 5,
-     "d": 3,
-     "l": 4,
-     "gf": 14,
-     "ga": 11,
-     "pts": 18,
-     "form": [
-      "W",
-      "W",
-      "L",
-      "W",
-      "W"
      ],
      "pos": 11,
      "gd": 3
@@ -1516,6 +1516,27 @@
      "gd": -5
     },
     {
+     "team": "Fulham",
+     "tla": "FUL",
+     "crest": "https://crests.football-data.org/63.png",
+     "p": 13,
+     "w": 2,
+     "d": 6,
+     "l": 5,
+     "gf": 13,
+     "ga": 16,
+     "pts": 12,
+     "form": [
+      "D",
+      "D",
+      "D",
+      "L",
+      "D"
+     ],
+     "pos": 16,
+     "gd": -3
+    },
+    {
      "team": "Ipswich Town",
      "tla": "IPS",
      "crest": "https://crests.football-data.org/349.png",
@@ -1533,29 +1554,8 @@
       "D",
       "L"
      ],
-     "pos": 16,
-     "gd": -9
-    },
-    {
-     "team": "Fulham",
-     "tla": "FUL",
-     "crest": "https://crests.football-data.org/63.png",
-     "p": 12,
-     "w": 2,
-     "d": 5,
-     "l": 5,
-     "gf": 12,
-     "ga": 15,
-     "pts": 11,
-     "form": [
-      "W",
-      "D",
-      "D",
-      "D",
-      "L"
-     ],
      "pos": 17,
-     "gd": -3
+     "gd": -9
     },
     {
      "team": "Sunderland",
