@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:33:10Z",
+ "generated_at": "2026-12-03T17:17:14Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -1093,6 +1093,81 @@
       "home": 53,
       "draw": 24,
       "away": 23
+     }
+    },
+    {
+     "id": 560692,
+     "kickoff": "2026-12-19T15:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 16,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Leeds United",
+      "tla": "LEE",
+      "crest": "https://crests.football-data.org/341.png",
+      "elo": 1608
+     },
+     "away": {
+      "name": "Fulham",
+      "tla": "FUL",
+      "crest": "https://crests.football-data.org/63.png",
+      "elo": 1549
+     },
+     "score": null,
+     "prob": {
+      "home": 54,
+      "draw": 24,
+      "away": 22
+     }
+    },
+    {
+     "id": 560696,
+     "kickoff": "2026-12-19T15:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 16,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Man City",
+      "tla": "MCI",
+      "crest": "https://crests.football-data.org/65.png",
+      "elo": 1773
+     },
+     "away": {
+      "name": "Hull City",
+      "tla": "HUL",
+      "crest": "https://crests.football-data.org/322.png",
+      "elo": 1570
+     },
+     "score": null,
+     "prob": {
+      "home": 73,
+      "draw": 16,
+      "away": 11
+     }
+    },
+    {
+     "id": 560698,
+     "kickoff": "2026-12-19T15:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 16,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Bournemouth",
+      "tla": "BOU",
+      "crest": "https://crests.football-data.org/bournemouth.png",
+      "elo": 1666
+     },
+     "away": {
+      "name": "Coventry City",
+      "tla": "COV",
+      "crest": "https://crests.football-data.org/1076.png",
+      "elo": 1515
+     },
+     "score": null,
+     "prob": {
+      "home": 67,
+      "draw": 19,
+      "away": 14
      }
     }
    ],
@@ -2407,6 +2482,31 @@
       "home": 44,
       "draw": 26,
       "away": 30
+     }
+    },
+    {
+     "id": 564791,
+     "kickoff": "2026-12-19T15:15:00Z",
+     "status": "UPCOMING",
+     "matchday": 17,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Valencia",
+      "tla": "VAL",
+      "crest": "https://crests.football-data.org/95.png",
+      "elo": 1531
+     },
+     "away": {
+      "name": "Espanyol",
+      "tla": "ESP",
+      "crest": "https://crests.football-data.org/80.png",
+      "elo": 1504
+     },
+     "score": null,
+     "prob": {
+      "home": 50,
+      "draw": 25,
+      "away": 25
      }
     }
    ],
