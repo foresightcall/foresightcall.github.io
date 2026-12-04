@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:24:24Z",
+ "generated_at": "2026-12-04T22:05:07Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -2688,6 +2688,31 @@
      }
     },
     {
+     "id": 564789,
+     "kickoff": "2026-12-20T00:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 17,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Getafe",
+      "tla": "GET",
+      "crest": "https://crests.football-data.org/82.png",
+      "elo": 1494
+     },
+     "away": {
+      "name": "Levante",
+      "tla": "LEV",
+      "crest": "https://crests.football-data.org/88.png",
+      "elo": 1498
+     },
+     "score": null,
+     "prob": {
+      "home": 45,
+      "draw": 26,
+      "away": 29
+     }
+    },
+    {
      "id": 564795,
      "kickoff": "2026-12-20T13:00:00Z",
      "status": "UPCOMING",
@@ -2738,31 +2763,6 @@
      }
     },
     {
-     "id": 564789,
-     "kickoff": "2026-12-20T17:30:00Z",
-     "status": "UPCOMING",
-     "matchday": 17,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Getafe",
-      "tla": "GET",
-      "crest": "https://crests.football-data.org/82.png",
-      "elo": 1494
-     },
-     "away": {
-      "name": "Levante",
-      "tla": "LEV",
-      "crest": "https://crests.football-data.org/88.png",
-      "elo": 1498
-     },
-     "score": null,
-     "prob": {
-      "home": 45,
-      "draw": 26,
-      "away": 29
-     }
-    },
-    {
      "id": 564790,
      "kickoff": "2026-12-20T17:30:00Z",
      "status": "UPCOMING",
@@ -2785,6 +2785,31 @@
       "home": 50,
       "draw": 25,
       "away": 25
+     }
+    },
+    {
+     "id": 564796,
+     "kickoff": "2026-12-20T20:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 17,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Deportivo",
+      "tla": "DEP",
+      "crest": "https://crests.football-data.org/560.png",
+      "elo": 1519
+     },
+     "away": {
+      "name": "Real Madrid",
+      "tla": "RMA",
+      "crest": "https://crests.football-data.org/86.png",
+      "elo": 1858
+     },
+     "score": null,
+     "prob": {
+      "home": 11,
+      "draw": 16,
+      "away": 73
      }
     }
    ],
