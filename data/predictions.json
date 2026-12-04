@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:53:35Z",
+ "generated_at": "2026-12-04T02:34:49Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -2585,6 +2585,31 @@
       "home": 88,
       "draw": 8,
       "away": 4
+     }
+    },
+    {
+     "id": 564789,
+     "kickoff": "2026-12-20T00:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 17,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Getafe",
+      "tla": "GET",
+      "crest": "https://crests.football-data.org/82.png",
+      "elo": 1494
+     },
+     "away": {
+      "name": "Levante",
+      "tla": "LEV",
+      "crest": "https://crests.football-data.org/88.png",
+      "elo": 1498
+     },
+     "score": null,
+     "prob": {
+      "home": 45,
+      "draw": 26,
+      "away": 29
      }
     }
    ],
