@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T02:34:49Z",
+ "generated_at": "2026-12-04T13:35:53Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 750,
+  "matches": 749,
   "accuracy": 0.499,
-  "always_home_accuracy": 0.437
+  "always_home_accuracy": 0.438
  },
  "competitions": [
   {
@@ -2610,6 +2610,31 @@
       "home": 45,
       "draw": 26,
       "away": 29
+     }
+    },
+    {
+     "id": 564795,
+     "kickoff": "2026-12-20T13:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 17,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png",
+      "elo": 1548
+     },
+     "away": {
+      "name": "Málaga",
+      "tla": "MAL",
+      "crest": "https://crests.football-data.org/84.png",
+      "elo": 1446
+     },
+     "score": null,
+     "prob": {
+      "home": 60,
+      "draw": 22,
+      "away": 18
      }
     }
    ],
