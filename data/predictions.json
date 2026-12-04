@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:17:25Z",
+ "generated_at": "2026-12-04T19:24:24Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -1271,6 +1271,31 @@
       "home": 51,
       "draw": 25,
       "away": 24
+     }
+    },
+    {
+     "id": 560699,
+     "kickoff": "2026-12-20T16:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 16,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Arsenal",
+      "tla": "ARS",
+      "crest": "https://crests.football-data.org/57.png",
+      "elo": 1837
+     },
+     "away": {
+      "name": "Man United",
+      "tla": "MUN",
+      "crest": "https://crests.football-data.org/66.png",
+      "elo": 1566
+     },
+     "score": null,
+     "prob": {
+      "home": 80,
+      "draw": 12,
+      "away": 8
      }
     }
    ],
@@ -2710,6 +2735,56 @@
       "home": 21,
       "draw": 24,
       "away": 55
+     }
+    },
+    {
+     "id": 564789,
+     "kickoff": "2026-12-20T17:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 17,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Getafe",
+      "tla": "GET",
+      "crest": "https://crests.football-data.org/82.png",
+      "elo": 1494
+     },
+     "away": {
+      "name": "Levante",
+      "tla": "LEV",
+      "crest": "https://crests.football-data.org/88.png",
+      "elo": 1498
+     },
+     "score": null,
+     "prob": {
+      "home": 45,
+      "draw": 26,
+      "away": 29
+     }
+    },
+    {
+     "id": 564790,
+     "kickoff": "2026-12-20T17:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 17,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Alavés",
+      "tla": "ALA",
+      "crest": "https://crests.football-data.org/263.png",
+      "elo": 1536
+     },
+     "away": {
+      "name": "Elche",
+      "tla": "ELC",
+      "crest": "https://crests.football-data.org/285.png",
+      "elo": 1505
+     },
+     "score": null,
+     "prob": {
+      "home": 50,
+      "draw": 25,
+      "away": 25
      }
     }
    ],
