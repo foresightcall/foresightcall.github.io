@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T22:05:07Z",
+ "generated_at": "2026-12-05T01:43:01Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 749,
+  "matches": 750,
   "accuracy": 0.499,
-  "always_home_accuracy": 0.438
+  "always_home_accuracy": 0.437
  },
  "competitions": [
   {
@@ -1854,7 +1854,7 @@
       "name": "Alavés",
       "tla": "ALA",
       "crest": "https://crests.football-data.org/263.png",
-      "elo": 1536
+      "elo": 1534
      },
      "score": {
       "home": 1,
@@ -1988,7 +1988,7 @@
       "name": "Espanyol",
       "tla": "ESP",
       "crest": "https://crests.football-data.org/80.png",
-      "elo": 1504
+      "elo": 1506
      },
      "away": {
       "name": "Getafe",
@@ -2065,22 +2065,25 @@
     {
      "id": 564770,
      "kickoff": "2026-12-04T20:00:00Z",
-     "status": "UPCOMING",
+     "status": "FINISHED",
      "matchday": 15,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Alavés",
       "tla": "ALA",
       "crest": "https://crests.football-data.org/263.png",
-      "elo": 1536
+      "elo": 1534
      },
      "away": {
       "name": "Espanyol",
       "tla": "ESP",
       "crest": "https://crests.football-data.org/80.png",
-      "elo": 1504
+      "elo": 1506
      },
-     "score": null,
+     "score": {
+      "home": 2,
+      "away": 2
+     },
      "prob": {
       "home": 50,
       "draw": 25,
@@ -2378,7 +2381,7 @@
       "name": "Alavés",
       "tla": "ALA",
       "crest": "https://crests.football-data.org/263.png",
-      "elo": 1536
+      "elo": 1534
      },
      "score": null,
      "prob": {
@@ -2572,7 +2575,7 @@
       "name": "Espanyol",
       "tla": "ESP",
       "crest": "https://crests.football-data.org/80.png",
-      "elo": 1504
+      "elo": 1506
      },
      "away": {
       "name": "Celta",
@@ -2628,13 +2631,13 @@
       "name": "Espanyol",
       "tla": "ESP",
       "crest": "https://crests.football-data.org/80.png",
-      "elo": 1504
+      "elo": 1506
      },
      "score": null,
      "prob": {
-      "home": 50,
+      "home": 49,
       "draw": 25,
-      "away": 25
+      "away": 26
      }
     },
     {
@@ -2688,31 +2691,6 @@
      }
     },
     {
-     "id": 564789,
-     "kickoff": "2026-12-20T00:00:00Z",
-     "status": "UPCOMING",
-     "matchday": 17,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Getafe",
-      "tla": "GET",
-      "crest": "https://crests.football-data.org/82.png",
-      "elo": 1494
-     },
-     "away": {
-      "name": "Levante",
-      "tla": "LEV",
-      "crest": "https://crests.football-data.org/88.png",
-      "elo": 1498
-     },
-     "score": null,
-     "prob": {
-      "home": 45,
-      "draw": 26,
-      "away": 29
-     }
-    },
-    {
      "id": 564795,
      "kickoff": "2026-12-20T13:00:00Z",
      "status": "UPCOMING",
@@ -2763,6 +2741,31 @@
      }
     },
     {
+     "id": 564789,
+     "kickoff": "2026-12-20T17:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 17,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Getafe",
+      "tla": "GET",
+      "crest": "https://crests.football-data.org/82.png",
+      "elo": 1494
+     },
+     "away": {
+      "name": "Levante",
+      "tla": "LEV",
+      "crest": "https://crests.football-data.org/88.png",
+      "elo": 1498
+     },
+     "score": null,
+     "prob": {
+      "home": 45,
+      "draw": 26,
+      "away": 29
+     }
+    },
+    {
      "id": 564790,
      "kickoff": "2026-12-20T17:30:00Z",
      "status": "UPCOMING",
@@ -2772,7 +2775,7 @@
       "name": "Alavés",
       "tla": "ALA",
       "crest": "https://crests.football-data.org/263.png",
-      "elo": 1536
+      "elo": 1534
      },
      "away": {
       "name": "Elche",
@@ -2941,6 +2944,27 @@
      "gd": -6
     },
     {
+     "team": "Alavés",
+     "tla": "ALA",
+     "crest": "https://crests.football-data.org/263.png",
+     "p": 15,
+     "w": 5,
+     "d": 5,
+     "l": 5,
+     "gf": 22,
+     "ga": 21,
+     "pts": 20,
+     "form": [
+      "L",
+      "D",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 7,
+     "gd": 1
+    },
+    {
      "team": "Santander",
      "tla": "SAN",
      "crest": "https://crests.football-data.org/5335.png",
@@ -2958,7 +2982,7 @@
       "W",
       "W"
      ],
-     "pos": 7,
+     "pos": 8,
      "gd": -10
     },
     {
@@ -2979,29 +3003,8 @@
       "L",
       "W"
      ],
-     "pos": 8,
-     "gd": 4
-    },
-    {
-     "team": "Alavés",
-     "tla": "ALA",
-     "crest": "https://crests.football-data.org/263.png",
-     "p": 14,
-     "w": 5,
-     "d": 4,
-     "l": 5,
-     "gf": 20,
-     "ga": 19,
-     "pts": 19,
-     "form": [
-      "D",
-      "L",
-      "D",
-      "W",
-      "W"
-     ],
      "pos": 9,
-     "gd": 1
+     "gd": 4
     },
     {
      "team": "Villarreal",
@@ -3028,18 +3031,18 @@
      "team": "Espanyol",
      "tla": "ESP",
      "crest": "https://crests.football-data.org/80.png",
-     "p": 14,
+     "p": 15,
      "w": 4,
-     "d": 4,
+     "d": 5,
      "l": 6,
-     "gf": 14,
-     "ga": 14,
-     "pts": 16,
+     "gf": 16,
+     "ga": 16,
+     "pts": 17,
      "form": [
-      "L",
       "W",
       "D",
       "W",
+      "D",
       "D"
      ],
      "pos": 11,
