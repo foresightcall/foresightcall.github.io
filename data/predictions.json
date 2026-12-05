@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T01:43:01Z",
+ "generated_at": "2026-12-05T13:21:12Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 750,
+  "matches": 749,
   "accuracy": 0.499,
-  "always_home_accuracy": 0.437
+  "always_home_accuracy": 0.438
  },
  "competitions": [
   {
@@ -576,7 +576,7 @@
     {
      "id": 560676,
      "kickoff": "2026-12-05T12:30:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 14,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -591,7 +591,10 @@
       "crest": "https://crests.football-data.org/64.png",
       "elo": 1727
      },
-     "score": null,
+     "score": {
+      "home": 1,
+      "away": 0
+     },
      "prob": {
       "home": 26,
       "draw": 26,
@@ -2093,7 +2096,7 @@
     {
      "id": 564772,
      "kickoff": "2026-12-05T13:00:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 15,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -2108,7 +2111,10 @@
       "crest": "https://crests.football-data.org/560.png",
       "elo": 1519
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "prob": {
       "home": 48,
       "draw": 26,
