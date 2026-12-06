@@ -1,74 +1,18 @@
 {
- "generated_at": "2026-12-06T13:15:47Z",
+ "generated_at": "2026-12-06T15:59:25Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 749,
+  "matches": 750,
   "accuracy": 0.497,
-  "always_home_accuracy": 0.435
+  "always_home_accuracy": 0.436
  },
  "competitions": [
   {
    "code": "PL",
    "name": "Premier League",
    "matches": [
-    {
-     "id": 560652,
-     "kickoff": "2026-11-28T15:00:00Z",
-     "status": "FINISHED",
-     "matchday": 12,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Leeds United",
-      "tla": "LEE",
-      "crest": "https://crests.football-data.org/341.png",
-      "elo": 1612
-     },
-     "away": {
-      "name": "Coventry City",
-      "tla": "COV",
-      "crest": "https://crests.football-data.org/1076.png",
-      "elo": 1505
-     },
-     "score": {
-      "home": 3,
-      "away": 0
-     },
-     "prob": {
-      "home": 58,
-      "draw": 23,
-      "away": 19
-     }
-    },
-    {
-     "id": 560655,
-     "kickoff": "2026-11-28T15:00:00Z",
-     "status": "FINISHED",
-     "matchday": 12,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Man United",
-      "tla": "MUN",
-      "crest": "https://crests.football-data.org/66.png",
-      "elo": 1576
-     },
-     "away": {
-      "name": "Brentford",
-      "tla": "BRE",
-      "crest": "https://crests.football-data.org/402.png",
-      "elo": 1647
-     },
-     "score": {
-      "home": 0,
-      "away": 4
-     },
-     "prob": {
-      "home": 42,
-      "draw": 26,
-      "away": 32
-     }
-    },
     {
      "id": 560653,
      "kickoff": "2026-11-28T17:30:00Z",
@@ -744,7 +688,7 @@
     {
      "id": 560675,
      "kickoff": "2026-12-06T14:00:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 14,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -759,7 +703,10 @@
       "crest": "https://crests.football-data.org/71.png",
       "elo": 1503
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 1
+     },
      "prob": {
       "home": 59,
       "draw": 22,
@@ -769,7 +716,7 @@
     {
      "id": 560681,
      "kickoff": "2026-12-06T14:00:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 14,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -784,7 +731,10 @@
       "crest": "https://crests.football-data.org/63.png",
       "elo": 1550
      },
-     "score": null,
+     "score": {
+      "home": 2,
+      "away": 2
+     },
      "prob": {
       "home": 47,
       "draw": 26,
@@ -1745,34 +1695,6 @@
    "name": "La Liga",
    "matches": [
     {
-     "id": 564767,
-     "kickoff": "2026-11-28T15:15:00Z",
-     "status": "FINISHED",
-     "matchday": 14,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Málaga",
-      "tla": "MAL",
-      "crest": "https://crests.football-data.org/84.png",
-      "elo": 1446
-     },
-     "away": {
-      "name": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png",
-      "elo": 1558
-     },
-     "score": {
-      "home": 3,
-      "away": 4
-     },
-     "prob": {
-      "home": 33,
-      "draw": 27,
-      "away": 40
-     }
-    },
-    {
      "id": 564759,
      "kickoff": "2026-11-28T17:30:00Z",
      "status": "FINISHED",
@@ -1782,7 +1704,7 @@
       "name": "Elche",
       "tla": "ELC",
       "crest": "https://crests.football-data.org/285.png",
-      "elo": 1505
+      "elo": 1492
      },
      "away": {
       "name": "Atleti",
@@ -1844,7 +1766,7 @@
       "name": "Osasuna",
       "tla": "OSA",
       "crest": "https://crests.football-data.org/79.png",
-      "elo": 1486
+      "elo": 1499
      },
      "score": {
       "home": 1,
@@ -2167,23 +2089,23 @@
     {
      "id": 564768,
      "kickoff": "2026-12-06T13:00:00Z",
-     "status": "LIVE",
+     "status": "FINISHED",
      "matchday": 15,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Osasuna",
       "tla": "OSA",
       "crest": "https://crests.football-data.org/79.png",
-      "elo": 1486
+      "elo": 1499
      },
      "away": {
       "name": "Elche",
       "tla": "ELC",
       "crest": "https://crests.football-data.org/285.png",
-      "elo": 1505
+      "elo": 1492
      },
      "score": {
-      "home": 1,
+      "home": 2,
       "away": 0
      },
      "prob": {
@@ -2195,7 +2117,7 @@
     {
      "id": 564775,
      "kickoff": "2026-12-06T15:15:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 15,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -2210,7 +2132,10 @@
       "crest": "https://crests.football-data.org/86.png",
       "elo": 1858
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "prob": {
       "home": 13,
       "draw": 18,
@@ -2327,7 +2252,7 @@
       "name": "Elche",
       "tla": "ELC",
       "crest": "https://crests.football-data.org/285.png",
-      "elo": 1505
+      "elo": 1492
      },
      "away": {
       "name": "Sevilla FC",
@@ -2337,9 +2262,9 @@
      },
      "score": null,
      "prob": {
-      "home": 42,
+      "home": 40,
       "draw": 27,
-      "away": 31
+      "away": 33
      }
     },
     {
@@ -2533,13 +2458,13 @@
       "name": "Osasuna",
       "tla": "OSA",
       "crest": "https://crests.football-data.org/79.png",
-      "elo": 1486
+      "elo": 1499
      },
      "score": null,
      "prob": {
-      "home": 88,
+      "home": 87,
       "draw": 8,
-      "away": 4
+      "away": 5
      }
     },
     {
@@ -2627,7 +2552,7 @@
       "name": "Osasuna",
       "tla": "OSA",
       "crest": "https://crests.football-data.org/79.png",
-      "elo": 1486
+      "elo": 1499
      },
      "away": {
       "name": "Villarreal",
@@ -2637,9 +2562,9 @@
      },
      "score": null,
      "prob": {
-      "home": 24,
+      "home": 26,
       "draw": 25,
-      "away": 51
+      "away": 49
      }
     },
     {
@@ -2758,13 +2683,13 @@
       "name": "Elche",
       "tla": "ELC",
       "crest": "https://crests.football-data.org/285.png",
-      "elo": 1505
+      "elo": 1492
      },
      "score": null,
      "prob": {
-      "home": 50,
+      "home": 51,
       "draw": 25,
-      "away": 25
+      "away": 24
      }
     },
     {
@@ -3030,6 +2955,27 @@
      "gd": 4
     },
     {
+     "team": "Osasuna",
+     "tla": "OSA",
+     "crest": "https://crests.football-data.org/79.png",
+     "p": 15,
+     "w": 5,
+     "d": 4,
+     "l": 6,
+     "gf": 16,
+     "ga": 24,
+     "pts": 19,
+     "form": [
+      "L",
+      "D",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 11,
+     "gd": -8
+    },
+    {
      "team": "Deportivo",
      "tla": "DEP",
      "crest": "https://crests.football-data.org/560.png",
@@ -3047,7 +2993,7 @@
       "L",
       "W"
      ],
-     "pos": 11,
+     "pos": 12,
      "gd": -4
     },
     {
@@ -3068,7 +3014,7 @@
       "W",
       "W"
      ],
-     "pos": 12,
+     "pos": 13,
      "gd": -5
     },
     {
@@ -3089,29 +3035,8 @@
       "D",
       "D"
      ],
-     "pos": 13,
-     "gd": 0
-    },
-    {
-     "team": "Osasuna",
-     "tla": "OSA",
-     "crest": "https://crests.football-data.org/79.png",
-     "p": 14,
-     "w": 4,
-     "d": 4,
-     "l": 6,
-     "gf": 14,
-     "ga": 24,
-     "pts": 16,
-     "form": [
-      "L",
-      "L",
-      "D",
-      "W",
-      "D"
-     ],
      "pos": 14,
-     "gd": -10
+     "gd": 0
     },
     {
      "team": "Celta",
@@ -3201,22 +3126,22 @@
      "team": "Elche",
      "tla": "ELC",
      "crest": "https://crests.football-data.org/285.png",
-     "p": 14,
+     "p": 15,
      "w": 2,
      "d": 5,
-     "l": 7,
+     "l": 8,
      "gf": 17,
-     "ga": 24,
+     "ga": 26,
      "pts": 11,
      "form": [
-      "W",
       "L",
       "L",
       "D",
+      "L",
       "L"
      ],
      "pos": 19,
-     "gd": -7
+     "gd": -9
     },
     {
      "team": "Málaga",
