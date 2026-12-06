@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T21:59:22Z",
+ "generated_at": "2026-12-06T01:28:34Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 752,
-  "accuracy": 0.5,
+  "matches": 760,
+  "accuracy": 0.499,
   "always_home_accuracy": 0.439
  },
  "competitions": [
@@ -23,13 +23,13 @@
       "name": "Leeds United",
       "tla": "LEE",
       "crest": "https://crests.football-data.org/341.png",
-      "elo": 1608
+      "elo": 1612
      },
      "away": {
       "name": "Coventry City",
       "tla": "COV",
       "crest": "https://crests.football-data.org/1076.png",
-      "elo": 1515
+      "elo": 1505
      },
      "score": {
       "home": 3,
@@ -51,13 +51,13 @@
       "name": "Man United",
       "tla": "MUN",
       "crest": "https://crests.football-data.org/66.png",
-      "elo": 1566
+      "elo": 1576
      },
      "away": {
       "name": "Brentford",
       "tla": "BRE",
       "crest": "https://crests.football-data.org/402.png",
-      "elo": 1646
+      "elo": 1647
      },
      "score": {
       "home": 0,
@@ -79,13 +79,13 @@
       "name": "Ipswich Town",
       "tla": "IPS",
       "crest": "https://crests.football-data.org/349.png",
-      "elo": 1389
+      "elo": 1386
      },
      "away": {
       "name": "Aston Villa",
       "tla": "AVL",
       "crest": "https://crests.football-data.org/58.png",
-      "elo": 1634
+      "elo": 1628
      },
      "score": {
       "home": 2,
@@ -113,7 +113,7 @@
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1727
+      "elo": 1706
      },
      "score": {
       "home": 1,
@@ -141,7 +141,7 @@
       "name": "Bournemouth",
       "tla": "BOU",
       "crest": "https://crests.football-data.org/bournemouth.png",
-      "elo": 1666
+      "elo": 1645
      },
      "score": {
       "home": 1,
@@ -163,7 +163,7 @@
       "name": "Brighton Hove",
       "tla": "BHA",
       "crest": "https://crests.football-data.org/397.png",
-      "elo": 1657
+      "elo": 1656
      },
      "away": {
       "name": "Newcastle",
@@ -219,13 +219,13 @@
       "name": "Crystal Palace",
       "tla": "CRY",
       "crest": "https://crests.football-data.org/354.png",
-      "elo": 1466
+      "elo": 1472
      },
      "away": {
       "name": "Hull City",
       "tla": "HUL",
       "crest": "https://crests.football-data.org/322.png",
-      "elo": 1570
+      "elo": 1591
      },
      "score": {
       "home": 2,
@@ -253,7 +253,7 @@
       "name": "Man City",
       "tla": "MCI",
       "crest": "https://crests.football-data.org/65.png",
-      "elo": 1773
+      "elo": 1771
      },
      "score": {
       "home": 2,
@@ -275,13 +275,13 @@
       "name": "Coventry City",
       "tla": "COV",
       "crest": "https://crests.football-data.org/1076.png",
-      "elo": 1515
+      "elo": 1505
      },
      "away": {
       "name": "Ipswich Town",
       "tla": "IPS",
       "crest": "https://crests.football-data.org/349.png",
-      "elo": 1389
+      "elo": 1386
      },
      "score": {
       "home": 2,
@@ -303,7 +303,7 @@
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1727
+      "elo": 1706
      },
      "away": {
       "name": "Sunderland",
@@ -331,7 +331,7 @@
       "name": "Hull City",
       "tla": "HUL",
       "crest": "https://crests.football-data.org/322.png",
-      "elo": 1570
+      "elo": 1591
      },
      "away": {
       "name": "Nottingham",
@@ -359,13 +359,13 @@
       "name": "Chelsea",
       "tla": "CHE",
       "crest": "https://crests.football-data.org/61.png",
-      "elo": 1578
+      "elo": 1600
      },
      "away": {
       "name": "Crystal Palace",
       "tla": "CRY",
       "crest": "https://crests.football-data.org/354.png",
-      "elo": 1466
+      "elo": 1472
      },
      "score": {
       "home": 2,
@@ -387,13 +387,13 @@
       "name": "Man City",
       "tla": "MCI",
       "crest": "https://crests.football-data.org/65.png",
-      "elo": 1773
+      "elo": 1771
      },
      "away": {
       "name": "Leeds United",
       "tla": "LEE",
       "crest": "https://crests.football-data.org/341.png",
-      "elo": 1608
+      "elo": 1612
      },
      "score": {
       "home": 2,
@@ -415,7 +415,7 @@
       "name": "Aston Villa",
       "tla": "AVL",
       "crest": "https://crests.football-data.org/58.png",
-      "elo": 1634
+      "elo": 1628
      },
      "away": {
       "name": "Everton",
@@ -443,7 +443,7 @@
       "name": "Brentford",
       "tla": "BRE",
       "crest": "https://crests.football-data.org/402.png",
-      "elo": 1646
+      "elo": 1647
      },
      "away": {
       "name": "Arsenal",
@@ -477,7 +477,7 @@
       "name": "Man United",
       "tla": "MUN",
       "crest": "https://crests.football-data.org/66.png",
-      "elo": 1566
+      "elo": 1576
      },
      "score": {
       "home": 2,
@@ -499,13 +499,13 @@
       "name": "Bournemouth",
       "tla": "BOU",
       "crest": "https://crests.football-data.org/bournemouth.png",
-      "elo": 1666
+      "elo": 1645
      },
      "away": {
       "name": "Brighton Hove",
       "tla": "BHA",
       "crest": "https://crests.football-data.org/397.png",
-      "elo": 1657
+      "elo": 1656
      },
      "score": {
       "home": 0,
@@ -548,22 +548,25 @@
     {
      "id": 560676,
      "kickoff": "2026-12-05T12:30:00Z",
-     "status": "UPCOMING",
+     "status": "FINISHED",
      "matchday": 14,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Chelsea",
       "tla": "CHE",
       "crest": "https://crests.football-data.org/61.png",
-      "elo": 1578
+      "elo": 1600
      },
      "away": {
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1727
+      "elo": 1706
      },
-     "score": null,
+     "score": {
+      "home": 3,
+      "away": 0
+     },
      "prob": {
       "home": 26,
       "draw": 26,
@@ -571,49 +574,27 @@
      }
     },
     {
-     "id": 560673,
-     "kickoff": "2026-12-05T15:00:00Z",
-     "status": "UPCOMING",
-     "matchday": 14,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Man United",
-      "tla": "MUN",
-      "crest": "https://crests.football-data.org/66.png",
-      "elo": 1566
-     },
-     "away": {
-      "name": "Coventry City",
-      "tla": "COV",
-      "crest": "https://crests.football-data.org/1076.png",
-      "elo": 1515
-     },
-     "score": null,
-     "prob": {
-      "home": 53,
-      "draw": 24,
-      "away": 23
-     }
-    },
-    {
      "id": 560674,
      "kickoff": "2026-12-05T15:00:00Z",
-     "status": "UPCOMING",
+     "status": "FINISHED",
      "matchday": 14,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Leeds United",
       "tla": "LEE",
       "crest": "https://crests.football-data.org/341.png",
-      "elo": 1608
+      "elo": 1612
      },
      "away": {
       "name": "Ipswich Town",
       "tla": "IPS",
       "crest": "https://crests.football-data.org/349.png",
-      "elo": 1389
+      "elo": 1386
      },
-     "score": null,
+     "score": {
+      "home": 2,
+      "away": 1
+     },
      "prob": {
       "home": 75,
       "draw": 15,
@@ -623,22 +604,25 @@
     {
      "id": 560678,
      "kickoff": "2026-12-05T15:00:00Z",
-     "status": "UPCOMING",
+     "status": "FINISHED",
      "matchday": 14,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Bournemouth",
       "tla": "BOU",
       "crest": "https://crests.football-data.org/bournemouth.png",
-      "elo": 1666
+      "elo": 1645
      },
      "away": {
       "name": "Hull City",
       "tla": "HUL",
       "crest": "https://crests.football-data.org/322.png",
-      "elo": 1570
+      "elo": 1591
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 2
+     },
      "prob": {
       "home": 59,
       "draw": 22,
@@ -648,22 +632,25 @@
     {
      "id": 560679,
      "kickoff": "2026-12-05T15:00:00Z",
-     "status": "UPCOMING",
+     "status": "FINISHED",
      "matchday": 14,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Aston Villa",
       "tla": "AVL",
       "crest": "https://crests.football-data.org/58.png",
-      "elo": 1634
+      "elo": 1628
      },
      "away": {
       "name": "Crystal Palace",
       "tla": "CRY",
       "crest": "https://crests.football-data.org/354.png",
-      "elo": 1466
+      "elo": 1472
      },
-     "score": null,
+     "score": {
+      "home": 3,
+      "away": 3
+     },
      "prob": {
       "home": 69,
       "draw": 18,
@@ -671,9 +658,37 @@
      }
     },
     {
+     "id": 560673,
+     "kickoff": "2026-12-05T16:35:00Z",
+     "status": "FINISHED",
+     "matchday": 14,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Man United",
+      "tla": "MUN",
+      "crest": "https://crests.football-data.org/66.png",
+      "elo": 1576
+     },
+     "away": {
+      "name": "Coventry City",
+      "tla": "COV",
+      "crest": "https://crests.football-data.org/1076.png",
+      "elo": 1505
+     },
+     "score": {
+      "home": 3,
+      "away": 1
+     },
+     "prob": {
+      "home": 53,
+      "draw": 24,
+      "away": 23
+     }
+    },
+    {
      "id": 560680,
      "kickoff": "2026-12-05T17:30:00Z",
-     "status": "UPCOMING",
+     "status": "FINISHED",
      "matchday": 14,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -686,9 +701,12 @@
       "name": "Brighton Hove",
       "tla": "BHA",
       "crest": "https://crests.football-data.org/397.png",
-      "elo": 1657
+      "elo": 1656
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "prob": {
       "home": 33,
       "draw": 26,
@@ -698,22 +716,25 @@
     {
      "id": 560677,
      "kickoff": "2026-12-05T20:00:00Z",
-     "status": "UPCOMING",
+     "status": "FINISHED",
      "matchday": 14,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Brentford",
       "tla": "BRE",
       "crest": "https://crests.football-data.org/402.png",
-      "elo": 1646
+      "elo": 1647
      },
      "away": {
       "name": "Man City",
       "tla": "MCI",
       "crest": "https://crests.football-data.org/65.png",
-      "elo": 1773
+      "elo": 1771
      },
-     "score": null,
+     "score": {
+      "home": 1,
+      "away": 1
+     },
      "prob": {
       "home": 29,
       "draw": 26,
@@ -805,7 +826,7 @@
       "name": "Ipswich Town",
       "tla": "IPS",
       "crest": "https://crests.football-data.org/349.png",
-      "elo": 1389
+      "elo": 1386
      },
      "away": {
       "name": "Newcastle",
@@ -815,9 +836,9 @@
      },
      "score": null,
      "prob": {
-      "home": 21,
+      "home": 20,
       "draw": 23,
-      "away": 56
+      "away": 57
      }
     },
     {
@@ -830,19 +851,19 @@
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1727
+      "elo": 1706
      },
      "away": {
       "name": "Leeds United",
       "tla": "LEE",
       "crest": "https://crests.football-data.org/341.png",
-      "elo": 1608
+      "elo": 1612
      },
      "score": null,
      "prob": {
-      "home": 62,
-      "draw": 21,
-      "away": 17
+      "home": 59,
+      "draw": 22,
+      "away": 19
      }
     },
     {
@@ -861,12 +882,12 @@
       "name": "Brentford",
       "tla": "BRE",
       "crest": "https://crests.football-data.org/402.png",
-      "elo": 1646
+      "elo": 1647
      },
      "score": null,
      "prob": {
-      "home": 33,
-      "draw": 26,
+      "home": 32,
+      "draw": 27,
       "away": 41
      }
     },
@@ -880,19 +901,19 @@
       "name": "Man City",
       "tla": "MCI",
       "crest": "https://crests.football-data.org/65.png",
-      "elo": 1773
+      "elo": 1771
      },
      "away": {
       "name": "Chelsea",
       "tla": "CHE",
       "crest": "https://crests.football-data.org/61.png",
-      "elo": 1578
+      "elo": 1600
      },
      "score": null,
      "prob": {
-      "home": 72,
-      "draw": 17,
-      "away": 11
+      "home": 69,
+      "draw": 18,
+      "away": 13
      }
     },
     {
@@ -930,7 +951,7 @@
       "name": "Brighton Hove",
       "tla": "BHA",
       "crest": "https://crests.football-data.org/397.png",
-      "elo": 1657
+      "elo": 1656
      },
      "away": {
       "name": "Everton",
@@ -961,13 +982,13 @@
       "name": "Bournemouth",
       "tla": "BOU",
       "crest": "https://crests.football-data.org/bournemouth.png",
-      "elo": 1666
+      "elo": 1645
      },
      "score": null,
      "prob": {
-      "home": 69,
-      "draw": 18,
-      "away": 13
+      "home": 72,
+      "draw": 17,
+      "away": 11
      }
     },
     {
@@ -980,19 +1001,19 @@
       "name": "Coventry City",
       "tla": "COV",
       "crest": "https://crests.football-data.org/1076.png",
-      "elo": 1515
+      "elo": 1505
      },
      "away": {
       "name": "Aston Villa",
       "tla": "AVL",
       "crest": "https://crests.football-data.org/58.png",
-      "elo": 1634
+      "elo": 1628
      },
      "score": null,
      "prob": {
-      "home": 30,
+      "home": 29,
       "draw": 26,
-      "away": 44
+      "away": 45
      }
     },
     {
@@ -1005,19 +1026,19 @@
       "name": "Crystal Palace",
       "tla": "CRY",
       "crest": "https://crests.football-data.org/354.png",
-      "elo": 1466
+      "elo": 1472
      },
      "away": {
       "name": "Man United",
       "tla": "MUN",
       "crest": "https://crests.football-data.org/66.png",
-      "elo": 1566
+      "elo": 1576
      },
      "score": null,
      "prob": {
-      "home": 32,
+      "home": 31,
       "draw": 27,
-      "away": 41
+      "away": 42
      }
     },
     {
@@ -1030,7 +1051,7 @@
       "name": "Hull City",
       "tla": "HUL",
       "crest": "https://crests.football-data.org/322.png",
-      "elo": 1570
+      "elo": 1591
      },
      "away": {
       "name": "Tottenham",
@@ -1040,9 +1061,9 @@
      },
      "score": null,
      "prob": {
-      "home": 50,
-      "draw": 25,
-      "away": 25
+      "home": 53,
+      "draw": 24,
+      "away": 23
      }
     },
     {
@@ -1055,7 +1076,7 @@
       "name": "Brentford",
       "tla": "BRE",
       "crest": "https://crests.football-data.org/402.png",
-      "elo": 1646
+      "elo": 1647
      },
      "away": {
       "name": "Newcastle",
@@ -1080,7 +1101,7 @@
       "name": "Leeds United",
       "tla": "LEE",
       "crest": "https://crests.football-data.org/341.png",
-      "elo": 1608
+      "elo": 1612
      },
      "away": {
       "name": "Fulham",
@@ -1105,19 +1126,19 @@
       "name": "Man City",
       "tla": "MCI",
       "crest": "https://crests.football-data.org/65.png",
-      "elo": 1773
+      "elo": 1771
      },
      "away": {
       "name": "Hull City",
       "tla": "HUL",
       "crest": "https://crests.football-data.org/322.png",
-      "elo": 1570
+      "elo": 1591
      },
      "score": null,
      "prob": {
-      "home": 73,
-      "draw": 16,
-      "away": 11
+      "home": 70,
+      "draw": 18,
+      "away": 12
      }
     },
     {
@@ -1130,19 +1151,19 @@
       "name": "Bournemouth",
       "tla": "BOU",
       "crest": "https://crests.football-data.org/bournemouth.png",
-      "elo": 1666
+      "elo": 1645
      },
      "away": {
       "name": "Coventry City",
       "tla": "COV",
       "crest": "https://crests.football-data.org/1076.png",
-      "elo": 1515
+      "elo": 1505
      },
      "score": null,
      "prob": {
-      "home": 67,
-      "draw": 19,
-      "away": 14
+      "home": 65,
+      "draw": 20,
+      "away": 15
      }
     },
     {
@@ -1155,7 +1176,7 @@
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1727
+      "elo": 1706
      },
      "away": {
       "name": "Tottenham",
@@ -1165,9 +1186,9 @@
      },
      "score": null,
      "prob": {
-      "home": 71,
-      "draw": 17,
-      "away": 12
+      "home": 69,
+      "draw": 18,
+      "away": 13
      }
     },
     {
@@ -1180,13 +1201,13 @@
       "name": "Brighton Hove",
       "tla": "BHA",
       "crest": "https://crests.football-data.org/397.png",
-      "elo": 1657
+      "elo": 1656
      },
      "away": {
       "name": "Ipswich Town",
       "tla": "IPS",
       "crest": "https://crests.football-data.org/349.png",
-      "elo": 1389
+      "elo": 1386
      },
      "score": null,
      "prob": {
@@ -1236,13 +1257,13 @@
       "name": "Crystal Palace",
       "tla": "CRY",
       "crest": "https://crests.football-data.org/354.png",
-      "elo": 1466
+      "elo": 1472
      },
      "score": null,
      "prob": {
-      "home": 51,
+      "home": 50,
       "draw": 25,
-      "away": 24
+      "away": 25
      }
     },
     {
@@ -1261,12 +1282,12 @@
       "name": "Man United",
       "tla": "MUN",
       "crest": "https://crests.football-data.org/66.png",
-      "elo": 1566
+      "elo": 1576
      },
      "score": null,
      "prob": {
-      "home": 80,
-      "draw": 12,
+      "home": 79,
+      "draw": 13,
       "away": 8
      }
     },
@@ -1280,19 +1301,19 @@
       "name": "Chelsea",
       "tla": "CHE",
       "crest": "https://crests.football-data.org/61.png",
-      "elo": 1578
+      "elo": 1600
      },
      "away": {
       "name": "Aston Villa",
       "tla": "AVL",
       "crest": "https://crests.football-data.org/58.png",
-      "elo": 1634
+      "elo": 1628
      },
      "score": null,
      "prob": {
-      "home": 38,
-      "draw": 27,
-      "away": 35
+      "home": 42,
+      "draw": 26,
+      "away": 32
      }
     }
    ],
@@ -1322,19 +1343,19 @@
      "team": "Man City",
      "tla": "MCI",
      "crest": "https://crests.football-data.org/65.png",
-     "p": 13,
+     "p": 14,
      "w": 8,
-     "d": 2,
+     "d": 3,
      "l": 3,
-     "gf": 26,
-     "ga": 16,
-     "pts": 26,
+     "gf": 27,
+     "ga": 17,
+     "pts": 27,
      "form": [
       "L",
-      "L",
       "D",
       "D",
-      "W"
+      "W",
+      "D"
      ],
      "pos": 2,
      "gd": 10
@@ -1343,13 +1364,139 @@
      "team": "Liverpool",
      "tla": "LIV",
      "crest": "https://crests.football-data.org/64.png",
-     "p": 13,
+     "p": 14,
      "w": 7,
      "d": 4,
-     "l": 2,
+     "l": 3,
      "gf": 21,
-     "ga": 12,
+     "ga": 15,
      "pts": 25,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "W",
+      "L"
+     ],
+     "pos": 3,
+     "gd": 6
+    },
+    {
+     "team": "Brighton Hove",
+     "tla": "BHA",
+     "crest": "https://crests.football-data.org/397.png",
+     "p": 14,
+     "w": 7,
+     "d": 3,
+     "l": 4,
+     "gf": 26,
+     "ga": 10,
+     "pts": 24,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "D",
+      "D"
+     ],
+     "pos": 4,
+     "gd": 16
+    },
+    {
+     "team": "Leeds United",
+     "tla": "LEE",
+     "crest": "https://crests.football-data.org/341.png",
+     "p": 14,
+     "w": 6,
+     "d": 5,
+     "l": 3,
+     "gf": 19,
+     "ga": 12,
+     "pts": 23,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 5,
+     "gd": 7
+    },
+    {
+     "team": "Brentford",
+     "tla": "BRE",
+     "crest": "https://crests.football-data.org/402.png",
+     "p": 14,
+     "w": 5,
+     "d": 7,
+     "l": 2,
+     "gf": 26,
+     "ga": 13,
+     "pts": 22,
+     "form": [
+      "L",
+      "W",
+      "W",
+      "D",
+      "D"
+     ],
+     "pos": 6,
+     "gd": 13
+    },
+    {
+     "team": "Chelsea",
+     "tla": "CHE",
+     "crest": "https://crests.football-data.org/61.png",
+     "p": 14,
+     "w": 7,
+     "d": 1,
+     "l": 6,
+     "gf": 27,
+     "ga": 24,
+     "pts": 22,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 7,
+     "gd": 3
+    },
+    {
+     "team": "Bournemouth",
+     "tla": "BOU",
+     "crest": "https://crests.football-data.org/bournemouth.png",
+     "p": 14,
+     "w": 6,
+     "d": 4,
+     "l": 4,
+     "gf": 20,
+     "ga": 17,
+     "pts": 22,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "L"
+     ],
+     "pos": 8,
+     "gd": 3
+    },
+    {
+     "team": "Hull City",
+     "tla": "HUL",
+     "crest": "https://crests.football-data.org/322.png",
+     "p": 14,
+     "w": 5,
+     "d": 6,
+     "l": 3,
+     "gf": 19,
+     "ga": 14,
+     "pts": 21,
      "form": [
       "L",
       "W",
@@ -1357,92 +1504,8 @@
       "D",
       "W"
      ],
-     "pos": 3,
-     "gd": 9
-    },
-    {
-     "team": "Brighton Hove",
-     "tla": "BHA",
-     "crest": "https://crests.football-data.org/397.png",
-     "p": 13,
-     "w": 7,
-     "d": 2,
-     "l": 4,
-     "gf": 26,
-     "ga": 10,
-     "pts": 23,
-     "form": [
-      "W",
-      "W",
-      "L",
-      "L",
-      "D"
-     ],
-     "pos": 4,
-     "gd": 16
-    },
-    {
-     "team": "Bournemouth",
-     "tla": "BOU",
-     "crest": "https://crests.football-data.org/bournemouth.png",
-     "p": 13,
-     "w": 6,
-     "d": 4,
-     "l": 3,
-     "gf": 20,
-     "ga": 15,
-     "pts": 22,
-     "form": [
-      "W",
-      "W",
-      "W",
-      "W",
-      "D"
-     ],
-     "pos": 5,
+     "pos": 9,
      "gd": 5
-    },
-    {
-     "team": "Brentford",
-     "tla": "BRE",
-     "crest": "https://crests.football-data.org/402.png",
-     "p": 13,
-     "w": 5,
-     "d": 6,
-     "l": 2,
-     "gf": 25,
-     "ga": 12,
-     "pts": 21,
-     "form": [
-      "W",
-      "L",
-      "W",
-      "W",
-      "D"
-     ],
-     "pos": 6,
-     "gd": 13
-    },
-    {
-     "team": "Leeds United",
-     "tla": "LEE",
-     "crest": "https://crests.football-data.org/341.png",
-     "p": 13,
-     "w": 5,
-     "d": 5,
-     "l": 3,
-     "gf": 17,
-     "ga": 11,
-     "pts": 20,
-     "form": [
-      "L",
-      "W",
-      "W",
-      "W",
-      "L"
-     ],
-     "pos": 7,
-     "gd": 6
     },
     {
      "team": "Tottenham",
@@ -1462,29 +1525,8 @@
       "W",
       "D"
      ],
-     "pos": 8,
+     "pos": 10,
      "gd": 3
-    },
-    {
-     "team": "Chelsea",
-     "tla": "CHE",
-     "crest": "https://crests.football-data.org/61.png",
-     "p": 13,
-     "w": 6,
-     "d": 1,
-     "l": 6,
-     "gf": 24,
-     "ga": 24,
-     "pts": 19,
-     "form": [
-      "W",
-      "L",
-      "L",
-      "L",
-      "W"
-     ],
-     "pos": 9,
-     "gd": 0
     },
     {
      "team": "Newcastle",
@@ -1504,47 +1546,26 @@
       "W",
       "W"
      ],
-     "pos": 10,
-     "gd": -1
-    },
-    {
-     "team": "Hull City",
-     "tla": "HUL",
-     "crest": "https://crests.football-data.org/322.png",
-     "p": 13,
-     "w": 4,
-     "d": 6,
-     "l": 3,
-     "gf": 17,
-     "ga": 14,
-     "pts": 18,
-     "form": [
-      "D",
-      "L",
-      "W",
-      "W",
-      "D"
-     ],
      "pos": 11,
-     "gd": 3
+     "gd": -1
     },
     {
      "team": "Aston Villa",
      "tla": "AVL",
      "crest": "https://crests.football-data.org/58.png",
-     "p": 13,
+     "p": 14,
      "w": 4,
-     "d": 6,
+     "d": 7,
      "l": 3,
-     "gf": 18,
-     "ga": 20,
-     "pts": 18,
+     "gf": 21,
+     "ga": 23,
+     "pts": 19,
      "form": [
       "D",
       "D",
       "D",
-      "D",
-      "W"
+      "W",
+      "D"
      ],
      "pos": 12,
      "gd": -2
@@ -1574,39 +1595,39 @@
      "team": "Coventry City",
      "tla": "COV",
      "crest": "https://crests.football-data.org/1076.png",
-     "p": 13,
+     "p": 14,
      "w": 5,
      "d": 0,
-     "l": 8,
-     "gf": 15,
-     "ga": 24,
+     "l": 9,
+     "gf": 16,
+     "ga": 27,
      "pts": 15,
      "form": [
-      "W",
       "L",
       "W",
       "L",
-      "W"
+      "W",
+      "L"
      ],
      "pos": 14,
-     "gd": -9
+     "gd": -11
     },
     {
      "team": "Nottingham",
      "tla": "NOT",
      "crest": "https://crests.football-data.org/351.png",
-     "p": 13,
+     "p": 14,
      "w": 3,
-     "d": 4,
+     "d": 5,
      "l": 6,
      "gf": 13,
      "ga": 18,
-     "pts": 13,
+     "pts": 14,
      "form": [
-      "L",
       "W",
       "L",
       "W",
+      "D",
       "D"
      ],
      "pos": 15,
@@ -1637,22 +1658,43 @@
      "team": "Ipswich Town",
      "tla": "IPS",
      "crest": "https://crests.football-data.org/349.png",
-     "p": 13,
+     "p": 14,
      "w": 3,
      "d": 3,
-     "l": 7,
-     "gf": 17,
-     "ga": 26,
+     "l": 8,
+     "gf": 18,
+     "ga": 28,
      "pts": 12,
+     "form": [
+      "L",
+      "L",
+      "D",
+      "L",
+      "L"
+     ],
+     "pos": 17,
+     "gd": -10
+    },
+    {
+     "team": "Man United",
+     "tla": "MUN",
+     "crest": "https://crests.football-data.org/66.png",
+     "p": 14,
+     "w": 2,
+     "d": 5,
+     "l": 7,
+     "gf": 18,
+     "ga": 30,
+     "pts": 11,
      "form": [
       "D",
       "L",
       "L",
-      "D",
-      "L"
+      "L",
+      "W"
      ],
-     "pos": 17,
-     "gd": -9
+     "pos": 18,
+     "gd": -12
     },
     {
      "team": "Sunderland",
@@ -1672,47 +1714,26 @@
       "L",
       "L"
      ],
-     "pos": 18,
-     "gd": -12
-    },
-    {
-     "team": "Man United",
-     "tla": "MUN",
-     "crest": "https://crests.football-data.org/66.png",
-     "p": 13,
-     "w": 1,
-     "d": 5,
-     "l": 7,
-     "gf": 15,
-     "ga": 29,
-     "pts": 8,
-     "form": [
-      "L",
-      "D",
-      "L",
-      "L",
-      "L"
-     ],
      "pos": 19,
-     "gd": -14
+     "gd": -12
     },
     {
      "team": "Crystal Palace",
      "tla": "CRY",
      "crest": "https://crests.football-data.org/354.png",
-     "p": 13,
+     "p": 14,
      "w": 2,
-     "d": 1,
+     "d": 2,
      "l": 10,
-     "gf": 15,
-     "ga": 32,
-     "pts": 7,
+     "gf": 18,
+     "ga": 35,
+     "pts": 8,
      "form": [
       "L",
       "L",
       "L",
       "L",
-      "L"
+      "D"
      ],
      "pos": 20,
      "gd": -17
@@ -1879,7 +1900,7 @@
       "name": "Barça",
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png",
-      "elo": 1911
+      "elo": 1914
      },
      "score": {
       "home": 1,
@@ -1901,7 +1922,7 @@
       "name": "Celta",
       "tla": "CEL",
       "crest": "https://crests.football-data.org/558.png",
-      "elo": 1536
+      "elo": 1534
      },
      "away": {
       "name": "Villarreal",
@@ -2013,7 +2034,7 @@
       "name": "Barça",
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png",
-      "elo": 1911
+      "elo": 1914
      },
      "away": {
       "name": "Atleti",
@@ -2146,24 +2167,24 @@
     {
      "id": 564773,
      "kickoff": "2026-12-05T20:00:00Z",
-     "status": "LIVE",
+     "status": "FINISHED",
      "matchday": 15,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Barça",
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png",
-      "elo": 1911
+      "elo": 1914
      },
      "away": {
       "name": "Celta",
       "tla": "CEL",
       "crest": "https://crests.football-data.org/558.png",
-      "elo": 1536
+      "elo": 1534
      },
      "score": {
       "home": 4,
-      "away": 0
+      "away": 1
      },
      "prob": {
       "home": 88,
@@ -2412,13 +2433,13 @@
       "name": "Barça",
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png",
-      "elo": 1911
+      "elo": 1914
      },
      "score": null,
      "prob": {
-      "home": 6,
+      "home": 5,
       "draw": 9,
-      "away": 85
+      "away": 86
      }
     },
     {
@@ -2562,12 +2583,12 @@
       "name": "Celta",
       "tla": "CEL",
       "crest": "https://crests.football-data.org/558.png",
-      "elo": 1536
+      "elo": 1534
      },
      "score": null,
      "prob": {
-      "home": 41,
-      "draw": 27,
+      "home": 42,
+      "draw": 26,
       "away": 32
      }
     },
@@ -2656,7 +2677,7 @@
       "name": "Barça",
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png",
-      "elo": 1911
+      "elo": 1914
      },
      "away": {
       "name": "Real Sociedad",
@@ -2706,7 +2727,7 @@
       "name": "Celta",
       "tla": "CEL",
       "crest": "https://crests.football-data.org/558.png",
-      "elo": 1536
+      "elo": 1534
      },
      "away": {
       "name": "Atleti",
@@ -2827,13 +2848,13 @@
      "team": "Barça",
      "tla": "FCB",
      "crest": "https://crests.football-data.org/81.png",
-     "p": 15,
-     "w": 14,
+     "p": 16,
+     "w": 15,
      "d": 0,
      "l": 1,
-     "gf": 58,
-     "ga": 17,
-     "pts": 42,
+     "gf": 62,
+     "ga": 18,
+     "pts": 45,
      "form": [
       "W",
       "W",
@@ -2842,7 +2863,7 @@
       "W"
      ],
      "pos": 1,
-     "gd": 41
+     "gd": 44
     },
     {
      "team": "Real Madrid",
@@ -3121,22 +3142,22 @@
      "team": "Celta",
      "tla": "CEL",
      "crest": "https://crests.football-data.org/558.png",
-     "p": 14,
+     "p": 15,
      "w": 2,
      "d": 7,
-     "l": 5,
-     "gf": 12,
-     "ga": 14,
+     "l": 6,
+     "gf": 13,
+     "ga": 18,
      "pts": 13,
      "form": [
-      "D",
       "L",
       "D",
+      "L",
       "L",
       "L"
      ],
      "pos": 15,
-     "gd": -2
+     "gd": -5
     },
     {
      "team": "Valencia",
@@ -3309,18 +3330,18 @@
       "name": "Barça",
       "tla": "FCB",
       "crest": "https://crests.football-data.org/81.png",
-      "elo": 1911
+      "elo": 1914
      },
      "away": {
       "name": "Man City",
       "tla": "MCI",
       "crest": "https://crests.football-data.org/65.png",
-      "elo": 1773
+      "elo": 1771
      },
      "score": null,
      "prob": {
-      "home": 65,
-      "draw": 20,
+      "home": 66,
+      "draw": 19,
       "away": 15
      }
     },
@@ -3334,7 +3355,7 @@
       "name": "Aston Villa",
       "tla": "AVL",
       "crest": "https://crests.football-data.org/58.png",
-      "elo": 1634
+      "elo": 1628
      },
      "away": {
       "name": "PSG",
@@ -3434,7 +3455,7 @@
       "name": "Man United",
       "tla": "MUN",
       "crest": "https://crests.football-data.org/66.png",
-      "elo": 1566
+      "elo": 1576
      },
      "away": {
       "name": "RB Leipzig",
@@ -3444,9 +3465,9 @@
      },
      "score": null,
      "prob": {
-      "home": 32,
+      "home": 33,
       "draw": 27,
-      "away": 41
+      "away": 40
      }
     },
     {
@@ -3609,7 +3630,7 @@
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1727
+      "elo": 1706
      },
      "away": {
       "name": "Porto",
@@ -3619,9 +3640,9 @@
      },
      "score": null,
      "prob": {
-      "home": 77,
-      "draw": 14,
-      "away": 9
+      "home": 75,
+      "draw": 15,
+      "away": 10
      }
     },
     {
