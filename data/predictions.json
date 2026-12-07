@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:23:30Z",
+ "generated_at": "2026-12-07T19:40:52Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -13,34 +13,6 @@
    "code": "PL",
    "name": "Premier League",
    "matches": [
-    {
-     "id": 560654,
-     "kickoff": "2026-11-29T16:30:00Z",
-     "status": "FINISHED",
-     "matchday": 12,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Arsenal",
-      "tla": "ARS",
-      "crest": "https://crests.football-data.org/57.png",
-      "elo": 1832
-     },
-     "away": {
-      "name": "Man City",
-      "tla": "MCI",
-      "crest": "https://crests.football-data.org/65.png",
-      "elo": 1771
-     },
-     "score": {
-      "home": 2,
-      "away": 2
-     },
-     "prob": {
-      "home": 57,
-      "draw": 23,
-      "away": 20
-     }
-    },
     {
      "id": 560668,
      "kickoff": "2026-12-01T20:00:00Z",
@@ -1529,34 +1501,6 @@
    "code": "PD",
    "name": "La Liga",
    "matches": [
-    {
-     "id": 564758,
-     "kickoff": "2026-11-29T17:30:00Z",
-     "status": "FINISHED",
-     "matchday": 14,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Celta",
-      "tla": "CEL",
-      "crest": "https://crests.football-data.org/558.png",
-      "elo": 1534
-     },
-     "away": {
-      "name": "Villarreal",
-      "tla": "VIL",
-      "crest": "https://crests.football-data.org/94.png",
-      "elo": 1654
-     },
-     "score": {
-      "home": 1,
-      "away": 2
-     },
-     "prob": {
-      "home": 33,
-      "draw": 27,
-      "away": 40
-     }
-    },
     {
      "id": 564764,
      "kickoff": "2026-11-29T20:00:00Z",
