@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T01:34:03Z",
+ "generated_at": "2026-12-07T13:38:52Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 756,
+  "matches": 750,
   "accuracy": 0.493,
   "always_home_accuracy": 0.433
  },
@@ -13,34 +13,6 @@
    "code": "PL",
    "name": "Premier League",
    "matches": [
-    {
-     "id": 560656,
-     "kickoff": "2026-11-29T12:00:00Z",
-     "status": "FINISHED",
-     "matchday": 12,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Everton",
-      "tla": "EVE",
-      "crest": "https://crests.football-data.org/62.png",
-      "elo": 1556
-     },
-     "away": {
-      "name": "Liverpool",
-      "tla": "LIV",
-      "crest": "https://crests.football-data.org/64.png",
-      "elo": 1706
-     },
-     "score": {
-      "home": 1,
-      "away": 1
-     },
-     "prob": {
-      "home": 24,
-      "draw": 25,
-      "away": 51
-     }
-    },
     {
      "id": 560657,
      "kickoff": "2026-11-29T14:05:00Z",
@@ -1669,34 +1641,6 @@
    "code": "PD",
    "name": "La Liga",
    "matches": [
-    {
-     "id": 564761,
-     "kickoff": "2026-11-29T13:00:00Z",
-     "status": "FINISHED",
-     "matchday": 14,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Valencia",
-      "tla": "VAL",
-      "crest": "https://crests.football-data.org/95.png",
-      "elo": 1550
-     },
-     "away": {
-      "name": "Osasuna",
-      "tla": "OSA",
-      "crest": "https://crests.football-data.org/79.png",
-      "elo": 1499
-     },
-     "score": {
-      "home": 1,
-      "away": 1
-     },
-     "prob": {
-      "home": 53,
-      "draw": 24,
-      "away": 23
-     }
-    },
     {
      "id": 564766,
      "kickoff": "2026-11-29T15:15:00Z",
