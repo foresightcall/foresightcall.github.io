@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T22:00:23Z",
+ "generated_at": "2026-12-07T01:34:03Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 755,
-  "accuracy": 0.494,
+  "matches": 756,
+  "accuracy": 0.493,
   "always_home_accuracy": 0.433
  },
  "competitions": [
@@ -1853,7 +1853,7 @@
       "name": "Atleti",
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png",
-      "elo": 1731
+      "elo": 1717
      },
      "score": {
       "home": 2,
@@ -2092,24 +2092,24 @@
     {
      "id": 564771,
      "kickoff": "2026-12-06T20:00:00Z",
-     "status": "LIVE",
+     "status": "FINISHED",
      "matchday": 15,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Atleti",
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png",
-      "elo": 1731
+      "elo": 1717
      },
      "away": {
       "name": "Real Betis",
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png",
-      "elo": 1668
+      "elo": 1681
      },
      "score": {
       "home": 5,
-      "away": 5
+      "away": 6
      },
      "prob": {
       "home": 54,
@@ -2277,7 +2277,7 @@
       "name": "Real Betis",
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png",
-      "elo": 1668
+      "elo": 1681
      },
      "away": {
       "name": "Santander",
@@ -2287,9 +2287,9 @@
      },
      "score": null,
      "prob": {
-      "home": 66,
+      "home": 67,
       "draw": 19,
-      "away": 15
+      "away": 14
      }
     },
     {
@@ -2302,7 +2302,7 @@
       "name": "Atleti",
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png",
-      "elo": 1731
+      "elo": 1717
      },
      "away": {
       "name": "Valencia",
@@ -2312,9 +2312,9 @@
      },
      "score": null,
      "prob": {
-      "home": 70,
+      "home": 69,
       "draw": 18,
-      "away": 12
+      "away": 13
      }
     },
     {
@@ -2558,13 +2558,13 @@
       "name": "Atleti",
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png",
-      "elo": 1731
+      "elo": 1717
      },
      "score": null,
      "prob": {
-      "home": 21,
+      "home": 23,
       "draw": 24,
-      "away": 55
+      "away": 53
      }
     },
     {
@@ -2658,13 +2658,13 @@
       "name": "Real Betis",
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png",
-      "elo": 1668
+      "elo": 1681
      },
      "score": null,
      "prob": {
-      "home": 32,
+      "home": 30,
       "draw": 26,
-      "away": 42
+      "away": 44
      }
     }
    ],
@@ -2715,43 +2715,43 @@
      "team": "Atleti",
      "tla": "ATL",
      "crest": "https://crests.football-data.org/78.png",
-     "p": 15,
+     "p": 16,
      "w": 11,
      "d": 1,
-     "l": 3,
-     "gf": 30,
-     "ga": 14,
+     "l": 4,
+     "gf": 35,
+     "ga": 20,
      "pts": 34,
      "form": [
-      "W",
       "L",
       "W",
       "W",
+      "L",
       "L"
      ],
      "pos": 3,
-     "gd": 16
+     "gd": 15
     },
     {
      "team": "Real Betis",
      "tla": "BET",
      "crest": "https://crests.football-data.org/90.png",
-     "p": 14,
-     "w": 8,
+     "p": 15,
+     "w": 9,
      "d": 3,
      "l": 3,
-     "gf": 21,
-     "ga": 17,
-     "pts": 27,
+     "gf": 27,
+     "ga": 22,
+     "pts": 30,
      "form": [
-      "D",
       "W",
       "W",
       "D",
-      "L"
+      "L",
+      "W"
      ],
      "pos": 4,
-     "gd": 4
+     "gd": 5
     },
     {
      "team": "Sevilla FC",
@@ -3330,7 +3330,7 @@
       "name": "Real Betis",
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png",
-      "elo": 1668
+      "elo": 1681
      },
      "away": {
       "name": "Como 1907",
@@ -3340,9 +3340,9 @@
      },
      "score": null,
      "prob": {
-      "home": 34,
+      "home": 36,
       "draw": 27,
-      "away": 39
+      "away": 37
      }
     },
     {
@@ -3436,13 +3436,13 @@
       "name": "Atleti",
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png",
-      "elo": 1731
+      "elo": 1717
      },
      "score": null,
      "prob": {
-      "home": 15,
-      "draw": 20,
-      "away": 65
+      "home": 16,
+      "draw": 21,
+      "away": 63
      }
     },
     {
