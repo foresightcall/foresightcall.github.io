@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:18:06Z",
+ "generated_at": "2026-12-08T22:10:18Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -1502,34 +1502,6 @@
    "name": "La Liga",
    "matches": [
     {
-     "id": 564763,
-     "kickoff": "2026-11-30T20:00:00Z",
-     "status": "FINISHED",
-     "matchday": 14,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Espanyol",
-      "tla": "ESP",
-      "crest": "https://crests.football-data.org/80.png",
-      "elo": 1506
-     },
-     "away": {
-      "name": "Getafe",
-      "tla": "GET",
-      "crest": "https://crests.football-data.org/82.png",
-      "elo": 1475
-     },
-     "score": {
-      "home": 0,
-      "away": 0
-     },
-     "prob": {
-      "home": 48,
-      "draw": 25,
-      "away": 27
-     }
-    },
-    {
      "id": 564855,
      "kickoff": "2026-12-02T18:00:00Z",
      "status": "FINISHED",
@@ -2821,7 +2793,7 @@
     {
      "id": 575413,
      "kickoff": "2026-12-08T17:45:00Z",
-     "status": "LIVE",
+     "status": "UPCOMING",
      "matchday": 6,
      "stage": "LEAGUE_STAGE",
      "home": {
@@ -2836,10 +2808,7 @@
       "crest": "https://crests.football-data.org/10233.png",
       "elo": 1451
      },
-     "score": {
-      "home": 2,
-      "away": 2
-     },
+     "score": null,
      "prob": {
       "home": 73,
       "draw": 16,
@@ -2849,7 +2818,7 @@
     {
      "id": 575414,
      "kickoff": "2026-12-08T17:45:00Z",
-     "status": "LIVE",
+     "status": "UPCOMING",
      "matchday": 6,
      "stage": "LEAGUE_STAGE",
      "home": {
@@ -2864,10 +2833,7 @@
       "crest": "https://crests.football-data.org/675.png",
       "elo": 1459
      },
-     "score": {
-      "home": 2,
-      "away": 1
-     },
+     "score": null,
      "prob": {
       "home": 48,
       "draw": 25,
