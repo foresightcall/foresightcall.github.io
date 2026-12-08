@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T01:34:01Z",
+ "generated_at": "2026-12-08T13:34:37Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 751,
-  "accuracy": 0.494,
+  "matches": 749,
+  "accuracy": 0.493,
   "always_home_accuracy": 0.434
  },
  "competitions": [
