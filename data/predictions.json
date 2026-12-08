@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:34:37Z",
+ "generated_at": "2026-12-08T19:18:06Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -2821,7 +2821,7 @@
     {
      "id": 575413,
      "kickoff": "2026-12-08T17:45:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 6,
      "stage": "LEAGUE_STAGE",
      "home": {
@@ -2836,7 +2836,10 @@
       "crest": "https://crests.football-data.org/10233.png",
       "elo": 1451
      },
-     "score": null,
+     "score": {
+      "home": 2,
+      "away": 2
+     },
      "prob": {
       "home": 73,
       "draw": 16,
@@ -2846,7 +2849,7 @@
     {
      "id": 575414,
      "kickoff": "2026-12-08T17:45:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 6,
      "stage": "LEAGUE_STAGE",
      "home": {
@@ -2861,7 +2864,10 @@
       "crest": "https://crests.football-data.org/675.png",
       "elo": 1459
      },
-     "score": null,
+     "score": {
+      "home": 2,
+      "away": 1
+     },
      "prob": {
       "home": 48,
       "draw": 25,
