@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T01:36:16Z",
+ "generated_at": "2026-12-09T16:55:39Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -1840,7 +1840,7 @@
     {
      "id": 564698,
      "kickoff": "2026-12-09T19:00:00Z",
-     "status": "UPCOMING",
+     "status": "POSTPONED",
      "matchday": 8,
      "stage": "REGULAR_SEASON",
      "home": {
