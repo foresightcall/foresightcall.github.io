@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:26:31Z",
+ "generated_at": "2026-12-10T10:54:53Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -23,7 +23,7 @@
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1689
+      "elo": 1706
      },
      "away": {
       "name": "Sunderland",
@@ -169,7 +169,7 @@
       "name": "Arsenal",
       "tla": "ARS",
       "crest": "https://crests.football-data.org/57.png",
-      "elo": 1815
+      "elo": 1832
      },
      "score": {
       "home": 1,
@@ -281,7 +281,7 @@
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1689
+      "elo": 1706
      },
      "score": {
       "home": 3,
@@ -533,7 +533,7 @@
       "name": "Arsenal",
       "tla": "ARS",
       "crest": "https://crests.football-data.org/57.png",
-      "elo": 1815
+      "elo": 1832
      },
      "score": {
       "home": 1,
@@ -580,7 +580,7 @@
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1689
+      "elo": 1706
      },
      "away": {
       "name": "Leeds United",
@@ -590,9 +590,9 @@
      },
      "score": null,
      "prob": {
-      "home": 57,
-      "draw": 23,
-      "away": 20
+      "home": 59,
+      "draw": 22,
+      "away": 19
      }
     },
     {
@@ -705,7 +705,7 @@
       "name": "Arsenal",
       "tla": "ARS",
       "crest": "https://crests.football-data.org/57.png",
-      "elo": 1815
+      "elo": 1832
      },
      "away": {
       "name": "Bournemouth",
@@ -715,9 +715,9 @@
      },
      "score": null,
      "prob": {
-      "home": 69,
-      "draw": 18,
-      "away": 13
+      "home": 71,
+      "draw": 17,
+      "away": 12
      }
     },
     {
@@ -905,7 +905,7 @@
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1689
+      "elo": 1706
      },
      "away": {
       "name": "Tottenham",
@@ -915,9 +915,9 @@
      },
      "score": null,
      "prob": {
-      "home": 66,
-      "draw": 19,
-      "away": 15
+      "home": 68,
+      "draw": 18,
+      "away": 14
      }
     },
     {
@@ -1005,7 +1005,7 @@
       "name": "Arsenal",
       "tla": "ARS",
       "crest": "https://crests.football-data.org/57.png",
-      "elo": 1815
+      "elo": 1832
      },
      "away": {
       "name": "Man United",
@@ -1015,9 +1015,9 @@
      },
      "score": null,
      "prob": {
-      "home": 77,
-      "draw": 14,
-      "away": 9
+      "home": 79,
+      "draw": 13,
+      "away": 8
      }
     },
     {
@@ -1489,7 +1489,7 @@
       "name": "Real Madrid",
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png",
-      "elo": 1869
+      "elo": 1852
      },
      "score": {
       "home": 0,
@@ -1517,7 +1517,7 @@
       "name": "Atleti",
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png",
-      "elo": 1713
+      "elo": 1717
      },
      "score": {
       "home": 2,
@@ -1713,7 +1713,7 @@
       "name": "Real Madrid",
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png",
-      "elo": 1869
+      "elo": 1852
      },
      "score": {
       "home": 1,
@@ -1763,13 +1763,13 @@
       "name": "Atleti",
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png",
-      "elo": 1713
+      "elo": 1717
      },
      "away": {
       "name": "Real Betis",
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png",
-      "elo": 1680
+      "elo": 1681
      },
      "score": {
       "home": 5,
@@ -1947,7 +1947,7 @@
       "name": "Real Betis",
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png",
-      "elo": 1680
+      "elo": 1681
      },
      "away": {
       "name": "Santander",
@@ -1972,7 +1972,7 @@
       "name": "Atleti",
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png",
-      "elo": 1713
+      "elo": 1717
      },
      "away": {
       "name": "Valencia",
@@ -1982,9 +1982,9 @@
      },
      "score": null,
      "prob": {
-      "home": 68,
+      "home": 69,
       "draw": 18,
-      "away": 14
+      "away": 13
      }
     },
     {
@@ -2047,7 +2047,7 @@
       "name": "Real Madrid",
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png",
-      "elo": 1869
+      "elo": 1852
      },
      "away": {
       "name": "Osasuna",
@@ -2057,9 +2057,9 @@
      },
      "score": null,
      "prob": {
-      "home": 88,
-      "draw": 8,
-      "away": 4
+      "home": 86,
+      "draw": 9,
+      "away": 5
      }
     },
     {
@@ -2228,7 +2228,7 @@
       "name": "Atleti",
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png",
-      "elo": 1713
+      "elo": 1717
      },
      "score": null,
      "prob": {
@@ -2303,13 +2303,13 @@
       "name": "Real Madrid",
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png",
-      "elo": 1869
+      "elo": 1852
      },
      "score": null,
      "prob": {
-      "home": 11,
-      "draw": 16,
-      "away": 73
+      "home": 12,
+      "draw": 17,
+      "away": 71
      }
     },
     {
@@ -2328,7 +2328,7 @@
       "name": "Real Betis",
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png",
-      "elo": 1680
+      "elo": 1681
      },
      "score": null,
      "prob": {
@@ -3020,25 +3020,22 @@
     {
      "id": 575422,
      "kickoff": "2026-12-09T17:45:00Z",
-     "status": "FINISHED",
+     "status": "UPCOMING",
      "matchday": 6,
      "stage": "LEAGUE_STAGE",
      "home": {
       "name": "Real Betis",
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png",
-      "elo": 1680
+      "elo": 1681
      },
      "away": {
       "name": "Como 1907",
       "tla": "COM",
       "crest": "https://crests.football-data.org/7397.png",
-      "elo": 1724
+      "elo": 1723
      },
-     "score": {
-      "home": 0,
-      "away": 0
-     },
+     "score": null,
      "prob": {
       "home": 40,
       "draw": 27,
@@ -3048,25 +3045,22 @@
     {
      "id": 575423,
      "kickoff": "2026-12-09T17:45:00Z",
-     "status": "FINISHED",
+     "status": "UPCOMING",
      "matchday": 6,
      "stage": "LEAGUE_STAGE",
      "home": {
       "name": "Sl. Bratislava",
       "tla": "SBA",
       "crest": "https://crests.football-data.org/7509.png",
-      "elo": 1405
+      "elo": 1423
      },
      "away": {
       "name": "Shaktar",
       "tla": "SHD",
       "crest": "https://crests.football-data.org/1887.png",
-      "elo": 1478
+      "elo": 1459
      },
-     "score": {
-      "home": 0,
-      "away": 3
-     },
+     "score": null,
      "prob": {
       "home": 40,
       "draw": 27,
@@ -3076,25 +3070,22 @@
     {
      "id": 575280,
      "kickoff": "2026-12-09T20:00:00Z",
-     "status": "FINISHED",
+     "status": "UPCOMING",
      "matchday": 6,
      "stage": "LEAGUE_STAGE",
      "home": {
       "name": "Arsenal",
       "tla": "ARS",
       "crest": "https://crests.football-data.org/57.png",
-      "elo": 1815
+      "elo": 1832
      },
      "away": {
       "name": "Real Madrid",
       "tla": "RMA",
       "crest": "https://crests.football-data.org/86.png",
-      "elo": 1869
+      "elo": 1852
      },
-     "score": {
-      "home": 2,
-      "away": 4
-     },
+     "score": null,
      "prob": {
       "home": 43,
       "draw": 26,
@@ -3104,25 +3095,22 @@
     {
      "id": 575286,
      "kickoff": "2026-12-09T20:00:00Z",
-     "status": "FINISHED",
+     "status": "UPCOMING",
      "matchday": 6,
      "stage": "LEAGUE_STAGE",
      "home": {
       "name": "Dortmund",
       "tla": "BVB",
       "crest": "https://crests.football-data.org/4.png",
-      "elo": 1765
+      "elo": 1754
      },
      "away": {
       "name": "Inter",
       "tla": "INT",
       "crest": "https://crests.football-data.org/108.png",
-      "elo": 1814
+      "elo": 1824
      },
-     "score": {
-      "home": 2,
-      "away": 1
-     },
+     "score": null,
      "prob": {
       "home": 36,
       "draw": 27,
@@ -3132,25 +3120,22 @@
     {
      "id": 575290,
      "kickoff": "2026-12-09T20:00:00Z",
-     "status": "FINISHED",
+     "status": "UPCOMING",
      "matchday": 6,
      "stage": "LEAGUE_STAGE",
      "home": {
       "name": "PSV",
       "tla": "PSV",
       "crest": "https://crests.football-data.org/674.png",
-      "elo": 1466
+      "elo": 1462
      },
      "away": {
       "name": "Atleti",
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png",
-      "elo": 1713
+      "elo": 1717
      },
-     "score": {
-      "home": 1,
-      "away": 1
-     },
+     "score": null,
      "prob": {
       "home": 16,
       "draw": 21,
@@ -3160,25 +3145,22 @@
     {
      "id": 575295,
      "kickoff": "2026-12-09T20:00:00Z",
-     "status": "FINISHED",
+     "status": "UPCOMING",
      "matchday": 6,
      "stage": "LEAGUE_STAGE",
      "home": {
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1689
+      "elo": 1706
      },
      "away": {
       "name": "Porto",
       "tla": "FCP",
       "crest": "https://crests.football-data.org/503.png",
-      "elo": 1501
+      "elo": 1485
      },
-     "score": {
-      "home": 1,
-      "away": 2
-     },
+     "score": null,
      "prob": {
       "home": 75,
       "draw": 15,
@@ -3188,25 +3170,22 @@
     {
      "id": 575315,
      "kickoff": "2026-12-09T20:00:00Z",
-     "status": "FINISHED",
+     "status": "UPCOMING",
      "matchday": 6,
      "stage": "LEAGUE_STAGE",
      "home": {
       "name": "RC Lens",
       "tla": "RCL",
       "crest": "https://crests.football-data.org/546.png",
-      "elo": 1574
+      "elo": 1562
      },
      "away": {
       "name": "Bodø/Glimt",
       "tla": "FK",
       "crest": "https://crests.football-data.org/5721.png",
-      "elo": 1476
+      "elo": 1488
      },
-     "score": {
-      "home": 4,
-      "away": 0
-     },
+     "score": null,
      "prob": {
       "home": 56,
       "draw": 23,
@@ -3216,25 +3195,22 @@
     {
      "id": 575317,
      "kickoff": "2026-12-09T20:00:00Z",
-     "status": "FINISHED",
+     "status": "UPCOMING",
      "matchday": 6,
      "stage": "LEAGUE_STAGE",
      "home": {
       "name": "LASK",
       "tla": "LIN",
       "crest": "https://crests.football-data.org/2016.png",
-      "elo": 1469
+      "elo": 1470
      },
      "away": {
       "name": "Fenerbahçe",
       "tla": "FEN",
       "crest": "https://crests.football-data.org/613.png",
-      "elo": 1490
+      "elo": 1488
      },
-     "score": {
-      "home": 2,
-      "away": 2
-     },
+     "score": null,
      "prob": {
       "home": 43,
       "draw": 26,
@@ -3244,25 +3220,22 @@
     {
      "id": 575322,
      "kickoff": "2026-12-09T20:00:00Z",
-     "status": "FINISHED",
+     "status": "UPCOMING",
      "matchday": 6,
      "stage": "LEAGUE_STAGE",
      "home": {
       "name": "Stuttgart",
       "tla": "VFB",
       "crest": "https://crests.football-data.org/10.png",
-      "elo": 1602
+      "elo": 1614
      },
      "away": {
       "name": "Lille",
       "tla": "LIL",
       "crest": "https://crests.football-data.org/521.png",
-      "elo": 1616
+      "elo": 1604
      },
-     "score": {
-      "home": 0,
-      "away": 1
-     },
+     "score": null,
      "prob": {
       "home": 47,
       "draw": 26,
@@ -3271,27 +3244,6 @@
     }
    ],
    "table": [
-    {
-     "team": "Real Madrid",
-     "tla": "RMA",
-     "crest": "https://crests.football-data.org/86.png",
-     "p": 6,
-     "w": 6,
-     "d": 0,
-     "l": 0,
-     "gf": 22,
-     "ga": 10,
-     "pts": 18,
-     "form": [
-      "W",
-      "W",
-      "W",
-      "W",
-      "W"
-     ],
-     "pos": 1,
-     "gd": 12
-    },
     {
      "team": "Barça",
      "tla": "FCB",
@@ -3310,8 +3262,29 @@
       "W",
       "W"
      ],
-     "pos": 2,
+     "pos": 1,
      "gd": 12
+    },
+    {
+     "team": "Real Madrid",
+     "tla": "RMA",
+     "crest": "https://crests.football-data.org/86.png",
+     "p": 5,
+     "w": 5,
+     "d": 0,
+     "l": 0,
+     "gf": 18,
+     "ga": 8,
+     "pts": 15,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "pos": 2,
+     "gd": 10
     },
     {
      "team": "PSG",
@@ -3338,85 +3311,85 @@
      "team": "Como 1907",
      "tla": "COM",
      "crest": "https://crests.football-data.org/7397.png",
-     "p": 6,
+     "p": 5,
      "w": 4,
-     "d": 1,
+     "d": 0,
      "l": 1,
      "gf": 20,
      "ga": 6,
-     "pts": 13,
+     "pts": 12,
      "form": [
+      "W",
       "L",
       "W",
       "W",
-      "W",
-      "D"
+      "W"
      ],
      "pos": 4,
      "gd": 14
     },
     {
-     "team": "Real Betis",
-     "tla": "BET",
-     "crest": "https://crests.football-data.org/90.png",
-     "p": 6,
-     "w": 4,
-     "d": 1,
-     "l": 1,
-     "gf": 10,
-     "ga": 6,
-     "pts": 13,
-     "form": [
-      "W",
-      "W",
-      "L",
-      "W",
-      "D"
-     ],
-     "pos": 5,
-     "gd": 4
-    },
-    {
-     "team": "Dortmund",
-     "tla": "BVB",
-     "crest": "https://crests.football-data.org/4.png",
-     "p": 6,
-     "w": 4,
-     "d": 1,
-     "l": 1,
-     "gf": 10,
-     "ga": 7,
-     "pts": 13,
-     "form": [
-      "L",
-      "W",
-      "W",
-      "D",
-      "W"
-     ],
-     "pos": 6,
-     "gd": 3
-    },
-    {
      "team": "Liverpool",
      "tla": "LIV",
      "crest": "https://crests.football-data.org/64.png",
-     "p": 6,
+     "p": 5,
      "w": 4,
      "d": 0,
-     "l": 2,
-     "gf": 18,
-     "ga": 12,
+     "l": 1,
+     "gf": 17,
+     "ga": 10,
      "pts": 12,
      "form": [
       "W",
       "W",
-      "L",
       "W",
-      "L"
+      "L",
+      "W"
+     ],
+     "pos": 5,
+     "gd": 7
+    },
+    {
+     "team": "Real Betis",
+     "tla": "BET",
+     "crest": "https://crests.football-data.org/90.png",
+     "p": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "gf": 10,
+     "ga": 6,
+     "pts": 12,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "pos": 6,
+     "gd": 4
+    },
+    {
+     "team": "Arsenal",
+     "tla": "ARS",
+     "crest": "https://crests.football-data.org/57.png",
+     "p": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "gf": 9,
+     "ga": 4,
+     "pts": 11,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "W",
+      "D"
      ],
      "pos": 7,
-     "gd": 6
+     "gd": 5
     },
     {
      "team": "Sporting CP",
@@ -3440,27 +3413,6 @@
      "gd": 4
     },
     {
-     "team": "Arsenal",
-     "tla": "ARS",
-     "crest": "https://crests.football-data.org/57.png",
-     "p": 6,
-     "w": 3,
-     "d": 2,
-     "l": 1,
-     "gf": 11,
-     "ga": 8,
-     "pts": 11,
-     "form": [
-      "W",
-      "D",
-      "W",
-      "D",
-      "L"
-     ],
-     "pos": 9,
-     "gd": 3
-    },
-    {
      "team": "Aston Villa",
      "tla": "AVL",
      "crest": "https://crests.football-data.org/58.png",
@@ -3478,7 +3430,7 @@
       "L",
       "D"
      ],
-     "pos": 10,
+     "pos": 9,
      "gd": 5
     },
     {
@@ -3499,8 +3451,29 @@
       "D",
       "L"
      ],
-     "pos": 11,
+     "pos": 10,
      "gd": 4
+    },
+    {
+     "team": "Dortmund",
+     "tla": "BVB",
+     "crest": "https://crests.football-data.org/4.png",
+     "p": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 8,
+     "ga": 6,
+     "pts": 10,
+     "form": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "D"
+     ],
+     "pos": 11,
+     "gd": 2
     },
     {
      "team": "Galatasaray",
@@ -3527,33 +3500,12 @@
      "team": "Inter",
      "tla": "INT",
      "crest": "https://crests.football-data.org/108.png",
-     "p": 6,
+     "p": 5,
      "w": 3,
      "d": 0,
-     "l": 3,
-     "gf": 11,
-     "ga": 8,
-     "pts": 9,
-     "form": [
-      "L",
-      "W",
-      "W",
-      "W",
-      "L"
-     ],
-     "pos": 13,
-     "gd": 3
-    },
-    {
-     "team": "Porto",
-     "tla": "FCP",
-     "crest": "https://crests.football-data.org/503.png",
-     "p": 6,
-     "w": 3,
-     "d": 0,
-     "l": 3,
-     "gf": 9,
-     "ga": 8,
+     "l": 2,
+     "gf": 10,
+     "ga": 6,
      "pts": 9,
      "form": [
       "L",
@@ -3562,8 +3514,8 @@
       "W",
       "W"
      ],
-     "pos": 14,
-     "gd": 1
+     "pos": 13,
+     "gd": 4
     },
     {
      "team": "Club Brugge",
@@ -3583,7 +3535,7 @@
       "L",
       "L"
      ],
-     "pos": 15,
+     "pos": 14,
      "gd": 0
     },
     {
@@ -3604,29 +3556,8 @@
       "W",
       "W"
      ],
-     "pos": 16,
+     "pos": 15,
      "gd": -3
-    },
-    {
-     "team": "Fenerbahçe",
-     "tla": "FEN",
-     "crest": "https://crests.football-data.org/613.png",
-     "p": 6,
-     "w": 2,
-     "d": 3,
-     "l": 1,
-     "gf": 9,
-     "ga": 13,
-     "pts": 9,
-     "form": [
-      "L",
-      "D",
-      "W",
-      "W",
-      "D"
-     ],
-     "pos": 17,
-     "gd": -4
     },
     {
      "team": "Bayern",
@@ -3646,29 +3577,8 @@
       "L",
       "L"
      ],
-     "pos": 18,
+     "pos": 16,
      "gd": 4
-    },
-    {
-     "team": "Atleti",
-     "tla": "ATL",
-     "crest": "https://crests.football-data.org/78.png",
-     "p": 6,
-     "w": 2,
-     "d": 2,
-     "l": 2,
-     "gf": 7,
-     "ga": 6,
-     "pts": 8,
-     "form": [
-      "W",
-      "D",
-      "L",
-      "W",
-      "D"
-     ],
-     "pos": 19,
-     "gd": 1
     },
     {
      "team": "Man United",
@@ -3688,71 +3598,71 @@
       "D",
       "D"
      ],
-     "pos": 20,
+     "pos": 17,
      "gd": 0
     },
     {
-     "team": "Shaktar",
-     "tla": "SHD",
-     "crest": "https://crests.football-data.org/1887.png",
-     "p": 6,
+     "team": "Fenerbahçe",
+     "tla": "FEN",
+     "crest": "https://crests.football-data.org/613.png",
+     "p": 5,
      "w": 2,
-     "d": 1,
-     "l": 3,
+     "d": 2,
+     "l": 1,
      "gf": 7,
-     "ga": 5,
-     "pts": 7,
+     "ga": 11,
+     "pts": 8,
      "form": [
+      "D",
+      "L",
+      "D",
       "W",
-      "L",
-      "L",
-      "L",
       "W"
      ],
-     "pos": 21,
-     "gd": 2
-    },
-    {
-     "team": "LASK",
-     "tla": "LIN",
-     "crest": "https://crests.football-data.org/2016.png",
-     "p": 6,
-     "w": 2,
-     "d": 1,
-     "l": 3,
-     "gf": 12,
-     "ga": 12,
-     "pts": 7,
-     "form": [
-      "L",
-      "W",
-      "W",
-      "L",
-      "D"
-     ],
-     "pos": 22,
-     "gd": 0
+     "pos": 18,
+     "gd": -4
     },
     {
      "team": "Stuttgart",
      "tla": "VFB",
      "crest": "https://crests.football-data.org/10.png",
-     "p": 6,
+     "p": 5,
      "w": 2,
      "d": 1,
-     "l": 3,
+     "l": 2,
      "gf": 7,
-     "ga": 7,
+     "ga": 6,
      "pts": 7,
      "form": [
       "W",
+      "W",
       "D",
-      "L",
       "L",
       "L"
      ],
-     "pos": 23,
-     "gd": 0
+     "pos": 19,
+     "gd": 1
+    },
+    {
+     "team": "Atleti",
+     "tla": "ATL",
+     "crest": "https://crests.football-data.org/78.png",
+     "p": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 6,
+     "ga": 5,
+     "pts": 7,
+     "form": [
+      "L",
+      "W",
+      "D",
+      "L",
+      "W"
+     ],
+     "pos": 20,
+     "gd": 1
     },
     {
      "team": "Viking",
@@ -3772,7 +3682,7 @@
       "L",
       "W"
      ],
-     "pos": 24,
+     "pos": 21,
      "gd": -2
     },
     {
@@ -3793,7 +3703,7 @@
       "D",
       "W"
      ],
-     "pos": 25,
+     "pos": 22,
      "gd": -4
     },
     {
@@ -3814,50 +3724,29 @@
       "W",
       "D"
      ],
-     "pos": 26,
-     "gd": -4
-    },
-    {
-     "team": "Lille",
-     "tla": "LIL",
-     "crest": "https://crests.football-data.org/521.png",
-     "p": 6,
-     "w": 2,
-     "d": 1,
-     "l": 3,
-     "gf": 7,
-     "ga": 11,
-     "pts": 7,
-     "form": [
-      "L",
-      "L",
-      "D",
-      "W",
-      "W"
-     ],
-     "pos": 27,
+     "pos": 23,
      "gd": -4
     },
     {
      "team": "Bodø/Glimt",
      "tla": "FK",
      "crest": "https://crests.football-data.org/5721.png",
-     "p": 6,
+     "p": 5,
      "w": 2,
      "d": 1,
-     "l": 3,
+     "l": 2,
      "gf": 5,
-     "ga": 13,
+     "ga": 9,
      "pts": 7,
      "form": [
+      "L",
       "W",
       "L",
       "D",
-      "W",
-      "L"
+      "W"
      ],
-     "pos": 28,
-     "gd": -8
+     "pos": 24,
+     "gd": -4
     },
     {
      "team": "Roma",
@@ -3877,50 +3766,71 @@
       "D",
       "D"
      ],
-     "pos": 29,
+     "pos": 25,
      "gd": 2
     },
     {
-     "team": "RC Lens",
-     "tla": "RCL",
-     "crest": "https://crests.football-data.org/546.png",
-     "p": 6,
+     "team": "LASK",
+     "tla": "LIN",
+     "crest": "https://crests.football-data.org/2016.png",
+     "p": 5,
      "w": 2,
      "d": 0,
-     "l": 4,
-     "gf": 9,
-     "ga": 19,
+     "l": 3,
+     "gf": 10,
+     "ga": 10,
+     "pts": 6,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 26,
+     "gd": 0
+    },
+    {
+     "team": "Porto",
+     "tla": "FCP",
+     "crest": "https://crests.football-data.org/503.png",
+     "p": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 7,
+     "ga": 7,
      "pts": 6,
      "form": [
       "L",
       "L",
       "L",
-      "L",
+      "W",
       "W"
      ],
-     "pos": 30,
-     "gd": -10
+     "pos": 27,
+     "gd": 0
     },
     {
-     "team": "PSV",
-     "tla": "PSV",
-     "crest": "https://crests.football-data.org/674.png",
-     "p": 6,
+     "team": "Shaktar",
+     "tla": "SHD",
+     "crest": "https://crests.football-data.org/1887.png",
+     "p": 5,
      "w": 1,
-     "d": 2,
+     "d": 1,
      "l": 3,
-     "gf": 5,
-     "ga": 10,
-     "pts": 5,
+     "gf": 4,
+     "ga": 5,
+     "pts": 4,
      "form": [
-      "L",
+      "D",
       "W",
       "L",
       "L",
-      "D"
+      "L"
      ],
-     "pos": 31,
-     "gd": -5
+     "pos": 28,
+     "gd": -1
     },
     {
      "team": "Slavia Praha",
@@ -3940,8 +3850,50 @@
       "L",
       "W"
      ],
-     "pos": 32,
+     "pos": 29,
      "gd": -3
+    },
+    {
+     "team": "Lille",
+     "tla": "LIL",
+     "crest": "https://crests.football-data.org/521.png",
+     "p": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 6,
+     "ga": 11,
+     "pts": 4,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "D",
+      "W"
+     ],
+     "pos": 30,
+     "gd": -5
+    },
+    {
+     "team": "PSV",
+     "tla": "PSV",
+     "crest": "https://crests.football-data.org/674.png",
+     "p": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 4,
+     "ga": 9,
+     "pts": 4,
+     "form": [
+      "D",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "pos": 31,
+     "gd": -5
     },
     {
      "team": "PAE AEK",
@@ -3961,7 +3913,7 @@
       "L",
       "D"
      ],
-     "pos": 33,
+     "pos": 32,
      "gd": -7
     },
     {
@@ -3982,7 +3934,7 @@
       "L",
       "L"
      ],
-     "pos": 34,
+     "pos": 33,
      "gd": -9
     },
     {
@@ -4003,19 +3955,40 @@
       "L",
       "L"
      ],
-     "pos": 35,
+     "pos": 34,
      "gd": -11
+    },
+    {
+     "team": "RC Lens",
+     "tla": "RCL",
+     "crest": "https://crests.football-data.org/546.png",
+     "p": 5,
+     "w": 1,
+     "d": 0,
+     "l": 4,
+     "gf": 5,
+     "ga": 19,
+     "pts": 3,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "pos": 35,
+     "gd": -14
     },
     {
      "team": "Sl. Bratislava",
      "tla": "SBA",
      "crest": "https://crests.football-data.org/7509.png",
-     "p": 6,
+     "p": 5,
      "w": 0,
      "d": 0,
-     "l": 6,
+     "l": 5,
      "gf": 1,
-     "ga": 22,
+     "ga": 19,
      "pts": 0,
      "form": [
       "L",
@@ -4025,7 +3998,7 @@
       "L"
      ],
      "pos": 36,
-     "gd": -21
+     "gd": -18
     }
    ]
   }
