@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T19:41:46Z",
+ "generated_at": "2026-12-11T22:21:08Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 750,
-  "accuracy": 0.492,
+  "matches": 751,
+  "accuracy": 0.491,
   "always_home_accuracy": 0.433
  },
  "competitions": [
@@ -13,34 +13,6 @@
    "code": "PL",
    "name": "Premier League",
    "matches": [
-    {
-     "id": 560662,
-     "kickoff": "2026-12-03T20:00:00Z",
-     "status": "FINISHED",
-     "matchday": 13,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Tottenham",
-      "tla": "TOT",
-      "crest": "https://crests.football-data.org/73.png",
-      "elo": 1543
-     },
-     "away": {
-      "name": "Fulham",
-      "tla": "FUL",
-      "crest": "https://crests.football-data.org/63.png",
-      "elo": 1552
-     },
-     "score": {
-      "home": 1,
-      "away": 1
-     },
-     "prob": {
-      "home": 44,
-      "draw": 26,
-      "away": 30
-     }
-    },
     {
      "id": 560676,
      "kickoff": "2026-12-05T12:30:00Z",
@@ -1761,7 +1733,7 @@
       "name": "Sevilla FC",
       "tla": "SEV",
       "crest": "https://crests.football-data.org/559.png",
-      "elo": 1541
+      "elo": 1542
      },
      "away": {
       "name": "Málaga",
@@ -1810,7 +1782,7 @@
     {
      "id": 564783,
      "kickoff": "2026-12-11T20:00:00Z",
-     "status": "UPCOMING",
+     "status": "FINISHED",
      "matchday": 16,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -1823,9 +1795,12 @@
       "name": "Sevilla FC",
       "tla": "SEV",
       "crest": "https://crests.football-data.org/559.png",
-      "elo": 1541
+      "elo": 1542
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "prob": {
       "home": 39,
       "draw": 27,
@@ -2067,7 +2042,7 @@
       "name": "Sevilla FC",
       "tla": "SEV",
       "crest": "https://crests.football-data.org/559.png",
-      "elo": 1541
+      "elo": 1542
      },
      "away": {
       "name": "Santander",
@@ -2252,8 +2227,8 @@
      },
      "score": null,
      "prob": {
-      "home": 51,
-      "draw": 25,
+      "home": 52,
+      "draw": 24,
       "away": 24
      }
     },
@@ -2397,19 +2372,19 @@
      "team": "Sevilla FC",
      "tla": "SEV",
      "crest": "https://crests.football-data.org/559.png",
-     "p": 15,
+     "p": 16,
      "w": 7,
-     "d": 4,
+     "d": 5,
      "l": 4,
      "gf": 28,
      "ga": 23,
-     "pts": 25,
+     "pts": 26,
      "form": [
-      "L",
       "D",
       "D",
       "W",
-      "W"
+      "W",
+      "D"
      ],
      "pos": 5,
      "gd": 5
@@ -2691,19 +2666,19 @@
      "team": "Elche",
      "tla": "ELC",
      "crest": "https://crests.football-data.org/285.png",
-     "p": 15,
+     "p": 16,
      "w": 2,
-     "d": 5,
+     "d": 6,
      "l": 8,
      "gf": 17,
      "ga": 26,
-     "pts": 11,
+     "pts": 12,
      "form": [
-      "L",
       "L",
       "D",
       "L",
-      "L"
+      "L",
+      "D"
      ],
      "pos": 19,
      "gd": -9
