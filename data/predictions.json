@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:46:03Z",
+ "generated_at": "2026-12-11T19:41:46Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -1044,6 +1044,31 @@
       "home": 48,
       "draw": 25,
       "away": 27
+     }
+    },
+    {
+     "id": 560704,
+     "kickoff": "2026-12-27T19:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 17,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Crystal Palace",
+      "tla": "CRY",
+      "crest": "https://crests.football-data.org/354.png",
+      "elo": 1472
+     },
+     "away": {
+      "name": "Arsenal",
+      "tla": "ARS",
+      "crest": "https://crests.football-data.org/57.png",
+      "elo": 1815
+     },
+     "score": null,
+     "prob": {
+      "home": 10,
+      "draw": 16,
+      "away": 74
      }
     }
    ],
