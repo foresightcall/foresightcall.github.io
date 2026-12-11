@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:30:04Z",
+ "generated_at": "2026-12-11T16:46:03Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -994,6 +994,56 @@
       "home": 22,
       "draw": 24,
       "away": 54
+     }
+    },
+    {
+     "id": 560706,
+     "kickoff": "2026-12-27T14:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 17,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Coventry City",
+      "tla": "COV",
+      "crest": "https://crests.football-data.org/1076.png",
+      "elo": 1505
+     },
+     "away": {
+      "name": "Chelsea",
+      "tla": "CHE",
+      "crest": "https://crests.football-data.org/61.png",
+      "elo": 1600
+     },
+     "score": null,
+     "prob": {
+      "home": 33,
+      "draw": 26,
+      "away": 41
+     }
+    },
+    {
+     "id": 560703,
+     "kickoff": "2026-12-27T16:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 17,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Man United",
+      "tla": "MUN",
+      "crest": "https://crests.football-data.org/66.png",
+      "elo": 1577
+     },
+     "away": {
+      "name": "Nottingham",
+      "tla": "NOT",
+      "crest": "https://crests.football-data.org/351.png",
+      "elo": 1562
+     },
+     "score": null,
+     "prob": {
+      "home": 48,
+      "draw": 25,
+      "away": 27
      }
     }
    ],
