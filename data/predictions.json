@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-12T13:36:48Z",
+ "generated_at": "2026-12-12T16:23:11Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 749,
-  "accuracy": 0.493,
-  "always_home_accuracy": 0.434
+  "matches": 750,
+  "accuracy": 0.492,
+  "always_home_accuracy": 0.433
  },
  "competitions": [
   {
@@ -296,7 +296,7 @@
     {
      "id": 560686,
      "kickoff": "2026-12-12T15:00:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 15,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -311,7 +311,10 @@
       "crest": "https://crests.football-data.org/67.png",
       "elo": 1581
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 3
+     },
      "prob": {
       "home": 21,
       "draw": 24,
@@ -321,7 +324,7 @@
     {
      "id": 560690,
      "kickoff": "2026-12-12T15:00:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 15,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -336,7 +339,10 @@
       "crest": "https://crests.football-data.org/341.png",
       "elo": 1612
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "prob": {
       "home": 57,
       "draw": 23,
@@ -346,7 +352,7 @@
     {
      "id": 560691,
      "kickoff": "2026-12-12T15:00:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 15,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -361,7 +367,10 @@
       "crest": "https://crests.football-data.org/402.png",
       "elo": 1647
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 2
+     },
      "prob": {
       "home": 33,
       "draw": 26,
@@ -1543,7 +1552,7 @@
       "name": "Levante",
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png",
-      "elo": 1491
+      "elo": 1490
      },
      "score": {
       "home": 2,
@@ -1807,14 +1816,14 @@
     {
      "id": 564782,
      "kickoff": "2026-12-12T13:00:00Z",
-     "status": "LIVE",
+     "status": "FINISHED",
      "matchday": 16,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Levante",
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png",
-      "elo": 1491
+      "elo": 1490
      },
      "away": {
       "name": "Alavés",
@@ -1823,8 +1832,8 @@
       "elo": 1534
      },
      "score": {
-      "home": 2,
-      "away": 0
+      "home": 3,
+      "away": 3
      },
      "prob": {
       "home": 39,
@@ -1835,7 +1844,7 @@
     {
      "id": 564784,
      "kickoff": "2026-12-12T15:15:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 16,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -1850,7 +1859,10 @@
       "crest": "https://crests.football-data.org/87.png",
       "elo": 1532
      },
-     "score": null,
+     "score": {
+      "home": 1,
+      "away": 0
+     },
      "prob": {
       "home": 64,
       "draw": 20,
@@ -2198,7 +2210,7 @@
       "name": "Levante",
       "tla": "LEV",
       "crest": "https://crests.football-data.org/88.png",
-      "elo": 1491
+      "elo": 1490
      },
      "score": null,
      "prob": {
@@ -2227,8 +2239,8 @@
      },
      "score": null,
      "prob": {
-      "home": 51,
-      "draw": 25,
+      "home": 52,
+      "draw": 24,
       "away": 24
      }
     },
@@ -2456,18 +2468,18 @@
      "team": "Alavés",
      "tla": "ALA",
      "crest": "https://crests.football-data.org/263.png",
-     "p": 15,
+     "p": 16,
      "w": 5,
-     "d": 5,
+     "d": 6,
      "l": 5,
-     "gf": 22,
-     "ga": 21,
-     "pts": 20,
+     "gf": 25,
+     "ga": 24,
+     "pts": 21,
      "form": [
-      "L",
       "D",
       "W",
       "W",
+      "D",
       "D"
      ],
      "pos": 9,
@@ -2621,6 +2633,27 @@
      "gd": -5
     },
     {
+     "team": "Levante",
+     "tla": "LEV",
+     "crest": "https://crests.football-data.org/88.png",
+     "p": 16,
+     "w": 2,
+     "d": 7,
+     "l": 7,
+     "gf": 22,
+     "ga": 30,
+     "pts": 13,
+     "form": [
+      "D",
+      "D",
+      "L",
+      "L",
+      "D"
+     ],
+     "pos": 17,
+     "gd": -8
+    },
+    {
      "team": "Getafe",
      "tla": "GET",
      "crest": "https://crests.football-data.org/82.png",
@@ -2638,29 +2671,8 @@
       "D",
       "L"
      ],
-     "pos": 17,
-     "gd": -16
-    },
-    {
-     "team": "Levante",
-     "tla": "LEV",
-     "crest": "https://crests.football-data.org/88.png",
-     "p": 15,
-     "w": 2,
-     "d": 6,
-     "l": 7,
-     "gf": 19,
-     "ga": 27,
-     "pts": 12,
-     "form": [
-      "L",
-      "D",
-      "D",
-      "L",
-      "L"
-     ],
      "pos": 18,
-     "gd": -8
+     "gd": -16
     },
     {
      "team": "Elche",
