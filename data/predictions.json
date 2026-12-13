@@ -1,46 +1,18 @@
 {
- "generated_at": "2026-12-13T01:58:31Z",
+ "generated_at": "2026-12-13T13:42:11Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 758,
-  "accuracy": 0.492,
-  "always_home_accuracy": 0.43
+  "matches": 750,
+  "accuracy": 0.488,
+  "always_home_accuracy": 0.427
  },
  "competitions": [
   {
    "code": "PL",
    "name": "Premier League",
    "matches": [
-    {
-     "id": 560676,
-     "kickoff": "2026-12-05T12:30:00Z",
-     "status": "FINISHED",
-     "matchday": 14,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Chelsea",
-      "tla": "CHE",
-      "crest": "https://crests.football-data.org/61.png",
-      "elo": 1605
-     },
-     "away": {
-      "name": "Liverpool",
-      "tla": "LIV",
-      "crest": "https://crests.football-data.org/64.png",
-      "elo": 1686
-     },
-     "score": {
-      "home": 3,
-      "away": 0
-     },
-     "prob": {
-      "home": 26,
-      "draw": 26,
-      "away": 48
-     }
-    },
     {
      "id": 560674,
      "kickoff": "2026-12-05T15:00:00Z",
@@ -1483,34 +1455,6 @@
    "code": "PD",
    "name": "La Liga",
    "matches": [
-    {
-     "id": 564772,
-     "kickoff": "2026-12-05T13:00:00Z",
-     "status": "FINISHED",
-     "matchday": 15,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Santander",
-      "tla": "SAN",
-      "crest": "https://crests.football-data.org/5335.png",
-      "elo": 1530
-     },
-     "away": {
-      "name": "Deportivo",
-      "tla": "DEP",
-      "crest": "https://crests.football-data.org/560.png",
-      "elo": 1531
-     },
-     "score": {
-      "home": 1,
-      "away": 2
-     },
-     "prob": {
-      "home": 48,
-      "draw": 26,
-      "away": 26
-     }
-    },
     {
      "id": 564777,
      "kickoff": "2026-12-05T15:15:00Z",
