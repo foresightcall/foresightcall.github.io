@@ -1,74 +1,18 @@
 {
- "generated_at": "2026-12-13T22:24:51Z",
+ "generated_at": "2026-12-14T14:07:23Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 759,
-  "accuracy": 0.489,
-  "always_home_accuracy": 0.428
+  "matches": 751,
+  "accuracy": 0.486,
+  "always_home_accuracy": 0.427
  },
  "competitions": [
   {
    "code": "PL",
    "name": "Premier League",
    "matches": [
-    {
-     "id": 560675,
-     "kickoff": "2026-12-06T14:00:00Z",
-     "status": "FINISHED",
-     "matchday": 14,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Newcastle",
-      "tla": "NEW",
-      "crest": "https://crests.football-data.org/67.png",
-      "elo": 1592
-     },
-     "away": {
-      "name": "Sunderland",
-      "tla": "SUN",
-      "crest": "https://crests.football-data.org/71.png",
-      "elo": 1517
-     },
-     "score": {
-      "home": 0,
-      "away": 1
-     },
-     "prob": {
-      "home": 59,
-      "draw": 22,
-      "away": 19
-     }
-    },
-    {
-     "id": 560681,
-     "kickoff": "2026-12-06T14:00:00Z",
-     "status": "FINISHED",
-     "matchday": 14,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Everton",
-      "tla": "EVE",
-      "crest": "https://crests.football-data.org/62.png",
-      "elo": 1550
-     },
-     "away": {
-      "name": "Fulham",
-      "tla": "FUL",
-      "crest": "https://crests.football-data.org/63.png",
-      "elo": 1539
-     },
-     "score": {
-      "home": 2,
-      "away": 2
-     },
-     "prob": {
-      "home": 47,
-      "draw": 26,
-      "away": 27
-     }
-    },
     {
      "id": 560672,
      "kickoff": "2026-12-06T16:30:00Z",
@@ -1377,34 +1321,6 @@
    "code": "PD",
    "name": "La Liga",
    "matches": [
-    {
-     "id": 564768,
-     "kickoff": "2026-12-06T13:00:00Z",
-     "status": "FINISHED",
-     "matchday": 15,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Osasuna",
-      "tla": "OSA",
-      "crest": "https://crests.football-data.org/79.png",
-      "elo": 1496
-     },
-     "away": {
-      "name": "Elche",
-      "tla": "ELC",
-      "crest": "https://crests.football-data.org/285.png",
-      "elo": 1492
-     },
-     "score": {
-      "home": 2,
-      "away": 0
-     },
-     "prob": {
-      "home": 43,
-      "draw": 26,
-      "away": 31
-     }
-    },
     {
      "id": 564775,
      "kickoff": "2026-12-06T15:15:00Z",
