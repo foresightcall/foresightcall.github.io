@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:07:23Z",
+ "generated_at": "2026-12-14T16:53:33Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -13,34 +13,6 @@
    "code": "PL",
    "name": "Premier League",
    "matches": [
-    {
-     "id": 560672,
-     "kickoff": "2026-12-06T16:30:00Z",
-     "status": "FINISHED",
-     "matchday": 14,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Tottenham",
-      "tla": "TOT",
-      "crest": "https://crests.football-data.org/73.png",
-      "elo": 1543
-     },
-     "away": {
-      "name": "Arsenal",
-      "tla": "ARS",
-      "crest": "https://crests.football-data.org/57.png",
-      "elo": 1823
-     },
-     "score": {
-      "home": 1,
-      "away": 1
-     },
-     "prob": {
-      "home": 13,
-      "draw": 18,
-      "away": 69
-     }
-    },
     {
      "id": 560686,
      "kickoff": "2026-12-12T15:00:00Z",
@@ -1321,34 +1293,6 @@
    "code": "PD",
    "name": "La Liga",
    "matches": [
-    {
-     "id": 564775,
-     "kickoff": "2026-12-06T15:15:00Z",
-     "status": "FINISHED",
-     "matchday": 15,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Athletic",
-      "tla": "ATH",
-      "crest": "https://crests.football-data.org/77.png",
-      "elo": 1587
-     },
-     "away": {
-      "name": "Real Madrid",
-      "tla": "RMA",
-      "crest": "https://crests.football-data.org/86.png",
-      "elo": 1872
-     },
-     "score": {
-      "home": 1,
-      "away": 1
-     },
-     "prob": {
-      "home": 13,
-      "draw": 18,
-      "away": 69
-     }
-    },
     {
      "id": 564774,
      "kickoff": "2026-12-06T17:30:00Z",
