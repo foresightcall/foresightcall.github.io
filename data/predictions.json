@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:06:23Z",
+ "generated_at": "2026-12-17T17:56:18Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -1067,6 +1067,181 @@
       "draw": 24,
       "away": 21
      }
+    },
+    {
+     "id": 560730,
+     "kickoff": "2027-01-02T12:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Brighton Hove",
+      "tla": "BHA",
+      "crest": "https://crests.football-data.org/397.png",
+      "elo": 1662
+     },
+     "away": {
+      "name": "Man United",
+      "tla": "MUN",
+      "crest": "https://crests.football-data.org/66.png",
+      "elo": 1565
+     },
+     "score": null,
+     "prob": {
+      "home": 59,
+      "draw": 22,
+      "away": 19
+     }
+    },
+    {
+     "id": 560723,
+     "kickoff": "2027-01-02T15:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Brentford",
+      "tla": "BRE",
+      "crest": "https://crests.football-data.org/402.png",
+      "elo": 1661
+     },
+     "away": {
+      "name": "Crystal Palace",
+      "tla": "CRY",
+      "crest": "https://crests.football-data.org/354.png",
+      "elo": 1483
+     },
+     "score": null,
+     "prob": {
+      "home": 70,
+      "draw": 18,
+      "away": 12
+     }
+    },
+    {
+     "id": 560725,
+     "kickoff": "2027-01-02T15:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Arsenal",
+      "tla": "ARS",
+      "crest": "https://crests.football-data.org/57.png",
+      "elo": 1823
+     },
+     "away": {
+      "name": "Ipswich Town",
+      "tla": "IPS",
+      "crest": "https://crests.football-data.org/349.png",
+      "elo": 1374
+     },
+     "score": null,
+     "prob": {
+      "home": 92,
+      "draw": 5,
+      "away": 3
+     }
+    },
+    {
+     "id": 560726,
+     "kickoff": "2027-01-02T15:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Sunderland",
+      "tla": "SUN",
+      "crest": "https://crests.football-data.org/71.png",
+      "elo": 1517
+     },
+     "away": {
+      "name": "Hull City",
+      "tla": "HUL",
+      "crest": "https://crests.football-data.org/322.png",
+      "elo": 1602
+     },
+     "score": null,
+     "prob": {
+      "home": 34,
+      "draw": 27,
+      "away": 39
+     }
+    },
+    {
+     "id": 560727,
+     "kickoff": "2027-01-02T15:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Liverpool",
+      "tla": "LIV",
+      "crest": "https://crests.football-data.org/64.png",
+      "elo": 1686
+     },
+     "away": {
+      "name": "Coventry City",
+      "tla": "COV",
+      "crest": "https://crests.football-data.org/1076.png",
+      "elo": 1487
+     },
+     "score": null,
+     "prob": {
+      "home": 73,
+      "draw": 16,
+      "away": 11
+     }
+    },
+    {
+     "id": 560729,
+     "kickoff": "2027-01-02T15:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Nottingham",
+      "tla": "NOT",
+      "crest": "https://crests.football-data.org/351.png",
+      "elo": 1563
+     },
+     "away": {
+      "name": "Fulham",
+      "tla": "FUL",
+      "crest": "https://crests.football-data.org/63.png",
+      "elo": 1539
+     },
+     "score": null,
+     "prob": {
+      "home": 49,
+      "draw": 25,
+      "away": 26
+     }
+    },
+    {
+     "id": 560722,
+     "kickoff": "2027-01-02T17:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Bournemouth",
+      "tla": "BOU",
+      "crest": "https://crests.football-data.org/bournemouth.png",
+      "elo": 1637
+     },
+     "away": {
+      "name": "Aston Villa",
+      "tla": "AVL",
+      "crest": "https://crests.football-data.org/58.png",
+      "elo": 1649
+     },
+     "score": null,
+     "prob": {
+      "home": 44,
+      "draw": 26,
+      "away": 30
+     }
     }
    ],
    "table": [
@@ -2053,6 +2228,81 @@
       "draw": 27,
       "away": 40
      }
+    },
+    {
+     "id": 564807,
+     "kickoff": "2027-01-02T13:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 18,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png",
+      "elo": 1524
+     },
+     "away": {
+      "name": "Atleti",
+      "tla": "ATL",
+      "crest": "https://crests.football-data.org/78.png",
+      "elo": 1707
+     },
+     "score": null,
+     "prob": {
+      "home": 23,
+      "draw": 24,
+      "away": 53
+     }
+    },
+    {
+     "id": 564800,
+     "kickoff": "2027-01-02T15:15:00Z",
+     "status": "UPCOMING",
+     "matchday": 18,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Levante",
+      "tla": "LEV",
+      "crest": "https://crests.football-data.org/88.png",
+      "elo": 1490
+     },
+     "away": {
+      "name": "Valencia",
+      "tla": "VAL",
+      "crest": "https://crests.football-data.org/95.png",
+      "elo": 1555
+     },
+     "score": null,
+     "prob": {
+      "home": 36,
+      "draw": 27,
+      "away": 37
+     }
+    },
+    {
+     "id": 564799,
+     "kickoff": "2027-01-02T17:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 18,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Real Sociedad",
+      "tla": "RSO",
+      "crest": "https://crests.football-data.org/92.png",
+      "elo": 1534
+     },
+     "away": {
+      "name": "Osasuna",
+      "tla": "OSA",
+      "crest": "https://crests.football-data.org/79.png",
+      "elo": 1496
+     },
+     "score": null,
+     "prob": {
+      "home": 51,
+      "draw": 25,
+      "away": 24
+     }
     }
    ],
    "table": [
@@ -2482,62 +2732,6 @@
    "code": "CL",
    "name": "Champions League",
    "matches": [
-    {
-     "id": 575422,
-     "kickoff": "2026-12-09T17:45:00Z",
-     "status": "FINISHED",
-     "matchday": 6,
-     "stage": "LEAGUE_STAGE",
-     "home": {
-      "name": "Real Betis",
-      "tla": "BET",
-      "crest": "https://crests.football-data.org/90.png",
-      "elo": 1675
-     },
-     "away": {
-      "name": "Como 1907",
-      "tla": "COM",
-      "crest": "https://crests.football-data.org/7397.png",
-      "elo": 1729
-     },
-     "score": {
-      "home": 0,
-      "away": 0
-     },
-     "prob": {
-      "home": 40,
-      "draw": 27,
-      "away": 33
-     }
-    },
-    {
-     "id": 575423,
-     "kickoff": "2026-12-09T17:45:00Z",
-     "status": "FINISHED",
-     "matchday": 6,
-     "stage": "LEAGUE_STAGE",
-     "home": {
-      "name": "Sl. Bratislava",
-      "tla": "SBA",
-      "crest": "https://crests.football-data.org/7509.png",
-      "elo": 1405
-     },
-     "away": {
-      "name": "Shaktar",
-      "tla": "SHD",
-      "crest": "https://crests.football-data.org/1887.png",
-      "elo": 1478
-     },
-     "score": {
-      "home": 0,
-      "away": 3
-     },
-     "prob": {
-      "home": 40,
-      "draw": 27,
-      "away": 33
-     }
-    },
     {
      "id": 575280,
      "kickoff": "2026-12-09T20:00:00Z",
