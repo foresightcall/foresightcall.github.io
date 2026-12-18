@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:08:02Z",
+ "generated_at": "2026-12-18T19:46:31Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -1242,6 +1242,56 @@
       "draw": 26,
       "away": 30
      }
+    },
+    {
+     "id": 560728,
+     "kickoff": "2027-01-03T14:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Chelsea",
+      "tla": "CHE",
+      "crest": "https://crests.football-data.org/61.png",
+      "elo": 1605
+     },
+     "away": {
+      "name": "Newcastle",
+      "tla": "NEW",
+      "crest": "https://crests.football-data.org/67.png",
+      "elo": 1592
+     },
+     "score": null,
+     "prob": {
+      "home": 47,
+      "draw": 26,
+      "away": 27
+     }
+    },
+    {
+     "id": 560731,
+     "kickoff": "2027-01-03T16:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Man City",
+      "tla": "MCI",
+      "crest": "https://crests.football-data.org/65.png",
+      "elo": 1761
+     },
+     "away": {
+      "name": "Tottenham",
+      "tla": "TOT",
+      "crest": "https://crests.football-data.org/73.png",
+      "elo": 1533
+     },
+     "score": null,
+     "prob": {
+      "home": 76,
+      "draw": 14,
+      "away": 10
+     }
     }
    ],
    "table": [
@@ -2299,6 +2349,106 @@
       "home": 7,
       "draw": 12,
       "away": 81
+     }
+    },
+    {
+     "id": 564806,
+     "kickoff": "2027-01-03T13:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 18,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Villarreal",
+      "tla": "VIL",
+      "crest": "https://crests.football-data.org/94.png",
+      "elo": 1668
+     },
+     "away": {
+      "name": "Sevilla FC",
+      "tla": "SEV",
+      "crest": "https://crests.football-data.org/559.png",
+      "elo": 1542
+     },
+     "score": null,
+     "prob": {
+      "home": 63,
+      "draw": 21,
+      "away": 16
+     }
+    },
+    {
+     "id": 564798,
+     "kickoff": "2027-01-03T15:15:00Z",
+     "status": "UPCOMING",
+     "matchday": 18,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Real Madrid",
+      "tla": "RMA",
+      "crest": "https://crests.football-data.org/86.png",
+      "elo": 1872
+     },
+     "away": {
+      "name": "Getafe",
+      "tla": "GET",
+      "crest": "https://crests.football-data.org/82.png",
+      "elo": 1465
+     },
+     "score": null,
+     "prob": {
+      "home": 90,
+      "draw": 6,
+      "away": 4
+     }
+    },
+    {
+     "id": 564801,
+     "kickoff": "2027-01-03T17:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 18,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Santander",
+      "tla": "SAN",
+      "crest": "https://crests.football-data.org/5335.png",
+      "elo": 1530
+     },
+     "away": {
+      "name": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png",
+      "elo": 1587
+     },
+     "score": null,
+     "prob": {
+      "home": 38,
+      "draw": 27,
+      "away": 35
+     }
+    },
+    {
+     "id": 564802,
+     "kickoff": "2027-01-03T17:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 18,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Málaga",
+      "tla": "MAL",
+      "crest": "https://crests.football-data.org/84.png",
+      "elo": 1430
+     },
+     "away": {
+      "name": "Elche",
+      "tla": "ELC",
+      "crest": "https://crests.football-data.org/285.png",
+      "elo": 1492
+     },
+     "score": null,
+     "prob": {
+      "home": 37,
+      "draw": 27,
+      "away": 36
      }
     }
    ],
