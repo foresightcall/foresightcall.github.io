@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:46:31Z",
+ "generated_at": "2026-12-19T00:31:54Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -2449,6 +2449,31 @@
       "home": 37,
       "draw": 27,
       "away": 36
+     }
+    },
+    {
+     "id": 564804,
+     "kickoff": "2027-01-03T20:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 18,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Celta",
+      "tla": "CEL",
+      "crest": "https://crests.football-data.org/558.png",
+      "elo": 1535
+     },
+     "away": {
+      "name": "Deportivo",
+      "tla": "DEP",
+      "crest": "https://crests.football-data.org/560.png",
+      "elo": 1531
+     },
+     "score": null,
+     "prob": {
+      "home": 46,
+      "draw": 26,
+      "away": 28
      }
     }
    ],
