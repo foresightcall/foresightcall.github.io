@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T21:05:29Z",
+ "generated_at": "2026-12-22T02:41:19Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 751,
-  "accuracy": 0.491,
+  "matches": 753,
+  "accuracy": 0.49,
   "always_home_accuracy": 0.434
  },
  "competitions": [
@@ -296,20 +296,20 @@
     {
      "id": 560701,
      "kickoff": "2026-12-21T20:00:00Z",
-     "status": "LIVE",
+     "status": "FINISHED",
      "matchday": 16,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Chelsea",
       "tla": "CHE",
       "crest": "https://crests.football-data.org/61.png",
-      "elo": 1605
+      "elo": 1589
      },
      "away": {
       "name": "Aston Villa",
       "tla": "AVL",
       "crest": "https://crests.football-data.org/58.png",
-      "elo": 1649
+      "elo": 1664
      },
      "score": {
       "home": 0,
@@ -331,7 +331,7 @@
       "name": "Aston Villa",
       "tla": "AVL",
       "crest": "https://crests.football-data.org/58.png",
-      "elo": 1649
+      "elo": 1664
      },
      "away": {
       "name": "Leeds United",
@@ -341,9 +341,9 @@
      },
      "score": null,
      "prob": {
-      "home": 49,
+      "home": 51,
       "draw": 25,
-      "away": 26
+      "away": 24
      }
     },
     {
@@ -512,13 +512,13 @@
       "name": "Chelsea",
       "tla": "CHE",
       "crest": "https://crests.football-data.org/61.png",
-      "elo": 1605
+      "elo": 1589
      },
      "score": null,
      "prob": {
-      "home": 31,
-      "draw": 26,
-      "away": 43
+      "home": 32,
+      "draw": 27,
+      "away": 41
      }
     },
     {
@@ -781,7 +781,7 @@
       "name": "Aston Villa",
       "tla": "AVL",
       "crest": "https://crests.football-data.org/58.png",
-      "elo": 1649
+      "elo": 1664
      },
      "away": {
       "name": "Liverpool",
@@ -791,9 +791,9 @@
      },
      "score": null,
      "prob": {
-      "home": 40,
-      "draw": 27,
-      "away": 33
+      "home": 42,
+      "draw": 26,
+      "away": 32
      }
     },
     {
@@ -812,13 +812,13 @@
       "name": "Chelsea",
       "tla": "CHE",
       "crest": "https://crests.football-data.org/61.png",
-      "elo": 1605
+      "elo": 1589
      },
      "score": null,
      "prob": {
-      "home": 18,
-      "draw": 21,
-      "away": 61
+      "home": 19,
+      "draw": 22,
+      "away": 59
      }
     },
     {
@@ -1012,13 +1012,13 @@
       "name": "Aston Villa",
       "tla": "AVL",
       "crest": "https://crests.football-data.org/58.png",
-      "elo": 1649
+      "elo": 1664
      },
      "score": null,
      "prob": {
-      "home": 43,
-      "draw": 26,
-      "away": 31
+      "home": 41,
+      "draw": 27,
+      "away": 32
      }
     },
     {
@@ -1031,7 +1031,7 @@
       "name": "Chelsea",
       "tla": "CHE",
       "crest": "https://crests.football-data.org/61.png",
-      "elo": 1605
+      "elo": 1589
      },
      "away": {
       "name": "Newcastle",
@@ -1041,9 +1041,9 @@
      },
      "score": null,
      "prob": {
-      "home": 44,
+      "home": 42,
       "draw": 26,
-      "away": 30
+      "away": 32
      }
     },
     {
@@ -1162,13 +1162,13 @@
       "name": "Aston Villa",
       "tla": "AVL",
       "crest": "https://crests.football-data.org/58.png",
-      "elo": 1649
+      "elo": 1664
      },
      "score": null,
      "prob": {
-      "home": 31,
-      "draw": 27,
-      "away": 42
+      "home": 29,
+      "draw": 26,
+      "away": 45
      }
     },
     {
@@ -1237,13 +1237,13 @@
       "name": "Chelsea",
       "tla": "CHE",
       "crest": "https://crests.football-data.org/61.png",
-      "elo": 1605
+      "elo": 1589
      },
      "score": null,
      "prob": {
-      "home": 30,
+      "home": 32,
       "draw": 26,
-      "away": 44
+      "away": 42
      }
     },
     {
@@ -1425,6 +1425,27 @@
      "gd": 12
     },
     {
+     "team": "Aston Villa",
+     "tla": "AVL",
+     "crest": "https://crests.football-data.org/58.png",
+     "p": 16,
+     "w": 6,
+     "d": 7,
+     "l": 3,
+     "gf": 29,
+     "ga": 23,
+     "pts": 25,
+     "form": [
+      "D",
+      "W",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 7,
+     "gd": 6
+    },
+    {
      "team": "Newcastle",
      "tla": "NEW",
      "crest": "https://crests.football-data.org/67.png",
@@ -1442,7 +1463,7 @@
       "W",
       "W"
      ],
-     "pos": 7,
+     "pos": 8,
      "gd": 4
     },
     {
@@ -1463,29 +1484,29 @@
       "W",
       "L"
      ],
-     "pos": 8,
+     "pos": 9,
      "gd": 6
     },
     {
      "team": "Chelsea",
      "tla": "CHE",
      "crest": "https://crests.football-data.org/61.png",
-     "p": 15,
+     "p": 16,
      "w": 7,
      "d": 2,
-     "l": 6,
+     "l": 7,
      "gf": 30,
-     "ga": 27,
+     "ga": 29,
      "pts": 23,
      "form": [
       "L",
-      "L",
       "W",
       "W",
-      "D"
+      "D",
+      "L"
      ],
-     "pos": 9,
-     "gd": 3
+     "pos": 10,
+     "gd": 1
     },
     {
      "team": "Bournemouth",
@@ -1505,29 +1526,8 @@
       "L",
       "D"
      ],
-     "pos": 10,
-     "gd": 0
-    },
-    {
-     "team": "Aston Villa",
-     "tla": "AVL",
-     "crest": "https://crests.football-data.org/58.png",
-     "p": 15,
-     "w": 5,
-     "d": 7,
-     "l": 3,
-     "gf": 27,
-     "ga": 23,
-     "pts": 22,
-     "form": [
-      "D",
-      "D",
-      "W",
-      "D",
-      "W"
-     ],
      "pos": 11,
-     "gd": 4
+     "gd": 0
     },
     {
      "team": "Tottenham",
@@ -2007,23 +2007,23 @@
     {
      "id": 564788,
      "kickoff": "2026-12-21T20:00:00Z",
-     "status": "LIVE",
+     "status": "FINISHED",
      "matchday": 17,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Athletic",
       "tla": "ATH",
       "crest": "https://crests.football-data.org/77.png",
-      "elo": 1587
+      "elo": 1598
      },
      "away": {
       "name": "Real Betis",
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png",
-      "elo": 1675
+      "elo": 1665
      },
      "score": {
-      "home": 0,
+      "home": 2,
       "away": 1
      },
      "prob": {
@@ -2198,13 +2198,13 @@
       "name": "Athletic",
       "tla": "ATH",
       "crest": "https://crests.football-data.org/77.png",
-      "elo": 1587
+      "elo": 1598
      },
      "score": null,
      "prob": {
-      "home": 36,
+      "home": 34,
       "draw": 27,
-      "away": 37
+      "away": 39
      }
     },
     {
@@ -2267,7 +2267,7 @@
       "name": "Real Betis",
       "tla": "BET",
       "crest": "https://crests.football-data.org/90.png",
-      "elo": 1675
+      "elo": 1665
      },
      "away": {
       "name": "Alavés",
@@ -2277,9 +2277,9 @@
      },
      "score": null,
      "prob": {
-      "home": 64,
-      "draw": 20,
-      "away": 16
+      "home": 62,
+      "draw": 21,
+      "away": 17
      }
     }
    ],
@@ -2351,22 +2351,22 @@
      "team": "Real Betis",
      "tla": "BET",
      "crest": "https://crests.football-data.org/90.png",
-     "p": 16,
+     "p": 17,
      "w": 9,
      "d": 4,
-     "l": 3,
-     "gf": 28,
-     "ga": 23,
+     "l": 4,
+     "gf": 29,
+     "ga": 25,
      "pts": 31,
      "form": [
-      "W",
       "D",
       "L",
       "W",
-      "D"
+      "D",
+      "L"
      ],
      "pos": 4,
-     "gd": 5
+     "gd": 4
     },
     {
      "team": "Sevilla FC",
@@ -2390,6 +2390,27 @@
      "gd": 9
     },
     {
+     "team": "Athletic",
+     "tla": "ATH",
+     "crest": "https://crests.football-data.org/77.png",
+     "p": 17,
+     "w": 7,
+     "d": 6,
+     "l": 4,
+     "gf": 28,
+     "ga": 18,
+     "pts": 27,
+     "form": [
+      "W",
+      "D",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 6,
+     "gd": 10
+    },
+    {
      "team": "Villarreal",
      "tla": "VIL",
      "crest": "https://crests.football-data.org/94.png",
@@ -2407,7 +2428,7 @@
       "W",
       "W"
      ],
-     "pos": 6,
+     "pos": 7,
      "gd": 8
     },
     {
@@ -2428,29 +2449,8 @@
       "W",
       "L"
      ],
-     "pos": 7,
-     "gd": -9
-    },
-    {
-     "team": "Athletic",
-     "tla": "ATH",
-     "crest": "https://crests.football-data.org/77.png",
-     "p": 16,
-     "w": 6,
-     "d": 6,
-     "l": 4,
-     "gf": 26,
-     "ga": 17,
-     "pts": 24,
-     "form": [
-      "L",
-      "W",
-      "D",
-      "W",
-      "D"
-     ],
      "pos": 8,
-     "gd": 9
+     "gd": -9
     },
     {
      "team": "Alavés",
