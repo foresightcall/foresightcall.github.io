@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:21:34Z",
+ "generated_at": "2026-12-23T01:26:03Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -13,34 +13,6 @@
    "code": "PL",
    "name": "Premier League",
    "matches": [
-    {
-     "id": 560684,
-     "kickoff": "2026-12-14T20:00:00Z",
-     "status": "FINISHED",
-     "matchday": 15,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Hull City",
-      "tla": "HUL",
-      "crest": "https://crests.football-data.org/322.png",
-      "elo": 1597
-     },
-     "away": {
-      "name": "Tottenham",
-      "tla": "TOT",
-      "crest": "https://crests.football-data.org/73.png",
-      "elo": 1528
-     },
-     "score": {
-      "home": 2,
-      "away": 0
-     },
-     "prob": {
-      "home": 53,
-      "draw": 24,
-      "away": 23
-     }
-    },
     {
      "id": 560695,
      "kickoff": "2026-12-19T12:30:00Z",
@@ -1295,6 +1267,31 @@
       "draw": 26,
       "away": 47
      }
+    },
+    {
+     "id": 560734,
+     "kickoff": "2027-01-07T20:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 20,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Man United",
+      "tla": "MUN",
+      "crest": "https://crests.football-data.org/66.png",
+      "elo": 1562
+     },
+     "away": {
+      "name": "Newcastle",
+      "tla": "NEW",
+      "crest": "https://crests.football-data.org/67.png",
+      "elo": 1616
+     },
+     "score": null,
+     "prob": {
+      "home": 38,
+      "draw": 27,
+      "away": 35
+     }
     }
    ],
    "table": [
@@ -1724,34 +1721,6 @@
    "code": "PD",
    "name": "La Liga",
    "matches": [
-    {
-     "id": 564778,
-     "kickoff": "2026-12-14T20:00:00Z",
-     "status": "FINISHED",
-     "matchday": 16,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Espanyol",
-      "tla": "ESP",
-      "crest": "https://crests.football-data.org/80.png",
-      "elo": 1525
-     },
-     "away": {
-      "name": "Celta",
-      "tla": "CEL",
-      "crest": "https://crests.football-data.org/558.png",
-      "elo": 1524
-     },
-     "score": {
-      "home": 1,
-      "away": 1
-     },
-     "prob": {
-      "home": 42,
-      "draw": 26,
-      "away": 32
-     }
-    },
     {
      "id": 564797,
      "kickoff": "2026-12-19T13:00:00Z",
