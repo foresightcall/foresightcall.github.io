@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:29:40Z",
+ "generated_at": "2026-12-24T18:46:36Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -2274,6 +2274,56 @@
       "home": 47,
       "draw": 26,
       "away": 27
+     }
+    },
+    {
+     "id": 564813,
+     "kickoff": "2027-01-09T13:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Atleti",
+      "tla": "ATL",
+      "crest": "https://crests.football-data.org/78.png",
+      "elo": 1718
+     },
+     "away": {
+      "name": "Santander",
+      "tla": "SAN",
+      "crest": "https://crests.football-data.org/5335.png",
+      "elo": 1516
+     },
+     "score": null,
+     "prob": {
+      "home": 73,
+      "draw": 16,
+      "away": 11
+     }
+    },
+    {
+     "id": 564812,
+     "kickoff": "2027-01-09T15:15:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Deportivo",
+      "tla": "DEP",
+      "crest": "https://crests.football-data.org/560.png",
+      "elo": 1525
+     },
+     "away": {
+      "name": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png",
+      "elo": 1530
+     },
+     "score": null,
+     "prob": {
+      "home": 45,
+      "draw": 26,
+      "away": 29
      }
     }
    ],
