@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:21:23Z",
+ "generated_at": "2026-12-25T18:44:30Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -2349,6 +2349,106 @@
       "home": 89,
       "draw": 7,
       "away": 4
+     }
+    },
+    {
+     "id": 564814,
+     "kickoff": "2027-01-10T13:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Alavés",
+      "tla": "ALA",
+      "crest": "https://crests.football-data.org/263.png",
+      "elo": 1545
+     },
+     "away": {
+      "name": "Real Sociedad",
+      "tla": "RSO",
+      "crest": "https://crests.football-data.org/92.png",
+      "elo": 1531
+     },
+     "score": null,
+     "prob": {
+      "home": 48,
+      "draw": 25,
+      "away": 27
+     }
+    },
+    {
+     "id": 564816,
+     "kickoff": "2027-01-10T15:15:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Espanyol",
+      "tla": "ESP",
+      "crest": "https://crests.football-data.org/80.png",
+      "elo": 1525
+     },
+     "away": {
+      "name": "Real Betis",
+      "tla": "BET",
+      "crest": "https://crests.football-data.org/90.png",
+      "elo": 1665
+     },
+     "score": null,
+     "prob": {
+      "home": 27,
+      "draw": 26,
+      "away": 47
+     }
+    },
+    {
+     "id": 564817,
+     "kickoff": "2027-01-10T15:15:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Valencia",
+      "tla": "VAL",
+      "crest": "https://crests.football-data.org/95.png",
+      "elo": 1536
+     },
+     "away": {
+      "name": "Málaga",
+      "tla": "MAL",
+      "crest": "https://crests.football-data.org/84.png",
+      "elo": 1424
+     },
+     "score": null,
+     "prob": {
+      "home": 62,
+      "draw": 21,
+      "away": 17
+     }
+    },
+    {
+     "id": 564808,
+     "kickoff": "2027-01-10T17:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png",
+      "elo": 1598
+     },
+     "away": {
+      "name": "Villarreal",
+      "tla": "VIL",
+      "crest": "https://crests.football-data.org/94.png",
+      "elo": 1679
+     },
+     "score": null,
+     "prob": {
+      "home": 34,
+      "draw": 27,
+      "away": 39
      }
     }
    ],
