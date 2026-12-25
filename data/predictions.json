@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:46:36Z",
+ "generated_at": "2026-12-25T01:21:23Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -2324,6 +2324,31 @@
       "home": 45,
       "draw": 26,
       "away": 29
+     }
+    },
+    {
+     "id": 564810,
+     "kickoff": "2027-01-09T20:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Real Madrid",
+      "tla": "RMA",
+      "crest": "https://crests.football-data.org/86.png",
+      "elo": 1879
+     },
+     "away": {
+      "name": "Levante",
+      "tla": "LEV",
+      "crest": "https://crests.football-data.org/88.png",
+      "elo": 1481
+     },
+     "score": null,
+     "prob": {
+      "home": 89,
+      "draw": 7,
+      "away": 4
      }
     }
    ],
