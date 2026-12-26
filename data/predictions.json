@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T17:41:26Z",
+ "generated_at": "2026-12-26T21:52:44Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 755,
-  "accuracy": 0.489,
+  "matches": 756,
+  "accuracy": 0.488,
   "always_home_accuracy": 0.433
  },
  "competitions": [
@@ -85,7 +85,7 @@
       "name": "Hull City",
       "tla": "HUL",
       "crest": "https://crests.football-data.org/322.png",
-      "elo": 1597
+      "elo": 1598
      },
      "score": {
       "home": 2,
@@ -135,7 +135,7 @@
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1691
+      "elo": 1690
      },
      "away": {
       "name": "Tottenham",
@@ -436,24 +436,24 @@
     {
      "id": 560710,
      "kickoff": "2026-12-26T17:30:00Z",
-     "status": "LIVE",
+     "status": "FINISHED",
      "matchday": 17,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Hull City",
       "tla": "HUL",
       "crest": "https://crests.football-data.org/322.png",
-      "elo": 1597
+      "elo": 1598
      },
      "away": {
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1691
+      "elo": 1690
      },
      "score": {
-      "home": 0,
-      "away": 0
+      "home": 1,
+      "away": 1
      },
      "prob": {
       "home": 33,
@@ -464,7 +464,7 @@
     {
      "id": 560707,
      "kickoff": "2026-12-26T20:00:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 17,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -479,7 +479,10 @@
       "crest": "https://crests.football-data.org/65.png",
       "elo": 1765
      },
-     "score": null,
+     "score": {
+      "home": 1,
+      "away": 2
+     },
      "prob": {
       "home": 26,
       "draw": 25,
@@ -571,7 +574,7 @@
       "name": "Hull City",
       "tla": "HUL",
       "crest": "https://crests.football-data.org/322.png",
-      "elo": 1597
+      "elo": 1598
      },
      "away": {
       "name": "Leeds United",
@@ -777,7 +780,7 @@
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1691
+      "elo": 1690
      },
      "score": null,
      "prob": {
@@ -927,13 +930,13 @@
       "name": "Hull City",
       "tla": "HUL",
       "crest": "https://crests.football-data.org/322.png",
-      "elo": 1597
+      "elo": 1598
      },
      "score": null,
      "prob": {
-      "home": 37,
+      "home": 36,
       "draw": 27,
-      "away": 36
+      "away": 37
      }
     },
     {
@@ -946,7 +949,7 @@
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1691
+      "elo": 1690
      },
      "away": {
       "name": "Coventry City",
@@ -956,8 +959,8 @@
      },
      "score": null,
      "prob": {
-      "home": 73,
-      "draw": 16,
+      "home": 72,
+      "draw": 17,
       "away": 11
      }
     },
@@ -1127,7 +1130,7 @@
       "name": "Hull City",
       "tla": "HUL",
       "crest": "https://crests.football-data.org/322.png",
-      "elo": 1597
+      "elo": 1598
      },
      "score": null,
      "prob": {
@@ -1177,7 +1180,7 @@
       "name": "Liverpool",
       "tla": "LIV",
       "crest": "https://crests.football-data.org/64.png",
-      "elo": 1691
+      "elo": 1690
      },
      "score": null,
      "prob": {
@@ -1380,19 +1383,19 @@
      "team": "Liverpool",
      "tla": "LIV",
      "crest": "https://crests.football-data.org/64.png",
-     "p": 16,
+     "p": 17,
      "w": 8,
-     "d": 5,
+     "d": 6,
      "l": 3,
-     "gf": 23,
-     "ga": 16,
-     "pts": 29,
+     "gf": 24,
+     "ga": 17,
+     "pts": 30,
      "form": [
-      "D",
       "W",
       "L",
       "D",
-      "W"
+      "W",
+      "D"
      ],
      "pos": 4,
      "gd": 7
@@ -1461,6 +1464,27 @@
      "gd": 12
     },
     {
+     "team": "Hull City",
+     "tla": "HUL",
+     "crest": "https://crests.football-data.org/322.png",
+     "p": 17,
+     "w": 6,
+     "d": 7,
+     "l": 4,
+     "gf": 23,
+     "ga": 17,
+     "pts": 25,
+     "form": [
+      "D",
+      "W",
+      "W",
+      "L",
+      "D"
+     ],
+     "pos": 8,
+     "gd": 6
+    },
+    {
      "team": "Newcastle",
      "tla": "NEW",
      "crest": "https://crests.football-data.org/67.png",
@@ -1478,29 +1502,8 @@
       "W",
       "W"
      ],
-     "pos": 8,
-     "gd": 4
-    },
-    {
-     "team": "Hull City",
-     "tla": "HUL",
-     "crest": "https://crests.football-data.org/322.png",
-     "p": 16,
-     "w": 6,
-     "d": 6,
-     "l": 4,
-     "gf": 22,
-     "ga": 16,
-     "pts": 24,
-     "form": [
-      "W",
-      "D",
-      "W",
-      "W",
-      "L"
-     ],
      "pos": 9,
-     "gd": 6
+     "gd": 4
     },
     {
      "team": "Chelsea",
@@ -2492,6 +2495,31 @@
       "home": 6,
       "draw": 11,
       "away": 83
+     }
+    },
+    {
+     "id": 564815,
+     "kickoff": "2027-01-11T20:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Sevilla FC",
+      "tla": "SEV",
+      "crest": "https://crests.football-data.org/559.png",
+      "elo": 1557
+     },
+     "away": {
+      "name": "Celta",
+      "tla": "CEL",
+      "crest": "https://crests.football-data.org/558.png",
+      "elo": 1524
+     },
+     "score": null,
+     "prob": {
+      "home": 50,
+      "draw": 25,
+      "away": 25
      }
     }
    ],
