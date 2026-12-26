@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:44:30Z",
+ "generated_at": "2026-12-26T01:13:09Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -2449,6 +2449,31 @@
       "home": 34,
       "draw": 27,
       "away": 39
+     }
+    },
+    {
+     "id": 564811,
+     "kickoff": "2027-01-10T20:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 19,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Osasuna",
+      "tla": "OSA",
+      "crest": "https://crests.football-data.org/79.png",
+      "elo": 1485
+     },
+     "away": {
+      "name": "Barça",
+      "tla": "FCB",
+      "crest": "https://crests.football-data.org/81.png",
+      "elo": 1925
+     },
+     "score": null,
+     "prob": {
+      "home": 6,
+      "draw": 11,
+      "away": 83
      }
     }
    ],
