@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T05:49:15Z",
+ "generated_at": "2026-12-27T13:22:43Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 757,
-  "accuracy": 0.489,
+  "matches": 750,
+  "accuracy": 0.487,
   "always_home_accuracy": 0.432
  },
  "competitions": [
@@ -13,34 +13,6 @@
    "code": "PL",
    "name": "Premier League",
    "matches": [
-    {
-     "id": 560695,
-     "kickoff": "2026-12-19T12:30:00Z",
-     "status": "FINISHED",
-     "matchday": 16,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Brentford",
-      "tla": "BRE",
-      "crest": "https://crests.football-data.org/402.png",
-      "elo": 1633
-     },
-     "away": {
-      "name": "Newcastle",
-      "tla": "NEW",
-      "crest": "https://crests.football-data.org/67.png",
-      "elo": 1608
-     },
-     "score": {
-      "home": 1,
-      "away": 4
-     },
-     "prob": {
-      "home": 56,
-      "draw": 23,
-      "away": 21
-     }
-    },
     {
      "id": 560692,
      "kickoff": "2026-12-19T15:00:00Z",
@@ -1742,34 +1714,6 @@
    "code": "PD",
    "name": "La Liga",
    "matches": [
-    {
-     "id": 564797,
-     "kickoff": "2026-12-19T13:00:00Z",
-     "status": "FINISHED",
-     "matchday": 17,
-     "stage": "REGULAR_SEASON",
-     "home": {
-      "name": "Sevilla FC",
-      "tla": "SEV",
-      "crest": "https://crests.football-data.org/559.png",
-      "elo": 1557
-     },
-     "away": {
-      "name": "Santander",
-      "tla": "SAN",
-      "crest": "https://crests.football-data.org/5335.png",
-      "elo": 1516
-     },
-     "score": {
-      "home": 4,
-      "away": 0
-     },
-     "prob": {
-      "home": 47,
-      "draw": 26,
-      "away": 27
-     }
-    },
     {
      "id": 564791,
      "kickoff": "2026-12-19T15:15:00Z",
