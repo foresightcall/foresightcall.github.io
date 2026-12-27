@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-26T21:52:44Z",
+ "generated_at": "2026-12-27T05:49:15Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 756,
-  "accuracy": 0.488,
-  "always_home_accuracy": 0.433
+  "matches": 757,
+  "accuracy": 0.489,
+  "always_home_accuracy": 0.432
  },
  "competitions": [
   {
@@ -29,7 +29,7 @@
       "name": "Newcastle",
       "tla": "NEW",
       "crest": "https://crests.football-data.org/67.png",
-      "elo": 1616
+      "elo": 1608
      },
      "score": {
       "home": 1,
@@ -79,7 +79,7 @@
       "name": "Man City",
       "tla": "MCI",
       "crest": "https://crests.football-data.org/65.png",
-      "elo": 1765
+      "elo": 1773
      },
      "away": {
       "name": "Hull City",
@@ -464,20 +464,20 @@
     {
      "id": 560707,
      "kickoff": "2026-12-26T20:00:00Z",
-     "status": "LIVE",
+     "status": "FINISHED",
      "matchday": 17,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Newcastle",
       "tla": "NEW",
       "crest": "https://crests.football-data.org/67.png",
-      "elo": 1616
+      "elo": 1608
      },
      "away": {
       "name": "Man City",
       "tla": "MCI",
       "crest": "https://crests.football-data.org/65.png",
-      "elo": 1765
+      "elo": 1773
      },
      "score": {
       "home": 1,
@@ -630,7 +630,7 @@
       "name": "Man City",
       "tla": "MCI",
       "crest": "https://crests.football-data.org/65.png",
-      "elo": 1765
+      "elo": 1773
      },
      "score": null,
      "prob": {
@@ -699,7 +699,7 @@
       "name": "Newcastle",
       "tla": "NEW",
       "crest": "https://crests.football-data.org/67.png",
-      "elo": 1616
+      "elo": 1608
      },
      "away": {
       "name": "Nottingham",
@@ -709,9 +709,9 @@
      },
      "score": null,
      "prob": {
-      "home": 52,
+      "home": 51,
       "draw": 25,
-      "away": 23
+      "away": 24
      }
     },
     {
@@ -1030,13 +1030,13 @@
       "name": "Newcastle",
       "tla": "NEW",
       "crest": "https://crests.football-data.org/67.png",
-      "elo": 1616
+      "elo": 1608
      },
      "score": null,
      "prob": {
-      "home": 42,
+      "home": 43,
       "draw": 26,
-      "away": 32
+      "away": 31
      }
     },
     {
@@ -1049,7 +1049,7 @@
       "name": "Man City",
       "tla": "MCI",
       "crest": "https://crests.football-data.org/65.png",
-      "elo": 1765
+      "elo": 1773
      },
      "away": {
       "name": "Tottenham",
@@ -1059,9 +1059,9 @@
      },
      "score": null,
      "prob": {
-      "home": 75,
-      "draw": 15,
-      "away": 10
+      "home": 77,
+      "draw": 14,
+      "away": 9
      }
     },
     {
@@ -1280,13 +1280,13 @@
       "name": "Man City",
       "tla": "MCI",
       "crest": "https://crests.football-data.org/65.png",
-      "elo": 1765
+      "elo": 1773
      },
      "score": null,
      "prob": {
-      "home": 26,
+      "home": 25,
       "draw": 25,
-      "away": 49
+      "away": 50
      }
     },
     {
@@ -1305,13 +1305,13 @@
       "name": "Newcastle",
       "tla": "NEW",
       "crest": "https://crests.football-data.org/67.png",
-      "elo": 1616
+      "elo": 1608
      },
      "score": null,
      "prob": {
-      "home": 38,
+      "home": 39,
       "draw": 27,
-      "away": 35
+      "away": 34
      }
     }
    ],
@@ -1338,6 +1338,27 @@
      "gd": 14
     },
     {
+     "team": "Man City",
+     "tla": "MCI",
+     "crest": "https://crests.football-data.org/65.png",
+     "p": 17,
+     "w": 10,
+     "d": 4,
+     "l": 3,
+     "gf": 34,
+     "ga": 22,
+     "pts": 34,
+     "form": [
+      "W",
+      "D",
+      "D",
+      "W",
+      "W"
+     ],
+     "pos": 2,
+     "gd": 12
+    },
+    {
      "team": "Brighton Hove",
      "tla": "BHA",
      "crest": "https://crests.football-data.org/397.png",
@@ -1355,29 +1376,8 @@
       "W",
       "W"
      ],
-     "pos": 2,
-     "gd": 25
-    },
-    {
-     "team": "Man City",
-     "tla": "MCI",
-     "crest": "https://crests.football-data.org/65.png",
-     "p": 16,
-     "w": 9,
-     "d": 4,
-     "l": 3,
-     "gf": 32,
-     "ga": 21,
-     "pts": 31,
-     "form": [
-      "D",
-      "W",
-      "D",
-      "D",
-      "W"
-     ],
      "pos": 3,
-     "gd": 11
+     "gd": 25
     },
     {
      "team": "Liverpool",
@@ -1488,22 +1488,22 @@
      "team": "Newcastle",
      "tla": "NEW",
      "crest": "https://crests.football-data.org/67.png",
-     "p": 16,
+     "p": 17,
      "w": 7,
      "d": 4,
-     "l": 5,
-     "gf": 25,
-     "ga": 21,
+     "l": 6,
+     "gf": 26,
+     "ga": 23,
      "pts": 25,
      "form": [
       "W",
-      "W",
       "L",
       "W",
-      "W"
+      "W",
+      "L"
      ],
      "pos": 9,
-     "gd": 4
+     "gd": 3
     },
     {
      "team": "Chelsea",
