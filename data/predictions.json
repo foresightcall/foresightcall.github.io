@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-29T23:41:31Z",
+ "generated_at": "2026-12-30T19:44:50Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 754,
-  "accuracy": 0.487,
-  "always_home_accuracy": 0.431
+  "matches": 748,
+  "accuracy": 0.488,
+  "always_home_accuracy": 0.433
  },
  "competitions": [
   {
@@ -380,7 +380,7 @@
     {
      "id": 560712,
      "kickoff": "2026-12-30T19:30:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 18,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -395,7 +395,10 @@
       "crest": "https://crests.football-data.org/57.png",
       "elo": 1819
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "prob": {
       "home": 12,
       "draw": 18,
@@ -405,7 +408,7 @@
     {
      "id": 560713,
      "kickoff": "2026-12-30T19:30:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 18,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -420,7 +423,10 @@
       "crest": "https://crests.football-data.org/402.png",
       "elo": 1633
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 1
+     },
      "prob": {
       "home": 26,
       "draw": 25,
@@ -430,7 +436,7 @@
     {
      "id": 560715,
      "kickoff": "2026-12-30T19:30:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 18,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -445,7 +451,10 @@
       "crest": "https://crests.football-data.org/351.png",
       "elo": 1558
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "prob": {
       "home": 53,
       "draw": 24,
@@ -455,7 +464,7 @@
     {
      "id": 560717,
      "kickoff": "2026-12-30T19:30:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 18,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -470,7 +479,10 @@
       "crest": "https://crests.football-data.org/71.png",
       "elo": 1533
      },
-     "score": null,
+     "score": {
+      "home": 1,
+      "away": 0
+     },
      "prob": {
       "home": 52,
       "draw": 24,
@@ -480,7 +492,7 @@
     {
      "id": 560721,
      "kickoff": "2026-12-30T19:30:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 18,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -495,7 +507,10 @@
       "crest": "https://crests.football-data.org/bournemouth.png",
       "elo": 1621
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "prob": {
       "home": 29,
       "draw": 26,
