@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:14:54Z",
+ "generated_at": "2026-12-31T23:38:22Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -1222,6 +1222,31 @@
       "draw": 22,
       "away": 19
      }
+    },
+    {
+     "id": 560746,
+     "kickoff": "2027-01-16T17:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 21,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Aston Villa",
+      "tla": "AVL",
+      "crest": "https://crests.football-data.org/58.png",
+      "elo": 1656
+     },
+     "away": {
+      "name": "Man United",
+      "tla": "MUN",
+      "crest": "https://crests.football-data.org/66.png",
+      "elo": 1586
+     },
+     "score": null,
+     "prob": {
+      "home": 56,
+      "draw": 23,
+      "away": 21
+     }
     }
    ],
    "table": [
@@ -2224,6 +2249,56 @@
       "home": 71,
       "draw": 17,
       "away": 12
+     }
+    },
+    {
+     "id": 564826,
+     "kickoff": "2027-01-16T17:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 20,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Real Betis",
+      "tla": "BET",
+      "crest": "https://crests.football-data.org/90.png",
+      "elo": 1665
+     },
+     "away": {
+      "name": "Deportivo",
+      "tla": "DEP",
+      "crest": "https://crests.football-data.org/560.png",
+      "elo": 1525
+     },
+     "score": null,
+     "prob": {
+      "home": 65,
+      "draw": 20,
+      "away": 15
+     }
+    },
+    {
+     "id": 564818,
+     "kickoff": "2027-01-16T20:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 20,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Málaga",
+      "tla": "MAL",
+      "crest": "https://crests.football-data.org/84.png",
+      "elo": 1424
+     },
+     "away": {
+      "name": "Real Madrid",
+      "tla": "RMA",
+      "crest": "https://crests.football-data.org/86.png",
+      "elo": 1879
+     },
+     "score": null,
+     "prob": {
+      "home": 6,
+      "draw": 10,
+      "away": 84
      }
     }
    ],
