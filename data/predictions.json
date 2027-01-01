@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:27:50Z",
+ "generated_at": "2027-01-01T23:41:22Z",
  "sample": false,
  "season": "2026/27",
  "model": {
@@ -2399,6 +2399,56 @@
       "home": 92,
       "draw": 5,
       "away": 3
+     }
+    },
+    {
+     "id": 564825,
+     "kickoff": "2027-01-17T17:30:00Z",
+     "status": "UPCOMING",
+     "matchday": 20,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Rayo Vallecano",
+      "tla": "RAY",
+      "crest": "https://crests.football-data.org/87.png",
+      "elo": 1530
+     },
+     "away": {
+      "name": "Sevilla FC",
+      "tla": "SEV",
+      "crest": "https://crests.football-data.org/559.png",
+      "elo": 1557
+     },
+     "score": null,
+     "prob": {
+      "home": 42,
+      "draw": 26,
+      "away": 32
+     }
+    },
+    {
+     "id": 564823,
+     "kickoff": "2027-01-17T20:00:00Z",
+     "status": "UPCOMING",
+     "matchday": 20,
+     "stage": "REGULAR_SEASON",
+     "home": {
+      "name": "Celta",
+      "tla": "CEL",
+      "crest": "https://crests.football-data.org/558.png",
+      "elo": 1524
+     },
+     "away": {
+      "name": "Valencia",
+      "tla": "VAL",
+      "crest": "https://crests.football-data.org/95.png",
+      "elo": 1536
+     },
+     "score": null,
+     "prob": {
+      "home": 44,
+      "draw": 26,
+      "away": 30
      }
     }
    ],
