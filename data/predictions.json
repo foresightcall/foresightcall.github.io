@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-01T23:41:22Z",
+ "generated_at": "2027-01-02T06:24:17Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 751,
+  "matches": 752,
   "accuracy": 0.493,
-  "always_home_accuracy": 0.433
+  "always_home_accuracy": 0.434
  },
  "competitions": [
   {
@@ -29,7 +29,7 @@
       "name": "Leeds United",
       "tla": "LEE",
       "crest": "https://crests.football-data.org/341.png",
-      "elo": 1638
+      "elo": 1647
      },
      "score": {
       "home": 2,
@@ -51,7 +51,7 @@
       "name": "Everton",
       "tla": "EVE",
       "crest": "https://crests.football-data.org/62.png",
-      "elo": 1528
+      "elo": 1520
      },
      "away": {
       "name": "Sunderland",
@@ -309,7 +309,7 @@
       "name": "Leeds United",
       "tla": "LEE",
       "crest": "https://crests.football-data.org/341.png",
-      "elo": 1638
+      "elo": 1647
      },
      "score": {
       "home": 0,
@@ -359,7 +359,7 @@
       "name": "Everton",
       "tla": "EVE",
       "crest": "https://crests.football-data.org/62.png",
-      "elo": 1528
+      "elo": 1520
      },
      "away": {
       "name": "Man City",
@@ -576,22 +576,25 @@
     {
      "id": 560724,
      "kickoff": "2027-01-01T20:00:00Z",
-     "status": "UPCOMING",
+     "status": "FINISHED",
      "matchday": 19,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Leeds United",
       "tla": "LEE",
       "crest": "https://crests.football-data.org/341.png",
-      "elo": 1638
+      "elo": 1647
      },
      "away": {
       "name": "Everton",
       "tla": "EVE",
       "crest": "https://crests.football-data.org/62.png",
-      "elo": 1528
+      "elo": 1520
      },
-     "score": null,
+     "score": {
+      "home": 3,
+      "away": 1
+     },
      "prob": {
       "home": 61,
       "draw": 21,
@@ -908,7 +911,7 @@
       "name": "Everton",
       "tla": "EVE",
       "crest": "https://crests.football-data.org/62.png",
-      "elo": 1528
+      "elo": 1520
      },
      "away": {
       "name": "Aston Villa",
@@ -918,9 +921,9 @@
      },
      "score": null,
      "prob": {
-      "home": 29,
+      "home": 28,
       "draw": 26,
-      "away": 45
+      "away": 46
      }
     },
     {
@@ -1033,7 +1036,7 @@
       "name": "Leeds United",
       "tla": "LEE",
       "crest": "https://crests.football-data.org/341.png",
-      "elo": 1638
+      "elo": 1647
      },
      "away": {
       "name": "Man City",
@@ -1043,9 +1046,9 @@
      },
      "score": null,
      "prob": {
-      "home": 28,
+      "home": 29,
       "draw": 26,
-      "away": 46
+      "away": 45
      }
     },
     {
@@ -1089,13 +1092,13 @@
       "name": "Everton",
       "tla": "EVE",
       "crest": "https://crests.football-data.org/62.png",
-      "elo": 1528
+      "elo": 1520
      },
      "score": null,
      "prob": {
-      "home": 37,
+      "home": 38,
       "draw": 27,
-      "away": 36
+      "away": 35
      }
     },
     {
@@ -1289,13 +1292,13 @@
       "name": "Leeds United",
       "tla": "LEE",
       "crest": "https://crests.football-data.org/341.png",
-      "elo": 1638
+      "elo": 1647
      },
      "score": null,
      "prob": {
-      "home": 32,
+      "home": 31,
       "draw": 27,
-      "away": 41
+      "away": 42
      }
     }
    ],
@@ -1364,6 +1367,27 @@
      "gd": 25
     },
     {
+     "team": "Leeds United",
+     "tla": "LEE",
+     "crest": "https://crests.football-data.org/341.png",
+     "p": 19,
+     "w": 9,
+     "d": 6,
+     "l": 4,
+     "gf": 30,
+     "ga": 15,
+     "pts": 33,
+     "form": [
+      "D",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "pos": 4,
+     "gd": 15
+    },
+    {
      "team": "Liverpool",
      "tla": "LIV",
      "crest": "https://crests.football-data.org/64.png",
@@ -1381,29 +1405,8 @@
       "D",
       "W"
      ],
-     "pos": 4,
-     "gd": 10
-    },
-    {
-     "team": "Leeds United",
-     "tla": "LEE",
-     "crest": "https://crests.football-data.org/341.png",
-     "p": 18,
-     "w": 8,
-     "d": 6,
-     "l": 4,
-     "gf": 27,
-     "ga": 14,
-     "pts": 30,
-     "form": [
-      "W",
-      "D",
-      "W",
-      "L",
-      "W"
-     ],
      "pos": 5,
-     "gd": 13
+     "gd": 10
     },
     {
      "team": "Brentford",
@@ -1577,22 +1580,22 @@
      "team": "Everton",
      "tla": "EVE",
      "crest": "https://crests.football-data.org/62.png",
-     "p": 18,
+     "p": 19,
      "w": 4,
      "d": 7,
-     "l": 7,
-     "gf": 18,
-     "ga": 25,
+     "l": 8,
+     "gf": 19,
+     "ga": 28,
      "pts": 19,
      "form": [
+      "L",
+      "L",
+      "L",
       "D",
-      "L",
-      "L",
-      "L",
-      "D"
+      "L"
      ],
      "pos": 14,
-     "gd": -7
+     "gd": -9
     },
     {
      "team": "Man United",
