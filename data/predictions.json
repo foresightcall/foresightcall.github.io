@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T06:24:17Z",
+ "generated_at": "2027-01-02T16:18:15Z",
  "sample": false,
  "season": "2026/27",
  "model": {
   "name": "Elo ratings + ordered logit",
-  "matches": 752,
-  "accuracy": 0.493,
+  "matches": 753,
+  "accuracy": 0.495,
   "always_home_accuracy": 0.434
  },
  "competitions": [
@@ -85,7 +85,7 @@
       "name": "Brighton Hove",
       "tla": "BHA",
       "crest": "https://crests.football-data.org/397.png",
-      "elo": 1679
+      "elo": 1688
      },
      "score": {
       "home": 0,
@@ -247,7 +247,7 @@
       "name": "Man United",
       "tla": "MUN",
       "crest": "https://crests.football-data.org/66.png",
-      "elo": 1586
+      "elo": 1577
      },
      "away": {
       "name": "Nottingham",
@@ -337,7 +337,7 @@
       "name": "Brighton Hove",
       "tla": "BHA",
       "crest": "https://crests.football-data.org/397.png",
-      "elo": 1679
+      "elo": 1688
      },
      "score": {
       "home": 1,
@@ -471,7 +471,7 @@
       "name": "Man United",
       "tla": "MUN",
       "crest": "https://crests.football-data.org/66.png",
-      "elo": 1586
+      "elo": 1577
      },
      "away": {
       "name": "Sunderland",
@@ -604,22 +604,25 @@
     {
      "id": 560730,
      "kickoff": "2027-01-02T12:30:00Z",
-     "status": "UPCOMING",
+     "status": "FINISHED",
      "matchday": 19,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Brighton Hove",
       "tla": "BHA",
       "crest": "https://crests.football-data.org/397.png",
-      "elo": 1679
+      "elo": 1688
      },
      "away": {
       "name": "Man United",
       "tla": "MUN",
       "crest": "https://crests.football-data.org/66.png",
-      "elo": 1586
+      "elo": 1577
      },
-     "score": null,
+     "score": {
+      "home": 4,
+      "away": 2
+     },
      "prob": {
       "home": 59,
       "draw": 22,
@@ -629,7 +632,7 @@
     {
      "id": 560723,
      "kickoff": "2027-01-02T15:00:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 19,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -644,7 +647,10 @@
       "crest": "https://crests.football-data.org/354.png",
       "elo": 1479
      },
-     "score": null,
+     "score": {
+      "home": 1,
+      "away": 2
+     },
      "prob": {
       "home": 69,
       "draw": 18,
@@ -654,7 +660,7 @@
     {
      "id": 560725,
      "kickoff": "2027-01-02T15:00:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 19,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -669,7 +675,10 @@
       "crest": "https://crests.football-data.org/349.png",
       "elo": 1363
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "prob": {
       "home": 92,
       "draw": 5,
@@ -679,7 +688,7 @@
     {
      "id": 560726,
      "kickoff": "2027-01-02T15:00:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 19,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -694,7 +703,10 @@
       "crest": "https://crests.football-data.org/322.png",
       "elo": 1575
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 1
+     },
      "prob": {
       "home": 38,
       "draw": 27,
@@ -704,7 +716,7 @@
     {
      "id": 560727,
      "kickoff": "2027-01-02T15:00:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 19,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -719,7 +731,10 @@
       "crest": "https://crests.football-data.org/1076.png",
       "elo": 1467
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 1
+     },
      "prob": {
       "home": 77,
       "draw": 14,
@@ -729,7 +744,7 @@
     {
      "id": 560729,
      "kickoff": "2027-01-02T15:00:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 19,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -744,7 +759,10 @@
       "crest": "https://crests.football-data.org/63.png",
       "elo": 1508
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "prob": {
       "home": 53,
       "draw": 24,
@@ -861,7 +879,7 @@
       "name": "Brighton Hove",
       "tla": "BHA",
       "crest": "https://crests.football-data.org/397.png",
-      "elo": 1679
+      "elo": 1688
      },
      "away": {
       "name": "Bournemouth",
@@ -871,9 +889,9 @@
      },
      "score": null,
      "prob": {
-      "home": 52,
-      "draw": 25,
-      "away": 23
+      "home": 54,
+      "draw": 24,
+      "away": 22
      }
     },
     {
@@ -1061,7 +1079,7 @@
       "name": "Man United",
       "tla": "MUN",
       "crest": "https://crests.football-data.org/66.png",
-      "elo": 1586
+      "elo": 1577
      },
      "away": {
       "name": "Newcastle",
@@ -1071,9 +1089,9 @@
      },
      "score": null,
      "prob": {
-      "home": 43,
+      "home": 42,
       "draw": 26,
-      "away": 31
+      "away": 32
      }
     },
     {
@@ -1242,13 +1260,13 @@
       "name": "Man United",
       "tla": "MUN",
       "crest": "https://crests.football-data.org/66.png",
-      "elo": 1586
+      "elo": 1577
      },
      "score": null,
      "prob": {
-      "home": 56,
+      "home": 57,
       "draw": 23,
-      "away": 21
+      "away": 20
      }
     },
     {
@@ -1325,6 +1343,27 @@
      "gd": 15
     },
     {
+     "team": "Brighton Hove",
+     "tla": "BHA",
+     "crest": "https://crests.football-data.org/397.png",
+     "p": 19,
+     "w": 11,
+     "d": 4,
+     "l": 4,
+     "gf": 41,
+     "ga": 14,
+     "pts": 37,
+     "form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "W"
+     ],
+     "pos": 2,
+     "gd": 27
+    },
+    {
      "team": "Man City",
      "tla": "MCI",
      "crest": "https://crests.football-data.org/65.png",
@@ -1342,29 +1381,8 @@
       "W",
       "D"
      ],
-     "pos": 2,
-     "gd": 12
-    },
-    {
-     "team": "Brighton Hove",
-     "tla": "BHA",
-     "crest": "https://crests.football-data.org/397.png",
-     "p": 18,
-     "w": 10,
-     "d": 4,
-     "l": 4,
-     "gf": 37,
-     "ga": 12,
-     "pts": 34,
-     "form": [
-      "D",
-      "W",
-      "W",
-      "W",
-      "D"
-     ],
      "pos": 3,
-     "gd": 25
+     "gd": 12
     },
     {
      "team": "Leeds United",
@@ -1598,27 +1616,6 @@
      "gd": -9
     },
     {
-     "team": "Man United",
-     "tla": "MUN",
-     "crest": "https://crests.football-data.org/66.png",
-     "p": 18,
-     "w": 4,
-     "d": 5,
-     "l": 9,
-     "gf": 25,
-     "ga": 35,
-     "pts": 17,
-     "form": [
-      "W",
-      "L",
-      "L",
-      "W",
-      "W"
-     ],
-     "pos": 15,
-     "gd": -10
-    },
-    {
      "team": "Sunderland",
      "tla": "SUN",
      "crest": "https://crests.football-data.org/71.png",
@@ -1636,8 +1633,29 @@
       "W",
       "L"
      ],
-     "pos": 16,
+     "pos": 15,
      "gd": -11
+    },
+    {
+     "team": "Man United",
+     "tla": "MUN",
+     "crest": "https://crests.football-data.org/66.png",
+     "p": 19,
+     "w": 4,
+     "d": 5,
+     "l": 10,
+     "gf": 27,
+     "ga": 39,
+     "pts": 17,
+     "form": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "pos": 16,
+     "gd": -12
     },
     {
      "team": "Coventry City",
@@ -1732,22 +1750,25 @@
     {
      "id": 564807,
      "kickoff": "2027-01-02T13:00:00Z",
-     "status": "UPCOMING",
+     "status": "FINISHED",
      "matchday": 18,
      "stage": "REGULAR_SEASON",
      "home": {
       "name": "Rayo Vallecano",
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png",
-      "elo": 1530
+      "elo": 1523
      },
      "away": {
       "name": "Atleti",
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png",
-      "elo": 1718
+      "elo": 1725
      },
-     "score": null,
+     "score": {
+      "home": 1,
+      "away": 2
+     },
      "prob": {
       "home": 22,
       "draw": 24,
@@ -1757,7 +1778,7 @@
     {
      "id": 564800,
      "kickoff": "2027-01-02T15:15:00Z",
-     "status": "UPCOMING",
+     "status": "LIVE",
      "matchday": 18,
      "stage": "REGULAR_SEASON",
      "home": {
@@ -1772,7 +1793,10 @@
       "crest": "https://crests.football-data.org/95.png",
       "elo": 1536
      },
-     "score": null,
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "prob": {
       "home": 38,
       "draw": 27,
@@ -2014,7 +2038,7 @@
       "name": "Atleti",
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png",
-      "elo": 1718
+      "elo": 1725
      },
      "away": {
       "name": "Santander",
@@ -2024,9 +2048,9 @@
      },
      "score": null,
      "prob": {
-      "home": 73,
+      "home": 74,
       "draw": 16,
-      "away": 11
+      "away": 10
      }
     },
     {
@@ -2045,13 +2069,13 @@
       "name": "Rayo Vallecano",
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png",
-      "elo": 1530
+      "elo": 1523
      },
      "score": null,
      "prob": {
-      "home": 45,
+      "home": 46,
       "draw": 26,
-      "away": 29
+      "away": 28
      }
     },
     {
@@ -2289,7 +2313,7 @@
       "name": "Atleti",
       "tla": "ATL",
       "crest": "https://crests.football-data.org/78.png",
-      "elo": 1718
+      "elo": 1725
      },
      "away": {
       "name": "Real Sociedad",
@@ -2299,9 +2323,9 @@
      },
      "score": null,
      "prob": {
-      "home": 71,
+      "home": 72,
       "draw": 17,
-      "away": 12
+      "away": 11
      }
     },
     {
@@ -2414,7 +2438,7 @@
       "name": "Rayo Vallecano",
       "tla": "RAY",
       "crest": "https://crests.football-data.org/87.png",
-      "elo": 1530
+      "elo": 1523
      },
      "away": {
       "name": "Sevilla FC",
@@ -2424,8 +2448,8 @@
      },
      "score": null,
      "prob": {
-      "home": 42,
-      "draw": 26,
+      "home": 41,
+      "draw": 27,
       "away": 32
      }
     },
@@ -2502,22 +2526,22 @@
      "team": "Atleti",
      "tla": "ATL",
      "crest": "https://crests.football-data.org/78.png",
-     "p": 18,
-     "w": 12,
+     "p": 19,
+     "w": 13,
      "d": 2,
      "l": 4,
-     "gf": 39,
-     "ga": 22,
-     "pts": 38,
+     "gf": 41,
+     "ga": 23,
+     "pts": 41,
      "form": [
-      "W",
       "L",
       "L",
       "D",
+      "W",
       "W"
      ],
      "pos": 3,
-     "gd": 17
+     "gd": 18
     },
     {
      "team": "Real Betis",
@@ -2670,22 +2694,22 @@
      "team": "Rayo Vallecano",
      "tla": "RAY",
      "crest": "https://crests.football-data.org/87.png",
-     "p": 17,
+     "p": 18,
      "w": 6,
      "d": 3,
-     "l": 8,
-     "gf": 21,
-     "ga": 32,
+     "l": 9,
+     "gf": 22,
+     "ga": 34,
      "pts": 21,
      "form": [
       "W",
+      "L",
+      "L",
       "W",
-      "L",
-      "L",
-      "W"
+      "L"
      ],
      "pos": 11,
-     "gd": -11
+     "gd": -12
     },
     {
      "team": "Santander",
